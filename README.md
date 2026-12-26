@@ -3,26 +3,35 @@
 
 Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne oraz dodatki CAD. / I build and document practical engineering tools.
 
-## Projekty publiczne / Public projects
+## FreeCAD Studio · projektowanie i druk 3D / CAD &amp; 3D printing
 
 <table>
-<tr><th width="50%">FreeCAD · projektowanie / design</th><th width="50%">Elektronika · radio / electronics &amp; RF</th></tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/SurfaceStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/SurfaceStudio/main/docs/media/organic.png" alt="Rzeczywista sesja FreeCAD" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/SurfaceStudio">Surface Studio</a></strong><br>Faktury 3D i moletowanie · real 3D textures</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32"><img src="https://raw.githubusercontent.com/SQ2KRR/Interfejs-LPG-ESP32/main/images/prototyp.jpg" alt="Własny prototyp i ekran TFT" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32">Interfejs LPG ESP32</a></strong><br>Dwa kanały · Bluetooth · Wi-Fi</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/SurfaceStudio"><img src="grafiki/surface.webp" width="440" alt="Grafika prezentacyjna — powierzchnie moletowane"></a><br><strong><a href="https://github.com/SQ2KRR/SurfaceStudio">Surface Studio</a></strong><br>Faktury 3D i moletowanie · Real 3D textures</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/ThreadStudio"><img src="grafiki/thread.webp" width="440" alt="Grafika prezentacyjna — gwinty i nakrętka"></a><br><strong><a href="https://github.com/SQ2KRR/ThreadStudio">Thread Studio</a></strong><br>Gwinty parametryczne · Parametric threads</td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/ThreadStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/ThreadStudio/main/grafiki/profile/auto/UNC.svg" alt="Zarys gwintu UNC z katalogu projektu" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/ThreadStudio">Thread Studio</a></strong><br>Gwinty parametryczne · parametric threads</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics"><img src="https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/media/interfejs-w-pojezdzie.jpg" height="150" alt="Rzeczywisty interfejs BRC"><img src="https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/media/oled-ruch-danych.jpg" height="150" alt="OLED prototypu"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics">BRC Sequent 32 Diagnostics</a></strong><br>Własny interfejs K-Line · Android</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/TechDrawStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/TechDrawStudio/main/docs/assets/real-output-gallery.jpg" alt="Galeria rzeczywistych eksportów programu" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/TechDrawStudio">TechDraw Studio</a></strong><br>Rysunki techniczne · engineering drawings</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026"><img src="https://raw.githubusercontent.com/SQ2KRR/EU1KY-Analyzer-2026/main/images/screenshots/02-single-measurement-en.png" alt="Zrzut ekranu pomiarowego z repozytorium" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026">EU1KY Analyzer 2026</a></strong><br>Wielojęzyczne oprogramowanie analizatora · multilingual firmware</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/TechDrawStudio"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/TechDrawStudio">TechDraw Studio</a></strong><br>Rysunki techniczne · Engineering drawings</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure.webp" width="440" alt="Grafika prezentacyjna obudowy TRAWIATOR RTK na podstawie zdjęć prototypu"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.1">0.5.1 Public Preview</a></td>
 </tr>
 </table>
 
-### Nowy dodatek / New workbench
+## Elektronika samochodowa · diagnostyka LPG / Automotive electronics
 
-<img src="https://raw.githubusercontent.com/SQ2KRR/EnclosureStudio/main/EnclosureStudio/zasoby/ikony/obudowa.svg" width="48" align="left" alt="Enclosure Studio icon"> **[Enclosure Studio](https://github.com/SQ2KRR/EnclosureStudio)** — obudowy elektroniki do druku 3D · electronics enclosures. [0.5.1 Public Preview](https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.1)
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32"><img src="grafiki/lpg.webp" width="440" alt="Fotografie własnego interfejsu dwukanałowego oraz rzeczywistego ekranu TFT"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32">Interfejs LPG ESP32</a></strong><br>Dwa kanały · Bluetooth · Wi-Fi</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics"><img src="grafiki/brc.webp" width="440" alt="Fotografie rzeczywistego interfejsu BRC i jego wyświetlacza OLED"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics">BRC Sequent 32 Diagnostics</a></strong><br>Interfejs K-Line · Aplikacja Android</td>
+</tr>
+</table>
 
-<sub>Zdjęcia prototypów, zrzuty programów i eksporty CAD z publicznych repozytoriów. / Project photographs, screenshots and CAD outputs. See individual repositories for limitations and credits.</sub>
+## Radiotechnika · pomiary RF / Radio &amp; RF measurements
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026"><img src="grafiki/eu1ky.webp" width="440" alt="Rzeczywisty ekran pomiarowy oprogramowania analizatora EU1KY"></a></td>
+<td width="50%" valign="middle"><strong><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026">EU1KY Analyzer 2026</a></strong><br>Wielojęzyczne oprogramowanie analizatora antenowego · Multilingual antenna analyzer firmware.<br>STM32F746G-DISCO</td>
+</tr>
+</table>
+
+<sub>Studio: grafiki prezentacyjne; elektronika LPG: fotografie prototypów; EU1KY: zrzut ekranu z repozytorium. / Studio: illustrative artwork; LPG: actual prototype photos; EU1KY: repository screenshot. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
