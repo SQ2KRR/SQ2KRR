@@ -21,4 +21,8 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 </table>
 
+### Nowy dodatek / New workbench
+
+<img src="https://raw.githubusercontent.com/SQ2KRR/EnclosureStudio/main/EnclosureStudio/zasoby/ikony/obudowa.svg" width="48" align="left" alt="Enclosure Studio icon"> **[Enclosure Studio](https://github.com/SQ2KRR/EnclosureStudio)** — obudowy elektroniki do druku 3D · electronics enclosures. [0.5.0 Public Preview](https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.0)
+
 <sub>Zdjęcia prototypów, zrzuty programów i eksporty CAD z publicznych repozytoriów. / Project photographs, screenshots and CAD outputs. See individual repositories for limitations and credits.</sub>
