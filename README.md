@@ -3,20 +3,16 @@
 
 Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne oraz dodatki CAD. / I build and document practical engineering tools.
 
-## FreeCAD · projektowanie / design
+## Projekty publiczne / Public projects
 
 <table>
+<tr><th width="50%">FreeCAD · projektowanie / design</th><th width="50%">Elektronika · radio / electronics &amp; RF</th></tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/SurfaceStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/SurfaceStudio/main/docs/media/organic.png" alt="Rzeczywista sesja FreeCAD" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/SurfaceStudio">Surface Studio</a></strong><br>Faktury 3D i moletowanie · real 3D textures</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/ThreadStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/ThreadStudio/main/grafiki/profile/auto/UNC.svg" alt="Zarys gwintu UNC z katalogu projektu" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/ThreadStudio">Thread Studio</a></strong><br>Gwinty parametryczne · parametric threads</td>
-</tr>
-</table>
-
-## Elektronika i diagnostyka / electronics
-
-<table>
-<tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32"><img src="https://raw.githubusercontent.com/SQ2KRR/Interfejs-LPG-ESP32/main/images/prototyp.jpg" alt="Własny prototyp i ekran TFT" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32">Interfejs LPG ESP32</a></strong><br>Dwa kanały · Bluetooth · Wi-Fi</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/ThreadStudio"><img src="https://raw.githubusercontent.com/SQ2KRR/ThreadStudio/main/grafiki/profile/auto/UNC.svg" alt="Zarys gwintu UNC z katalogu projektu" height="150"></a><br><strong><a href="https://github.com/SQ2KRR/ThreadStudio">Thread Studio</a></strong><br>Gwinty parametryczne · parametric threads</td>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics"><img src="https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/media/interfejs-w-pojezdzie.jpg" height="150" alt="Rzeczywisty interfejs BRC"><img src="https://raw.githubusercontent.com/SQ2KRR/BRC-Sequent32-Diagnostics/main/media/oled-ruch-danych.jpg" height="150" alt="OLED prototypu"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics">BRC Sequent 32 Diagnostics</a></strong><br>Własny interfejs K-Line · Android</td>
 </tr>
 <tr>
