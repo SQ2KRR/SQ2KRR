@@ -12,7 +12,10 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/TechDrawStudio"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/TechDrawStudio">TechDraw Studio</a></strong><br>Rysunki techniczne · Engineering drawings</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure-montaz.webp" width="440" alt="Grafika prezentacyjna montażu elektroniki w obudowie TRAWIATOR RTK"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.1">0.5.1 Public Preview</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio">0.6.0 Public Preview</a></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/AntennaStudio"><img src="grafiki/antenna.png" width="440" alt="Rzeczywisty podgląd generatora anten QFH w FreeCAD"></a><br><strong><a href="https://github.com/SQ2KRR/AntennaStudio">Antenna Studio</a></strong><br>Anteny GNSS, Wi-Fi i konstrukcje do druku 3D · GNSS &amp; Wi-Fi antennas<br><a href="https://github.com/SQ2KRR/AntennaStudio">0.3.3-beta.1 Public Beta</a></td>
 </tr>
 </table>
 
@@ -34,4 +37,4 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 </table>
 
-<sub>Studio: grafiki prezentacyjne; elektronika LPG: fotografie prototypów; EU1KY: zrzut ekranu z repozytorium. / Studio: illustrative artwork; LPG: actual prototype photos; EU1KY: repository screenshot. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
+<sub>Surface, Thread i TechDraw: grafiki prezentacyjne; Enclosure i LPG: fotografie prototypów; Antenna i EU1KY: zrzuty ekranów. / Surface, Thread and TechDraw: illustrative artwork; Enclosure and LPG: actual prototype photos; Antenna and EU1KY: screenshots. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
