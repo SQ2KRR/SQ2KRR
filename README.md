@@ -12,7 +12,7 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/TechDrawStudio"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/TechDrawStudio">TechDraw Studio</a></strong><br>Rysunki techniczne · Engineering drawings</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure.webp" width="440" alt="Grafika prezentacyjna obudowy TRAWIATOR RTK na podstawie zdjęć prototypu"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.1">0.5.1 Public Preview</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure-montaz.webp" width="440" alt="Grafika prezentacyjna montażu elektroniki w obudowie TRAWIATOR RTK"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio/releases/tag/v0.5.1">0.5.1 Public Preview</a></td>
 </tr>
 </table>
 
