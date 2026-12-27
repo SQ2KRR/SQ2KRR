@@ -3,19 +3,19 @@
 
 Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne oraz dodatki CAD. / I build and document practical engineering tools.
 
-## FreeCAD Studio · projektowanie i druk 3D / CAD &amp; 3D printing
+## Dodatki FreeCAD · projektowanie i druk 3D / CAD &amp; 3D printing
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/SurfaceStudio"><img src="grafiki/surface.webp" width="440" alt="Grafika prezentacyjna — powierzchnie moletowane"></a><br><strong><a href="https://github.com/SQ2KRR/SurfaceStudio">Surface Studio</a></strong><br>Faktury 3D i moletowanie · Real 3D textures</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/ThreadStudio"><img src="grafiki/thread.webp" width="440" alt="Grafika prezentacyjna — gwinty i nakrętka"></a><br><strong><a href="https://github.com/SQ2KRR/ThreadStudio">Thread Studio</a></strong><br>Gwinty parametryczne · Parametric threads</td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/surface.webp" width="440" alt="Grafika prezentacyjna — powierzchnie moletowane"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong><br>Faktury 3D i moletowanie · Real 3D textures<br><a href="https://github.com/SQ2KRR/WzoryPowierzchni">1.0.0</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/thread.webp" width="440" alt="Grafika prezentacyjna — gwinty i nakrętka"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong><br>Gwinty parametryczne · Parametric threads<br><a href="https://github.com/SQ2KRR/Gwintownik">0.5.2-dev-katalog1 · wersja rozwojowa / Development preview</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/TechDrawStudio"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/TechDrawStudio">TechDraw Studio</a></strong><br>Rysunki techniczne · Engineering drawings</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/EnclosureStudio"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/EnclosureStudio">Enclosure Studio</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/EnclosureStudio">0.6.1 Public Preview</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong><br>Rysunki techniczne · Engineering drawings<br><a href="https://github.com/SQ2KRR/RysunekTechniczny">1.0.10 · wersja testowa / Preview</a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/GeneratorPudelek">2.0</a></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/AntennaStudio"><img src="grafiki/antenna.png" width="440" alt="Rzeczywisty podgląd generatora anten QFH w FreeCAD"></a><br><strong><a href="https://github.com/SQ2KRR/AntennaStudio">Antenna Studio</a></strong><br>Anteny GNSS, Wi-Fi i konstrukcje do druku 3D · GNSS &amp; Wi-Fi antennas<br><a href="https://github.com/SQ2KRR/AntennaStudio">0.3.3-beta.1 Public Beta</a></td>
+<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/antenna-prototyp.webp" width="660" alt="Własnoręcznie wykonana antena QFH — widok z boku oraz z góry"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong><br>Projektowanie anten, symulacje i druk 3D · Antenna design, simulation &amp; 3D printing<br><a href="https://github.com/SQ2KRR/GeneratorAnten">2.1</a></td>
 </tr>
 </table>
 
@@ -37,4 +37,4 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 </table>
 
-<sub>Surface, Thread i TechDraw: grafiki prezentacyjne; Enclosure i LPG: fotografie prototypów; Antenna i EU1KY: zrzuty ekranów. / Surface, Thread and TechDraw: illustrative artwork; Enclosure and LPG: actual prototype photos; Antenna and EU1KY: screenshots. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
+<sub>Wzory Powierzchni, Gwintownik i Rysunek Techniczny: grafiki prezentacyjne; Generator Pudełek, Generator Anten i LPG: fotografie prototypów; EU1KY: zrzut ekranu. / Surface patterns, threads and drawings: illustrative artwork; enclosure, antenna and LPG projects: actual prototype photos; EU1KY: screenshot. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
