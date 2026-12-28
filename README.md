@@ -25,6 +25,14 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 
 <sub>Wersje odpowiadają aktualnym wydaniom poszczególnych dodatków. Pełne oznaczenia kompilacji, w tym przyrostki rozwojowe, oraz stan testów znajdziesz w repozytoriach. / Versions reflect the current project editions. Full build identifiers and test status are available in the repositories.</sub>
 
+## TRAWIATOR RTK — stacja bazowa / Base station
+
+<a href="https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs"><img src="https://raw.githubusercontent.com/SQ2KRR/GeneratorPudelek/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs/01_widok_rozstrzelony.webp" width="880" alt="Rzeczywisty prototyp stacji bazowej RTK z anteną, korpusem i elektroniką"></a>
+
+Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany według wcześniejszego projektu. / Physical prototype of a GNSS RTK base station, showing printed antenna support, enclosure and removable electronics carrier.
+
+[Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
+
 ## Elektronika samochodowa · diagnostyka LPG / Automotive electronics
 
 <table>
