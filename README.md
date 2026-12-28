@@ -42,3 +42,11 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </table>
 
 <sub>Wzory Powierzchni, Gwintownik i Rysunek Techniczny: grafiki prezentacyjne; Generator Pudełek, Generator Anten i LPG: fotografie prototypów; EU1KY: zrzut ekranu. / Surface patterns, threads and drawings: illustrative artwork; enclosure, antenna and LPG projects: actual prototype photos; EU1KY: screenshot. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
+
+## Statywy / Tripods
+
+[Statywy 0.4](https://github.com/SQ2KRR/Statywy) – składany statyw Mini QFH, generator FreeCAD i modele do druku 3D.
+
+## Licencje / Licences
+
+Własna treść profilu: [MIT](LICENSE). Licencje poszczególnych projektów oraz cudzych materiałów pozostają wskazane w ich repozytoriach. / Original profile content: MIT. Individual project and third-party licences are specified in their respective repositories.
