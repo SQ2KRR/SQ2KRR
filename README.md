@@ -12,18 +12,18 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong><br>Rysunki techniczne · Engineering drawings<br><a href="https://github.com/SQ2KRR/RysunekTechniczny">Wersja / Version 1.0.10</a><br><sub>Testowa / Preview</sub></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/GeneratorPudelek/releases/tag/v3.0">Wersja / Version 3.0</a><br><sub>Do prób wydruku / Print testing pending</sub></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/GeneratorPudelek/releases/tag/v3.1">Wersja / Version 3.1</a><br><sub>Do prób wydruku / Print testing pending</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/antenna-prototyp.webp" width="660" alt="Własnoręcznie wykonana antena QFH — widok z boku oraz z góry"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong><br>Projektowanie anten, symulacje i druk 3D · Antenna design, simulation &amp; 3D printing<br><a href="https://github.com/SQ2KRR/GeneratorAnten">Wersja / Version 4.0</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
+<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/antenna-prototyp.webp" width="660" alt="Własnoręcznie wykonana antena QFH — widok z boku oraz z góry"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong><br>Projektowanie anten, symulacje i druk 3D · Antenna design, simulation &amp; 3D printing<br><a href="https://github.com/SQ2KRR/GeneratorAnten/releases/tag/v7.1">Wersja / Version 7.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/releases/tag/v2.4">Wersja / Version 2.4</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/v1.0/dokumentacja/obrazy/obudowa.png" width="440" alt="Rzeczywisty podgląd CAD obudowy z uszczelką"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.0">Wersja / Version 1.0</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/releases/tag/v2.5">Wersja / Version 2.5</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/v1.0/dokumentacja/obrazy/obudowa.png" width="440" alt="Rzeczywisty podgląd CAD obudowy z uszczelką"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.1">Wersja / Version 1.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
 </tr>
 </table>
 
-<sub>Wersje odpowiadają aktualnym wydaniom poszczególnych dodatków. Pełne oznaczenia kompilacji, w tym przyrostki rozwojowe, oraz stan testów znajdziesz w repozytoriach. / Versions reflect the current project editions. Full build identifiers and test status are available in the repositories.</sub>
+<sub>Wersje odpowiadają aktualnym wydaniom poszczególnych dodatków. Nowe wydania Generatora Anten, Generatora Pudełek, Modelarstwa, Uszczelek i Statywów są wydaniami testowymi z poprawką okna ustawień. Pełne oznaczenia kompilacji, w tym przyrostki rozwojowe, oraz stan testów znajdziesz w repozytoriach. / Versions reflect the current project editions. Full build identifiers and test status are available in the repositories.</sub>
 
 ## TRAWIATOR RTK — stacja bazowa / Base station
 
@@ -55,8 +55,8 @@ Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany wed
 
 ## Statywy / Tripods
 
-[Statywy](https://github.com/SQ2KRR/Statywy) · [Wersja / Version 0.4](https://github.com/SQ2KRR/Statywy/releases/latest) – składany statyw Mini QFH, generator FreeCAD i modele do druku 3D.
+[Statywy](https://github.com/SQ2KRR/Statywy) · [Wersja / Version 0.5](https://github.com/SQ2KRR/Statywy/releases/tag/v0.5) – składany statyw Mini QFH, generator FreeCAD i modele do druku 3D.
 
 ## Licencje / Licences
 
-Własna treść profilu: [MIT](LICENSE). Licencje poszczególnych projektów oraz cudzych materiałów pozostają wskazane w ich repozytoriach. / Original profile content: MIT. Individual project and third-party licences are specified in their respective repositories.
+Własny kod i własne materiały publikowane są na licencji [MIT](LICENSE). Licencje zależności i cudzych materiałów pozostają niezmienione; szczegóły w repozytoriach. / Original code and original materials are published under MIT. Third-party licence terms remain unchanged.
