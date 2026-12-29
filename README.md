@@ -18,7 +18,7 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 <td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/antenna-prototyp.webp" width="660" alt="Własnoręcznie wykonana antena QFH — widok z boku oraz z góry"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong><br>Projektowanie anten, symulacje i druk 3D · Antenna design, simulation &amp; 3D printing<br><a href="https://github.com/SQ2KRR/GeneratorAnten">Wersja / Version 4.0</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/releases/tag/v2.0">Wersja / Version 2.0</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/tree/main">Wersja / Version 2.4</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/v1.0/dokumentacja/obrazy/obudowa.png" width="440" alt="Rzeczywisty podgląd CAD obudowy z uszczelką"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.0">Wersja / Version 1.0</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
 </tr>
 </table>
@@ -31,7 +31,7 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 
 Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany według wcześniejszego projektu. / Physical prototype of a GNSS RTK base station, showing printed antenna support, enclosure and removable electronics carrier.
 
-[Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
+[Poprawione sanki NodeMCU / Updated NodeMCU carrier (29.12.2026)](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/wydania/Stacja_BS_sanki_poprawka_2026-12-29.zip) · [Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
 
 ## Elektronika samochodowa · diagnostyka LPG / Automotive electronics
 
