@@ -2,19 +2,19 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "0.7",
+ "wersja": "0.8",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 26.3",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.7.zip",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.8.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ThreadStudioWorkbench",
   "ikona": "thread.svg",
   "freecad": "26.3.0",
   "data": "2026-12-30",
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -89,7 +89,7 @@
   "kroki": [
    "Otwórz model z bryłą. Panel z zakładką **Gwint wewnętrzny** pojawi się sam.",
    "Kliknij miejsce otworu na ścianie albo zaznacz szkic z okręgami.",
-   "Wybierz rodzinę, rozmiar i model. Do druku 3D służy model **Ze zwojami FDM**.",
+   "Wybierz rodzinę, rozmiar i model. Do druku 3D służy model **Ze zwojami · luz pod druk FDM**.",
    "Naciśnij **Utwórz otwór**. Wydrukuj małą próbkę i skręć ją ze śrubą, zanim wydrukujesz całą część."
   ]
  },
@@ -119,10 +119,10 @@
    "Do not use for pressurised, food-contact or safety-critical connections."
   ],
   "kroki": [
-   "Open a model with a solid. The panel opens on the **Gwint wewnętrzny** (internal thread) tab.",
+   "Open a model with a solid. The panel opens on the **Internal thread** tab.",
    "Click the hole position on a face, or select a sketch with circles.",
-   "Choose the family, size and model. For 3D printing use the **Ze zwojami FDM** (FDM thread) model.",
-   "Press **Utwórz otwór** (create hole). Print a small sample and try it with a screw before printing the whole part."
+   "Choose the family, size and model. For 3D printing use the **With turns · clearance for FDM printing** model.",
+   "Press **Create hole**. Print a small sample and try it with a screw before printing the whole part."
   ]
  },
  "ru": {
@@ -151,10 +151,10 @@
    "Не используйте для соединений под давлением, контактирующих с пищей или отвечающих за безопасность."
   ],
   "kroki": [
-   "Откройте модель с телом. Панель откроется на вкладке **Gwint wewnętrzny** (внутренняя резьба).",
+   "Откройте модель с телом. Панель откроется на вкладке **Внутр. резьба**.",
    "Щёлкните место отверстия на грани или выберите эскиз с окружностями.",
-   "Выберите семейство, размер и модель. Для 3D-печати используйте модель **Ze zwojami FDM** (резьба для FDM).",
-   "Нажмите **Utwórz otwór** (создать отверстие). Напечатайте небольшой образец и проверьте его винтом, прежде чем печатать всю деталь."
+   "Выберите семейство, размер и модель. Для 3D-печати используйте модель **С витками · зазор для печати FDM**.",
+   "Нажмите **Создать отверстие**. Напечатайте небольшой образец и проверьте его винтом, прежде чем печатать всю деталь."
   ]
  }
 }

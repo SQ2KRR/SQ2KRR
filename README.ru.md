@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md">Statywy</a></strong> 1.9 · для испытаний<br>Складные штативы, держатели телефона, штанги и корпуса микрофонов под 3D-печать.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 0.7 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 0.8 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny</a></strong> 1.3 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
