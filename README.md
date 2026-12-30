@@ -15,7 +15,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong> 7.2 · do prób<br>Projektowanie anten: wymiary, symulacja i części do druku 3D.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong> 3.1 · do prób<br>Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong> 3.2 · do prób<br>Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong> 3.2 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
 </tr>
 <tr>
