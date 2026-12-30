@@ -80,7 +80,22 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 3. Program działa bez internetu, konta i telemetrii, jeśli łączność nie jest jego zadaniem.
 4. Błąd mówi, co poprawić.
 
-## 9. Kod
+## 9. Zanim coś wydrukujesz
+
+Dotyczy każdej części do druku i każdego urządzenia, które ma być złożone.
+
+1. **Najpierw pytania, potem rysunek.** Do czego to mocujemy, z której strony wychodzi kabel, gdzie jest góra, co będzie wymieniane? Czego nie wiemy, o to pytamy.
+2. **Modelujemy też to, czego nie drukujemy.** Maszt, opaski, dławik z nakrętką, wtyki, przewody i łby wkrętów są w złożeniu jako bryły zastępcze. Kolizja z nimi jest takim samym błędem jak kolizja dwóch części.
+3. **Każdy otwór ma cel i drogę.** Dla każdego przewodu sprawdzamy całą trasę od złącza do złącza, z miejscem na wtyk i łuk. Sam otwór niczego nie załatwia.
+4. **Montaż na sucho.** Spisujemy kolejność składania i przy każdym kroku sprawdzamy, czy wejdą palce i śrubokręt, czy przewód da się jeszcze podłączyć i czy całość da się rozebrać.
+5. **Jeden obrazek przed szczegółami.** Właściciel ogląda całość na docelowym miejscu, z kablami. Szczegóły powstają po jego zgodzie.
+6. **Mała próbka przed dużym wydrukiem.** Najpierw drukujemy same newralgiczne miejsca: gwint, zatrzask, styk dwóch części, wyjście przewodu.
+7. **Test sprawdza użycie, a nie założenie.** Dla urządzenia piszemy próbę z masztem, przewodami i dławikiem. Do pierwszego złożenia projekt ma dopisek „niezłożony, sprawdzony tylko w programie”.
+8. **Błąd zostawia zasadę.** Gdy złożenie ujawni błąd, wpisujemy go do znanych błędów projektu i dodajemy próbę, która by go wykryła.
+
+Skąd ten rozdział: obudowa stacji BS przeszła wszystkie testy, a nie dało się jej przypiąć do prostego masztu ani wyprowadzić przewodu anteny. Testy sprawdzały bryły i elektronikę, ale nie maszt i przewody.
+
+## 10. Kod
 
 1. Identyfikatory są po polsku, bez ogonków: `pobierz_dane`, `StanProjektu`. Komentarze i komunikaty mają pełną polszczyznę.
 2. Komentarz wyjaśnia dlaczego, a nie co.
@@ -88,13 +103,13 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 4. Istotna zmiana ma test.
 5. Regułę wolno złamać, jeśli służy to prostocie. Wtedy komentarz mówi dlaczego.
 
-## 10. Licencja
+## 11. Licencja
 
 1. Własny kod i dokumentacja są na licencji MIT, z plikiem `LICENSE` w repozytorium i w każdej paczce.
 2. Projekt, który rozwija cudzy kod, zachowuje jego licencję i wymienia autorów. Dlatego EU1KY Analyzer 2026 jest na GPL v3.
 3. Biblioteki, czcionki i zdjęcia innych autorów zachowują swoje licencje i podpisy.
 
-## 11. Wydanie nowej wersji
+## 12. Wydanie nowej wersji
 
 1. Zmień numer w kodzie i uruchom testy.
 2. Dopisz zmiany do `CHANGELOG.md` i zaktualizuj `STAN_PROJEKTU.md`, jeśli projekt go ma.
@@ -105,12 +120,12 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 
 Plików `README` nie poprawia się ręcznie, bo następne uruchomienie skryptu cofnie zmianę.
 
-## 12. Nowy projekt
+## 13. Nowy projekt
 
 1. Utwórz repozytorium z plikami `LICENSE`, `CHANGELOG.md` i `AGENTS.md`.
 2. Skopiuj plik podobnego projektu w `standard/projekty/` i zmień dane.
 3. Uruchom `python SQ2KRR/standard/zbuduj.py --banery`.
 
-## 13. Zmiana konstytucji
+## 14. Zmiana konstytucji
 
 Zasady zmienia właściciel konta. Zmiana trafia najpierw tutaj, a dopiero potem do projektów.
