@@ -19,7 +19,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 3.2 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 1.8 · for testing<br>Folding tripods, phone holders, booms and microphone housings for 3D printing.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 1.9 · for testing<br>Folding tripods, phone holders, booms and microphone housings for 3D printing.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md">Gwintownik</a></strong> 0.7 · in development<br>Parametric threads in FreeCAD, including threads for 3D printing.</td>
 </tr>
 <tr>
