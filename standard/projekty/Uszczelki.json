@@ -2,12 +2,12 @@
  "nazwa": "Uszczelki",
  "kolejnosc": 3,
  "dziedzina": "freecad",
- "wersja": "3.2",
+ "wersja": "3.3",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.2.zip",
+ "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.3.zip",
  "dodatek": {
   "folder": "",
   "klasa": "UszczelkiWorkbench",
@@ -87,7 +87,7 @@
    "Dobór z pomiarów: O-ringi, czapki, pokrywy, wałki, przewody, krawędzie blachy, rurki i przyssawki",
    "26 przekrojów, uszczelki płaskie, przepusty, zaślepki, kapturki, korki, V-ringi, membrany i mieszki",
    "Przyssawki z uchem, uchwytem na wężyk lub przyłączem podciśnienia; do chwytaka mocujesz je pierścieniem E albo segerem",
-   "Dźwignie do przyssawek: pięć rączek, moletowany chwyt i oś ze śruby, pręta albo gwoździa 3, 4 lub 5 mm",
+   "Mechanizm napinający przyssawkę z pokrętłem do regulacji skoku; pięć rączek i oś ze śruby, pręta albo gwoździa 3, 4 lub 5 mm",
    "Panel mówi, czy wydruk obejdzie się bez podpór; rowki i obliczenia zgniotu, wypełnienia oraz rozciągnięcia",
    "Eksport 3MF, STL i STEP oraz profile dla Bambu Studio, OrcaSlicera i PrusaSlicera"
   ],
@@ -120,7 +120,7 @@
    "Selection from measurements: O-rings, caps, covers, shafts, cables, sheet edges, tubes and suction cups",
    "26 cross-sections, flat gaskets, grommets, plugs, tube caps, V-rings, diaphragms and bellows",
    "Suction cups with a pull loop, a hose holder or a vacuum port; an E-ring or circlip secures them in a gripper plate",
-   "Suction cup levers: five handles, a knurled grip and a 3, 4 or 5 mm pin made from a screw, rod or nail",
+   "Lever tensioning mechanism for suction cups with a stroke-adjusting knob, five handles and a 3, 4 or 5 mm pin made from a screw, rod or nail",
    "The panel tells you whether a print needs supports; grooves and calculations of squeeze, groove fill and stretch",
    "3MF, STL and STEP export, with profiles for Bambu Studio, OrcaSlicer and PrusaSlicer"
   ],
@@ -153,7 +153,7 @@
    "Подбор по замерам: кольца O-ring, колпаки, крышки, валы, кабели, кромки листа, трубки и присоски",
    "26 сечений, плоские прокладки, проходные втулки, заглушки, колпачки, V-образные кольца, мембраны и сильфоны",
    "Присоски с ушком, держателем шланга или вакуумным штуцером; в пластине захвата их фиксирует кольцо E или стопорное кольцо",
-   "Рычаги для присосок: пять ручек, накатка и ось 3, 4 или 5 мм из винта, прутка или гвоздя",
+   "Рычажный механизм натяжения присоски с регулировкой хода, пять ручек и ось 3, 4 или 5 мм из винта, прутка или гвоздя",
    "Панель сообщает, нужны ли поддержки; канавки и расчёт сжатия, заполнения канавки и растяжения",
    "Экспорт в 3MF, STL и STEP, профили для Bambu Studio, OrcaSlicer и PrusaSlicer"
   ],

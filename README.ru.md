@@ -15,7 +15,7 @@
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md">Generator Anten</a></strong> 7.3 · для испытаний<br>Проектирование антенн: размеры, моделирование и детали для 3D-печати.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md">Uszczelki</a></strong> 3.2 · для испытаний<br>Уплотнения и присоски из TPU для 3D-печати, подобранные по вашим замерам.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md">Uszczelki</a></strong> 3.3 · для испытаний<br>Уплотнения и присоски из TPU для 3D-печати, подобранные по вашим замерам.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.ru.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.ru.md">Modelarstwo</a></strong> 3.3 · для испытаний<br>Модели транспорта и самолётов для 3D-печати, с деталями и инструкцией по сборке.</td>
 </tr>
 <tr>
