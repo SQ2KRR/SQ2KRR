@@ -1,0 +1,123 @@
+{
+ "nazwa": "Uszczelki",
+ "kolejnosc": 3,
+ "dziedzina": "freecad",
+ "wersja": "2.0",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.1+",
+ "pobierz": "https://github.com/SQ2KRR/Uszczelki/releases",
+ "baner": {
+  "zdjecia": [
+   "Uszczelki/dokumentacja/obrazy/wydruki/uszczelka-wargowa-01-prezentacja.webp"
+  ],
+  "polozenie": "25% 50%"
+ },
+ "obrazy": [
+  "dokumentacja/obrazy/wydruki/dwa-pierscienie-prezentacja.webp",
+  "dokumentacja/obrazy/panel.png",
+  "dokumentacja/obrazy/wycinek.png"
+ ],
+ "dokumenty": [
+  [
+   "dokumentacja/INSTRUKCJA.md",
+   "Instrukcja",
+   "User guide (Polish)",
+   "Инструкция (на польском)"
+  ],
+  [
+   "dokumentacja/BIBLIOTEKA_PRZEKROJOW.md",
+   "Biblioteka przekrojów",
+   "Section library (Polish)",
+   "Библиотека сечений (на польском)"
+  ],
+  [
+   "STAN_PROJEKTU.md",
+   "Co sprawdzono",
+   "Test status (Polish)",
+   "Что проверено (на польском)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Uszczelki z TPU i TPE do druku 3D, dobrane do Twoich pomiarów.",
+  "opis": "Wpisujesz wymiary z suwmiarki, a dodatek dobiera uszczelkę, rowek i ustawienia druku. Działa bez internetu.",
+  "mozliwosci": [
+   "26 przekrojów: O-ringi, profile wargowe, komorowe, krawędziowe i inne",
+   "Uszczelki płaskie, przepusty, zaślepki, membrany i mieszki",
+   "Rowki, próbki i obliczenia zgniotu, wypełnienia oraz rozciągnięcia",
+   "Dopasowanie do ściany, krawędzi, szkicu, wałka lub otworu",
+   "Eksport 3MF, STL i STEP oraz profile dla Bambu Studio, OrcaSlicera i PrusaSlicera"
+  ],
+  "podpisy": [
+   "Próbne wydruki pierścieni wargowych",
+   "Panel doboru uszczelki",
+   "Uszczelka w rowku, model CAD"
+  ],
+  "instalacja": [
+   "W konsoli Pythona FreeCAD wpisz `App.getUserAppDataDir()`, żeby poznać folder danych.",
+   "Usuń stary folder `Mod/Uszczelki`, jeśli istnieje, i rozpakuj paczkę do `Mod`.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Uszczelki**."
+  ],
+  "ograniczenia": [
+   "**Uszczelka z drukarki nie zastępuje fabrycznej.** Nie nadaje się do gazu, LPG, hydrauliki wysokociśnieniowej, hamulców, urządzeń medycznych ani innych zastosowań, w których przeciek zagraża ludziom.",
+   "Pierwsze pierścienie wydrukowano. Próby szczelności jeszcze nie było."
+  ]
+ },
+ "en": {
+  "haslo": "3D-printable TPU and TPE seals, matched to your measurements.",
+  "opis": "Enter your caliper readings and the add-on selects the seal, groove and print settings. It works offline.",
+  "mozliwosci": [
+   "26 cross-sections: O-rings, lip, hollow, edge profiles and more",
+   "Flat gaskets, grommets, plugs, diaphragms and bellows",
+   "Grooves, test samples and calculations of squeeze, groove fill and stretch",
+   "Fitting to a face, edge, sketch, shaft or bore",
+   "3MF, STL and STEP export, with profiles for Bambu Studio, OrcaSlicer and PrusaSlicer"
+  ],
+  "podpisy": [
+   "Test prints of lip-seal rings",
+   "Seal selection panel",
+   "Seal in its groove, CAD model"
+  ],
+  "instalacja": [
+   "Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Remove the old `Mod/Uszczelki` folder if there is one, then extract the package into `Mod`.",
+   "Restart FreeCAD and select the **Uszczelki** workbench."
+  ],
+  "ograniczenia": [
+   "**A printed seal does not replace a factory-made one.** Do not use it for gas, LPG, high-pressure hydraulics, brakes, medical devices or anything else where a leak could endanger people.",
+   "The first rings have been printed. Leak tightness has not been tested yet."
+  ]
+ },
+ "ru": {
+  "haslo": "Уплотнения из TPU и TPE для 3D-печати, подобранные по вашим замерам.",
+  "opis": "Введите размеры, снятые штангенциркулем, а дополнение подберёт уплотнение, канавку и настройки печати. Работает без интернета.",
+  "mozliwosci": [
+   "26 сечений: кольца круглого сечения, манжетные, камерные, кромочные и другие",
+   "Плоские прокладки, проходные втулки, заглушки, мембраны и сильфоны",
+   "Канавки, пробные образцы и расчёт сжатия, заполнения канавки и растяжения",
+   "Привязка к грани, кромке, эскизу, валу или отверстию",
+   "Экспорт в 3MF, STL и STEP, профили для Bambu Studio, OrcaSlicer и PrusaSlicer"
+  ],
+  "podpisy": [
+   "Пробная печать манжетных колец",
+   "Панель подбора уплотнения",
+   "Уплотнение в канавке, модель CAD"
+  ],
+  "instalacja": [
+   "Выполните `App.getUserAppDataDir()` в консоли Python FreeCAD, чтобы узнать папку данных.",
+   "Удалите старую папку `Mod/Uszczelki`, если она есть, и распакуйте архив в `Mod`.",
+   "Перезапустите FreeCAD и выберите верстак **Uszczelki**."
+  ],
+  "ograniczenia": [
+   "**Напечатанное уплотнение не заменяет заводское.** Не используйте его для газа, ГБО, гидравлики высокого давления, тормозов, медицинских устройств и везде, где утечка опасна для людей.",
+   "Первые кольца напечатаны. Герметичность ещё не проверялась."
+  ]
+ }
+}

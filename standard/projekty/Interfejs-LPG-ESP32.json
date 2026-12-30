@@ -1,0 +1,127 @@
+{
+ "nazwa": "Interfejs LPG ESP32",
+ "kolejnosc": 1,
+ "dziedzina": "elektronika",
+ "wersja": "0.17.1",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "docs",
+ "wymaga": "ESP32-WROOM-32, ST7735",
+ "pobierz": "https://github.com/SQ2KRR/Interfejs-LPG-ESP32/releases/tag/v0.17.1-public",
+ "baner": {
+  "zdjecia": [
+   "SQ2KRR/grafiki/lpg.webp"
+  ],
+  "polozenie": "50% 50%",
+  "dopasowanie": "contain"
+ },
+ "obrazy": [
+  "images/dwa-kanaly.jpg",
+  "images/menu.jpg",
+  "images/pomiary.jpg"
+ ],
+ "dokumenty": [
+  [
+   "docs/Instrukcja_PL.pdf",
+   "Instrukcja PDF",
+   "User guide, PDF (Polish)",
+   "Инструкция, PDF (на польском)"
+  ],
+  [
+   "docs/INSTALACJA.md",
+   "Instalacja",
+   "Installation",
+   "Установка (на английском)"
+  ],
+  [
+   "STAN_PROJEKTU.md",
+   "Stan projektu",
+   "Project status (Polish)",
+   "Состояние проекта (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Dwukanałowy interfejs diagnostyczny LPG z ekranem, Bluetooth i Wi-Fi.",
+  "opis": "Jedno urządzenie do różnych instalacji gazowych. Przekazuje dane między sterownikiem a programem na komputerze lub telefonie, a ustawienia zmieniasz na jego ekranie.",
+  "mozliwosci": [
+   "Jeden lub dwa niezależne kanały UART",
+   "Bluetooth Classic SPP oraz Wi-Fi 2,4 GHz (TCP 5001 i 5002)",
+   "34 profile fabryczne i 8 miejsc na własne",
+   "Ręczny wybór prędkości i formatu oraz zamiana RX/TX",
+   "Liczniki transmisji, błędów i sesji"
+  ],
+  "podpisy": [
+   "Dwa kanały",
+   "Menu ustawień",
+   "Pomiary diagnostyczne"
+  ],
+  "instalacja": [
+   "Pobierz gotowy firmware (BIN) lub źródła PlatformIO z wydania.",
+   "Wgraj program przez USB przy odłączonym zasilaniu z samochodu. Kroki opisuje [instrukcja instalacji](docs/INSTALACJA.md).",
+   "Sprawdź pinout i napięcia, a dopiero potem podłącz sterownik."
+  ],
+  "ograniczenia": [
+   "**Nie podawaj 12 V na GPIO ESP32.** K-Line wymaga właściwego transceivera.",
+   "Sprawdzono parametry transmisji LPGTECH TECH-324 i BRC Sequent 32. Pozostałe profile pochodzą z dokumentacji albo są próbne.",
+   "Pełnych prób sprzętowych wersji 0.17.1 nie potwierdzono. Nie zmieniaj ustawień podczas jazdy.",
+   "TCP nie ma hasła, więc używaj tylko zaufanej sieci."
+  ],
+  "niezaleznosc": "Projekt niezależny. Nazwy producentów służą tylko do wskazania zgodności."
+ },
+ "en": {
+  "haslo": "Dual-channel LPG diagnostic interface with a screen, Bluetooth and Wi-Fi.",
+  "opis": "One device for different LPG systems. It passes data between the controller and software on a computer or phone, and you change its settings on its own screen.",
+  "mozliwosci": [
+   "One or two independent UART channels",
+   "Bluetooth Classic SPP and 2.4 GHz Wi-Fi (TCP 5001 and 5002)",
+   "34 factory profiles and 8 custom slots",
+   "Manual speed and format selection, with RX/TX swap",
+   "Transmission, error and session counters"
+  ],
+  "podpisy": [
+   "Two channels",
+   "Settings menu",
+   "Diagnostic measurements"
+  ],
+  "instalacja": [
+   "Download the ready firmware (BIN) or PlatformIO source from the release.",
+   "Flash it over USB with vehicle power disconnected. See the [installation guide](docs/INSTALACJA.md) for the steps.",
+   "Check the pinout and voltages before connecting a controller."
+  ],
+  "ograniczenia": [
+   "**Never apply 12 V to the ESP32 GPIO pins.** K-Line needs a suitable transceiver.",
+   "Communication parameters are verified for LPGTECH TECH-324 and BRC Sequent 32. Other profiles come from documentation or are experimental.",
+   "Full hardware tests of version 0.17.1 have not been confirmed. Do not change settings while driving.",
+   "TCP has no password, so use a trusted network only."
+  ],
+  "niezaleznosc": "Independent project. Manufacturer names only indicate compatibility."
+ },
+ "ru": {
+  "haslo": "Двухканальный диагностический интерфейс ГБО с экраном, Bluetooth и Wi-Fi.",
+  "opis": "Одно устройство для разных систем ГБО. Оно передаёт данные между блоком управления и программой на компьютере или телефоне, а настройки меняются на его экране.",
+  "mozliwosci": [
+   "Один или два независимых канала UART",
+   "Bluetooth Classic SPP и Wi-Fi 2,4 ГГц (TCP 5001 и 5002)",
+   "34 заводских профиля и 8 мест для собственных",
+   "Ручной выбор скорости и формата, перестановка RX/TX",
+   "Счётчики передачи, ошибок и сеансов"
+  ],
+  "podpisy": [
+   "Два канала",
+   "Меню настроек",
+   "Диагностические измерения"
+  ],
+  "instalacja": [
+   "Скачайте готовую прошивку (BIN) или исходники PlatformIO из релиза.",
+   "Прошейте устройство по USB при отключённом питании от автомобиля. Шаги описаны в [инструкции](docs/INSTALACJA.md).",
+   "Проверьте распиновку и напряжения и только потом подключайте блок управления."
+  ],
+  "ograniczenia": [
+   "**Не подавайте 12 В на GPIO ESP32.** Для K-Line нужен подходящий трансивер.",
+   "Параметры связи проверены для LPGTECH TECH-324 и BRC Sequent 32. Остальные профили взяты из документации или являются пробными.",
+   "Полные аппаратные испытания версии 0.17.1 не подтверждены. Не меняйте настройки во время движения.",
+   "TCP не защищён паролем, поэтому используйте только доверенную сеть."
+  ],
+  "niezaleznosc": "Независимый проект. Названия производителей лишь указывают на совместимость."
+ }
+}

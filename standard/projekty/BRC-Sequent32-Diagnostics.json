@@ -1,0 +1,145 @@
+{
+ "nazwa": "BRC Sequent 32 Diagnostics",
+ "kolejnosc": 2,
+ "dziedzina": "elektronika",
+ "wersja": "1.0.0",
+ "stan": "zakonczona",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "Android 8.0+, ESP32",
+ "pobierz": "https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/releases/tag/v1.0.0",
+ "baner": {
+  "zdjecia": [
+   "SQ2KRR/grafiki/brc.webp"
+  ],
+  "polozenie": "50% 50%",
+  "dopasowanie": "contain"
+ },
+ "obrazy": [
+  "media/kokpit-d07.jpg",
+  "media/wykresy-wtrysku-d07.jpg",
+  "media/oled-ruch-danych.jpg"
+ ],
+ "dokumenty": [
+  [
+   "android/README.md",
+   "Aplikacja Android",
+   "Android application",
+   "Приложение Android (на английском)"
+  ],
+  [
+   "firmware/README.md",
+   "Firmware ESP32 0.12.1 (po angielsku)",
+   "ESP32 firmware 0.12.1",
+   "Прошивка ESP32 0.12.1 (на английском)"
+  ],
+  [
+   "hardware/WIRING.md",
+   "Schemat połączeń",
+   "Wiring",
+   "Схема подключения"
+  ],
+  [
+   "https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/",
+   "Instrukcja budowy (po angielsku)",
+   "Build guide",
+   "Руководство по сборке (на английском)"
+  ],
+  [
+   "https://www.youtube.com/watch?v=55X_1NelyTw",
+   "Film z próby w samochodzie",
+   "Vehicle demonstration video",
+   "Видео испытания в автомобиле"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog",
+   "История изменений"
+  ]
+ ],
+ "pl": {
+  "haslo": "Podgląd instalacji BRC Sequent 32 na telefonie, bez laptopa.",
+  "opis": "Autorska aplikacja na Androida i własny interfejs ESP32 Bluetooth z torem K-Line. Aplikacja nie łączy się z internetem i nie wymaga konta.",
+  "mozliwosci": [
+   "Kokpit z obrotami, ciśnieniem, temperaturami i czasami wtrysku",
+   "Wykresy w czasie i zapis do CSV",
+   "Stan paliwa i wskaźnik poziomu LPG, jeśli sterownik je udostępnia",
+   "Język polski, angielski, niemiecki, włoski, rosyjski i turecki",
+   "Interfejs z ekranem OLED i obudową z drukarki 3D"
+  ],
+  "podpisy": [
+   "Kokpit",
+   "Wykresy wtrysku",
+   "Interfejs z ekranem OLED"
+  ],
+  "instalacja": [
+   "Zbuduj interfejs według [schematu](hardware/WIRING.md) i wgraj [firmware](firmware/README.md).",
+   "Sparuj `BRC_KLINE_2026` w ustawieniach Bluetooth telefonu.",
+   "Zainstaluj plik APK, nadaj uprawnienia Bluetooth i wybierz interfejs."
+  ],
+  "ograniczenia": [
+   "**Używaj aplikacji do podglądu parametrów.** Regulacja, kalibracja i zapis nastaw są eksperymentalne i niesprawdzone na sprzęcie.",
+   "Przed podłączeniem ESP32 ustaw przetwornicę na 5 V. Nie podawaj 12 V na ESP32.",
+   "Nie obsługuj aplikacji podczas jazdy. Nie zastępuje ona serwisu LPG.",
+   "Projekt jest zakończony i nie jest dalej rozwijany. Źródła aplikacji w repozytorium to wersja 0.7.6."
+  ],
+  "niezaleznosc": "Projekt niezależny, niepowiązany z firmą BRC. Nazwa wskazuje tylko zgodność."
+ },
+ "en": {
+  "haslo": "Monitor a BRC Sequent 32 system on your phone, without a laptop.",
+  "opis": "An original Android application with a custom ESP32 Bluetooth and K-Line interface. The app does not use the internet or need an account.",
+  "mozliwosci": [
+   "Dashboard with engine speed, pressure, temperatures and injection times",
+   "Time graphs and CSV logging",
+   "Fuel state and LPG level, where the controller provides them",
+   "Polish, English, German, Italian, Russian and Turkish",
+   "Interface with an OLED screen and a 3D-printed case"
+  ],
+  "podpisy": [
+   "Dashboard",
+   "Injection graphs",
+   "Interface with an OLED screen"
+  ],
+  "instalacja": [
+   "Build the interface from the [wiring reference](hardware/WIRING.md) and flash the [firmware](firmware/README.md).",
+   "Pair `BRC_KLINE_2026` in the phone's Bluetooth settings.",
+   "Install the APK, grant Bluetooth permissions and select the interface."
+  ],
+  "ograniczenia": [
+   "**Use the app for monitoring.** Adjustment, calibration and writing settings are experimental and have not been verified on hardware.",
+   "Set the converter to 5 V before connecting the ESP32. Never apply 12 V to the ESP32.",
+   "Do not operate the app while driving. It does not replace professional LPG service.",
+   "The project is complete and no longer developed. The app source in this repository is version 0.7.6."
+  ],
+  "niezaleznosc": "Independent project, not affiliated with BRC. The name only indicates compatibility."
+ },
+ "ru": {
+  "haslo": "Контроль системы BRC Sequent 32 на телефоне, без ноутбука.",
+  "opis": "Авторское приложение для Android и собственный интерфейс ESP32 с Bluetooth и линией K-Line. Приложение не выходит в интернет и не требует учётной записи.",
+  "mozliwosci": [
+   "Панель с оборотами, давлением, температурами и временем впрыска",
+   "Графики по времени и запись в CSV",
+   "Вид топлива и уровень газа, если их передаёт блок управления",
+   "Польский, английский, немецкий, итальянский, русский и турецкий языки",
+   "Интерфейс с OLED-экраном и корпусом, напечатанным на 3D-принтере"
+  ],
+  "podpisy": [
+   "Панель приборов",
+   "Графики впрыска",
+   "Интерфейс с OLED-экраном"
+  ],
+  "instalacja": [
+   "Соберите интерфейс по [схеме](hardware/WIRING.md) и загрузите [прошивку](firmware/README.md).",
+   "Выполните сопряжение с `BRC_KLINE_2026` в настройках Bluetooth телефона.",
+   "Установите APK, дайте разрешения Bluetooth и выберите интерфейс."
+  ],
+  "ograniczenia": [
+   "**Используйте приложение только для наблюдения.** Регулировка, калибровка и запись настроек экспериментальны и не проверены на оборудовании.",
+   "Перед подключением ESP32 установите преобразователь на 5 В. Не подавайте 12 В на ESP32.",
+   "Не пользуйтесь приложением за рулём. Оно не заменяет сервис ГБО.",
+   "Проект завершён и больше не развивается. Исходный код приложения в репозитории — версия 0.7.6."
+  ],
+  "niezaleznosc": "Независимый проект, не связанный с компанией BRC. Название лишь указывает на совместимость."
+ }
+}

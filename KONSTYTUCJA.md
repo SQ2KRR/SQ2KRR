@@ -1,0 +1,107 @@
+# Konstytucja projektów SQ2KRR
+
+Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad nimi pracują. Gdy opis w repozytorium mówi co innego, pierwszeństwo ma ten dokument. Zasady bezpieczeństwa i techniczne konkretnego projektu obowiązują dodatkowo.
+
+## 1. Prawda
+
+1. Strona opisuje to, co istnieje. Plan nazywa się planem, a prototyp prototypem.
+2. Test programu, próba w działającym FreeCAD, wydruk i pomiar to cztery różne rzeczy. Piszemy, którą wykonano.
+3. Ostrzeżenia o bezpieczeństwie są na głównej stronie, w każdym języku. Nie skraca się ich kosztem sensu.
+4. Zdjęcie jest podpisane. Model CAD, wizualizacja i zdjęcie z wcześniejszej wersji są tak nazwane.
+
+## 2. Nazwy
+
+1. Projekt ma jedną nazwę, tę samą na stronie, w programie, w paczce i w wydaniu.
+2. Nowe dodatki do FreeCAD mają polską nazwę, która mówi, co dodatek robi.
+3. Po zmianie nazwy stara pojawia się raz w opisie: „Dawniej …”.
+4. Wewnętrznych nazw folderów i klas nie zmienia się, jeśli przestałyby się przez to otwierać zapisane projekty.
+
+## 3. Wersje
+
+1. Numer ma postać **X.Y**, na przykład 3.1. Oznaczenie w Git to `v3.1`.
+2. **X** rośnie, gdy dochodzi duża funkcja, zmienia się sposób obsługi albo starsza wersja nie otworzy nowych plików.
+3. **Y** rośnie przy każdej innej zmianie. Po X.9 jest następny numer główny.
+4. Każda wydana paczka ma nowy numer, a numer jest w nazwie pliku: `Nazwa-3.1.zip`.
+5. Wydanych paczek się nie podmienia.
+6. Projekty z numerem X.Y.Z przechodzą na X.Y przy następnym wydaniu. Starych numerów nie zmieniamy.
+
+## 4. Stan projektu
+
+| Stan | Znaczenie |
+|---|---|
+| stabilna | Autor używa jej na co dzień i nie zna błędów, które przeszkadzają w pracy |
+| do prób | Funkcje są gotowe, ale brakuje wydruków, pomiarów albo testów |
+| rozwojowa | Funkcje i pliki mogą się jeszcze zmienić |
+| zakończona | Cel osiągnięty, bez planów dalszych prac |
+
+## 5. Języki
+
+1. Strona projektu jest po polsku (`README.md`), angielsku (`README.en.md`) i rosyjsku (`README.ru.md`).
+2. Wszystkie trzy mają tę samą treść i zmieniają się razem.
+3. Dokumentacja szczegółowa może być tylko po polsku. Odnośnik mówi wtedy, w jakim jest języku.
+
+## 6. Strona projektu
+
+Kolejność jest stała:
+
+1. baner,
+2. nazwa z numerem wersji i wybór języka,
+3. jedno zdanie o tym, co projekt daje, i krótki opis,
+4. tabela: wersja, stan, wymagania, licencja,
+5. odnośnik do pobrania,
+6. trzy podpisane zdjęcia,
+7. możliwości, najwyżej pięć punktów,
+8. instalacja w trzech krokach,
+9. „Zanim użyjesz”: ograniczenia i bezpieczeństwo,
+10. dokumentacja,
+11. licencja.
+
+Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w folderze dokumentacji. Na stronę główną ich nie kopiujemy.
+
+## 7. Grafika
+
+1. Baner ma 1600 × 480 pikseli, ciemne tło `#15181b`, krój IBM Plex Sans, nazwę po lewej i zdjęcie po prawej.
+2. Kolor oznacza dziedzinę: pomarańczowy `#f2953f` – FreeCAD, niebieski `#4bb8e6` – elektronika, zielony `#7fcb6d` – radio.
+3. Na banerze nie ma numeru wersji, bo szybko się dezaktualizuje.
+4. Najpierw prawdziwe zdjęcia i zrzuty, dopiero potem wizualizacje.
+
+## 8. Program
+
+1. Każda funkcja ma podpowiedź po najechaniu myszą.
+2. Obok funkcji zaawansowanych jest tryb prosty.
+3. Program działa bez internetu, konta i telemetrii, jeśli łączność nie jest jego zadaniem.
+4. Błąd mówi, co poprawić.
+
+## 9. Kod
+
+1. Identyfikatory są po polsku, bez ogonków: `pobierz_dane`, `StanProjektu`. Komentarze i komunikaty mają pełną polszczyznę.
+2. Komentarz wyjaśnia dlaczego, a nie co.
+3. Jedna funkcja robi jedno zadanie. Wczesny powrót zamiast zagnieżdżeń. Najprostsze działające rozwiązanie.
+4. Istotna zmiana ma test.
+5. Regułę wolno złamać, jeśli służy to prostocie. Wtedy komentarz mówi dlaczego.
+
+## 10. Licencja
+
+1. Własny kod i dokumentacja są na licencji MIT, z plikiem `LICENSE` w repozytorium i w każdej paczce.
+2. Projekt, który rozwija cudzy kod, zachowuje jego licencję i wymienia autorów. Dlatego EU1KY Analyzer 2026 jest na GPL v3.
+3. Biblioteki, czcionki i zdjęcia innych autorów zachowują swoje licencje i podpisy.
+
+## 11. Wydanie nowej wersji
+
+1. Zmień numer w kodzie i uruchom testy.
+2. Dopisz zmiany do `CHANGELOG.md` i zaktualizuj `STAN_PROJEKTU.md`, jeśli projekt go ma.
+3. Zmień numer, odnośnik i treść we wszystkich językach w `standard/projekty/<repozytorium>.json`.
+4. Uruchom `python SQ2KRR/standard/zbuduj.py`. Skrypt tworzy strony i sprawdza wersje oraz odnośniki.
+5. Opublikuj wydanie `vX.Y` z paczką, a potem strony projektu i profilu.
+
+Plików `README` nie poprawia się ręcznie, bo następne uruchomienie skryptu cofnie zmianę.
+
+## 12. Nowy projekt
+
+1. Utwórz repozytorium z plikami `LICENSE`, `CHANGELOG.md` i `AGENTS.md`.
+2. Skopiuj plik podobnego projektu w `standard/projekty/` i zmień dane.
+3. Uruchom `python SQ2KRR/standard/zbuduj.py --banery`.
+
+## 13. Zmiana konstytucji
+
+Zasady zmienia właściciel konta. Zmiana trafia najpierw tutaj, a dopiero potem do projektów.

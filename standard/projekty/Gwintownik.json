@@ -1,0 +1,114 @@
+{
+ "nazwa": "Gwintownik",
+ "kolejnosc": 6,
+ "dziedzina": "freecad",
+ "wersja": "0.5.2",
+ "stan": "rozwojowa",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/archive/refs/heads/main.zip",
+ "baner": {
+  "zdjecia": [
+   "Gwintownik/grafiki/baner.webp"
+  ],
+  "polozenie": "12% 50%"
+ },
+ "obrazy": [
+  "grafiki/profile/auto/UNC.svg",
+  "grafiki/profile/tr.svg",
+  "grafiki/profile/auto/Rd.svg"
+ ],
+ "dokumenty": [
+  [
+   "INSTRUKCJA.md",
+   "Instrukcja i ograniczenia",
+   "User guide and limitations (Polish)",
+   "Инструкция и ограничения (на польском)"
+  ],
+  [
+   "grafiki/zdjecia/ATRYBUCJA.txt",
+   "Autorzy zdjęć",
+   "Photo credits",
+   "Авторы фотографий"
+  ]
+ ],
+ "pl": {
+  "haslo": "Gwinty parametryczne w FreeCAD, także do druku 3D.",
+  "opis": "Wybierasz gwint z katalogu, a dodatek tworzy go jako nową bryłę albo na wskazanym walcu. Działa bez internetu. Dawniej Thread Studio.",
+  "mozliwosci": [
+   "16 rodzin i 516 rozmiarów: M, G, PG, Tr, UNC, UNF, BSW, ACME, Rd i inne",
+   "Gwinty wewnętrzne i zewnętrzne, uproszczone lub fizyczne",
+   "Regulowany luz i warianty otworów do druku FDM",
+   "Gniazda nakrętek i wkładek termicznych",
+   "Ilustrowany katalog zastosowań: 633 pozycje"
+  ],
+  "podpisy": [
+   "Zarys UNC",
+   "Zarys Tr",
+   "Zarys Rd"
+  ],
+  "instalacja": [
+   "Pobierz ZIP, rozpakuj go i zmień nazwę folderu `Gwintownik-main` na `ThreadStudio`.",
+   "Skopiuj folder do katalogu `Mod`. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
+   "Uruchom FreeCAD ponownie. Na liście środowisk dodatek ma jeszcze starą nazwę **Thread Studio**."
+  ],
+  "ograniczenia": [
+   "To wersja rozwojowa. Żadna rodzina gwintów nie ma potwierdzonego pasowania ani pełnej zgodności z normą.",
+   "Przy zerowym luzie pary G i Tr kolidują ze sobą. Najpierw wydrukuj próbkę.",
+   "Nie używaj do połączeń ciśnieniowych, mających kontakt z żywnością ani odpowiadających za bezpieczeństwo."
+  ]
+ },
+ "en": {
+  "haslo": "Parametric threads in FreeCAD, including threads for 3D printing.",
+  "opis": "Choose a thread from the catalogue and the add-on creates it as a new body or on a selected cylinder. It works offline. Formerly Thread Studio.",
+  "mozliwosci": [
+   "16 families and 516 sizes: M, G, PG, Tr, UNC, UNF, BSW, ACME, Rd and others",
+   "Internal and external threads, simplified or physical",
+   "Adjustable clearance and hole variants for FDM printing",
+   "Nut pockets and heat-set insert seats",
+   "Illustrated catalogue of applications with 633 entries"
+  ],
+  "podpisy": [
+   "UNC profile",
+   "Tr profile",
+   "Rd profile"
+  ],
+  "instalacja": [
+   "Download and extract the ZIP, then rename the `Gwintownik-main` folder to `ThreadStudio`.",
+   "Copy the folder into `Mod`. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Restart FreeCAD. The workbench list still shows the old name, **Thread Studio**."
+  ],
+  "ograniczenia": [
+   "This is a development version. No thread family has a confirmed fit or full compliance with a standard.",
+   "G and Tr pairs interfere at zero clearance. Print a test sample first.",
+   "Do not use for pressurised, food-contact or safety-critical connections."
+  ]
+ },
+ "ru": {
+  "haslo": "Параметрические резьбы в FreeCAD, в том числе для 3D-печати.",
+  "opis": "Выберите резьбу из каталога, и дополнение создаст её как новое тело или на указанном цилиндре. Работает без интернета. Прежнее название — Thread Studio.",
+  "mozliwosci": [
+   "16 семейств и 516 размеров: M, G, PG, Tr, UNC, UNF, BSW, ACME, Rd и другие",
+   "Внутренние и наружные резьбы, упрощённые или физические",
+   "Регулируемый зазор и варианты отверстий для FDM-печати",
+   "Гнёзда под гайки и термовставки",
+   "Иллюстрированный каталог применений: 633 позиции"
+  ],
+  "podpisy": [
+   "Профиль UNC",
+   "Профиль Tr",
+   "Профиль Rd"
+  ],
+  "instalacja": [
+   "Скачайте и распакуйте ZIP, затем переименуйте папку `Gwintownik-main` в `ThreadStudio`.",
+   "Скопируйте папку в каталог `Mod`. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
+   "Перезапустите FreeCAD. В списке верстаков пока осталось старое имя **Thread Studio**."
+  ],
+  "ograniczenia": [
+   "Это версия в разработке. Ни у одного семейства резьб не подтверждены посадка и полное соответствие стандарту.",
+   "При нулевом зазоре пары G и Tr пересекаются. Сначала напечатайте образец.",
+   "Не используйте для соединений под давлением, контактирующих с пищей или отвечающих за безопасность."
+  ]
+ }
+}

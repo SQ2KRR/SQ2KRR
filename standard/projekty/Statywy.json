@@ -1,0 +1,114 @@
+{
+ "nazwa": "Statywy",
+ "kolejnosc": 5,
+ "dziedzina": "freecad",
+ "wersja": "0.8.0",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.0+",
+ "pobierz": "https://github.com/SQ2KRR/Statywy/archive/refs/heads/main.zip",
+ "baner": {
+  "zdjecia": [
+   "SQ2KRR/standard/zrodla/statyw_rozlozony.png",
+   "SQ2KRR/standard/zrodla/statyw_zlozony.png"
+  ]
+ },
+ "obrazy": [
+  "grafiki/statyw_rozlozony.webp",
+  "grafiki/statyw_zlozony.webp",
+  "grafiki/statyw_czesci.webp"
+ ],
+ "dokumenty": [
+  [
+   "STAN_PROJEKTU.md",
+   "Co sprawdzono",
+   "Test status (Polish)",
+   "Что проверено (на польском)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Składany statyw do anteny GNSS i uchwyty do telefonu, do druku 3D.",
+  "opis": "Nogi statywu domykają się w walec, a części drukują się płasko. Mocowanie anteny ma gwint G 1/2. Statyw nosi nazwę Mini QFH.",
+  "mozliwosci": [
+   "Podgląd na żywo oraz cofanie i ponawianie zmian",
+   "Cztery przekroje nóg, regulowane zwężenie i cztery warianty budowy",
+   "Uchwyt na telefon z czterema rodzajami zacisku",
+   "Dobór materiałów i kolorów: PETG, PLA, TPU",
+   "Osobne pliki 3MF dla każdego stołu i analiza nawisów"
+  ],
+  "podpisy": [
+   "Statyw rozłożony, wersja 0.4",
+   "Statyw złożony, wersja 0.4",
+   "Części, wersja 0.4"
+  ],
+  "instalacja": [
+   "Pobierz ZIP, rozpakuj go i zmień nazwę folderu `Statywy-main` na `Statywy`.",
+   "Usuń stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
+  ],
+  "ograniczenia": [
+   "Nie sprawdzono nośności, siły zacisku, trwałości ani gwintów po wydruku.",
+   "Uchwyt najpierw wypróbuj z atrapą telefonu nad miękkim podłożem. Nie używaj go na pojazdach ani nad ludźmi.",
+   "Testy silnika wykonano w FreeCAD 1.0. Pełnego okna w FreeCAD 1.1 nie sprawdzono."
+  ]
+ },
+ "en": {
+  "haslo": "A folding tripod for GNSS antennas and phone holders, for 3D printing.",
+  "opis": "The tripod legs close into a cylinder and the parts print flat. The antenna mount has a G 1/2 thread. The tripod is called Mini QFH.",
+  "mozliwosci": [
+   "Live preview with undo and redo",
+   "Four leg cross-sections, adjustable taper and four structural variants",
+   "A phone holder with four clamping mechanisms",
+   "Material and colour selection: PETG, PLA, TPU",
+   "Separate 3MF files for each print bed, and overhang analysis"
+  ],
+  "podpisy": [
+   "Unfolded tripod, version 0.4",
+   "Folded tripod, version 0.4",
+   "Parts, version 0.4"
+  ],
+  "instalacja": [
+   "Download and extract the ZIP, then rename the `Statywy-main` folder to `Statywy`.",
+   "Replace the old `Statywy` folder in `Mod` with the new one. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Restart FreeCAD and select the **Statywy** workbench."
+  ],
+  "ograniczenia": [
+   "Load capacity, clamping force, durability and printed threads have not been tested.",
+   "Try the phone holder with a dummy phone over a soft surface first. Do not use it on vehicles or above people.",
+   "The engine was tested in FreeCAD 1.0. The full FreeCAD 1.1 interface has not been tested."
+  ]
+ },
+ "ru": {
+  "haslo": "Складной штатив для GNSS-антенны и держатели для телефона под 3D-печать.",
+  "opis": "Ножки штатива складываются в цилиндр, а детали печатаются плашмя. Крепление антенны имеет резьбу G 1/2. Штатив называется Mini QFH.",
+  "mozliwosci": [
+   "Живой просмотр, отмена и повтор изменений",
+   "Четыре сечения ножек, регулируемое сужение и четыре варианта конструкции",
+   "Держатель телефона с четырьмя видами зажима",
+   "Выбор материалов и цветов: PETG, PLA, TPU",
+   "Отдельные файлы 3MF для каждого стола и анализ нависаний"
+  ],
+  "podpisy": [
+   "Разложенный штатив, версия 0.4",
+   "Сложенный штатив, версия 0.4",
+   "Детали, версия 0.4"
+  ],
+  "instalacja": [
+   "Скачайте и распакуйте ZIP, затем переименуйте папку `Statywy-main` в `Statywy`.",
+   "Замените старую папку `Statywy` в каталоге `Mod` новой. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
+   "Перезапустите FreeCAD и выберите верстак **Statywy**."
+  ],
+  "ograniczenia": [
+   "Нагрузочная способность, сила зажима, долговечность и напечатанные резьбы не проверены.",
+   "Сначала испытайте держатель с макетом телефона над мягкой поверхностью. Не используйте его на транспорте и над людьми.",
+   "Расчётный модуль проверен в FreeCAD 1.0. Полный интерфейс в FreeCAD 1.1 не проверялся."
+  ]
+ }
+}

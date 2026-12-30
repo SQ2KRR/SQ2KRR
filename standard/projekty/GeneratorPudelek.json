@@ -1,0 +1,129 @@
+{
+ "nazwa": "Generator Pudełek",
+ "kolejnosc": 1,
+ "dziedzina": "freecad",
+ "wersja": "3.1",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.1+",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/releases/tag/v3.1",
+ "baner": {
+  "zdjecia": [
+   "GeneratorPudelek/grafiki/prototyp/montaz/elementy_marmur.webp"
+  ],
+  "polozenie": "20% 50%"
+ },
+ "obrazy": [
+  "grafiki/prototyp/proba_fix/01_zestaw_fix.webp",
+  "grafiki/prototyp/bs/01_widok_rozstrzelony.webp",
+  "grafiki/prototyp/montaz/04_obudowa_pokrywa_uszczelka.webp"
+ ],
+ "dokumenty": [
+  [
+   "INSTALACJA.md",
+   "Instalacja",
+   "Installation (Polish)",
+   "Установка (на польском)"
+  ],
+  [
+   "GeneratorPudelek/README.md",
+   "Instrukcja",
+   "User guide (Polish)",
+   "Инструкция (на польском)"
+  ],
+  [
+   "GeneratorPudelek/dokumentacja/OGRANICZENIA.md",
+   "Ograniczenia",
+   "Limitations (Polish)",
+   "Ограничения (на польском)"
+  ],
+  [
+   "grafiki/prototyp/bs/README.md",
+   "Galeria stacji bazowej",
+   "Base station gallery (Polish)",
+   "Галерея базовой станции (на польском)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Obudowy elektroniki do druku 3D, zaprojektowane wokół Twoich płytek.",
+  "opis": "Wybierasz podzespoły, a dodatek buduje obudowę z mocowaniami, otworami i uszczelkami. Działa bez internetu. Dawniej Enclosure Studio.",
+  "mozliwosci": [
+   "Pudełka oraz obudowy rurowe z szufladą i dekielkami",
+   "Ręczny i automatyczny układ podzespołów, biblioteka elementów i własne płytki",
+   "Mocowania, złącza, otwory, uszczelki TPU, napisy i wzory powierzchni",
+   "Komory na ogniwa 18650, 26650 i AA/NiMH",
+   "Współpraca z Generatorem Anten"
+  ],
+  "podpisy": [
+   "Odbiornik TRAWIATOR RTK, próba terenowa",
+   "Stacja bazowa RTK, prototyp",
+   "Montaż elektroniki i uszczelki"
+  ],
+  "instalacja": [
+   "Pobierz i rozpakuj paczkę, a potem zamknij FreeCAD.",
+   "Linux: uruchom `bash zainstaluj_linux.sh`. Windows: uruchom `zainstaluj_windows.bat`.",
+   "Uruchom FreeCAD i wybierz środowisko **Generator Pudełek**."
+  ],
+  "ograniczenia": [
+   "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
+   "Wersji 3.1 nie przetestowano w pełnym oknie FreeCAD 1.1. Nowe dekielki i komory baterii wymagają próby wydruku."
+  ]
+ },
+ "en": {
+  "haslo": "3D-printable electronics enclosures, designed around your boards.",
+  "opis": "Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.",
+  "mozliwosci": [
+   "Boxes, and tubular enclosures with a sliding tray and end caps",
+   "Manual and automatic component layout, a parts library and custom boards",
+   "Mounts, connectors, openings, TPU seals, lettering and surface patterns",
+   "Compartments for 18650, 26650 and AA/NiMH cells",
+   "Works with Generator Anten"
+  ],
+  "podpisy": [
+   "TRAWIATOR RTK receiver, field test",
+   "RTK base station, prototype",
+   "Electronics and seal assembly"
+  ],
+  "instalacja": [
+   "Download and extract the package, then close FreeCAD.",
+   "Linux: run `bash zainstaluj_linux.sh`. Windows: run `zainstaluj_windows.bat`.",
+   "Start FreeCAD and select the **Generator Pudełek** workbench."
+  ],
+  "ograniczenia": [
+   "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
+   "Version 3.1 has not been fully tested in the FreeCAD 1.1 interface. The new caps and battery compartments still need test prints."
+  ]
+ },
+ "ru": {
+  "haslo": "Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.",
+  "opis": "Выберите компоненты, и дополнение построит корпус с креплениями, отверстиями и уплотнениями. Работает без интернета. Прежнее название — Enclosure Studio.",
+  "mozliwosci": [
+   "Коробки и трубчатые корпуса с выдвижным шасси и крышками",
+   "Ручная и автоматическая компоновка, библиотека компонентов и собственные платы",
+   "Крепления, разъёмы, отверстия, уплотнения из TPU, надписи и рельефы",
+   "Отсеки для элементов 18650, 26650 и AA/NiMH",
+   "Работает вместе с Generator Anten"
+  ],
+  "podpisy": [
+   "Приёмник TRAWIATOR RTK, полевое испытание",
+   "Базовая станция RTK, прототип",
+   "Сборка электроники и уплотнения"
+  ],
+  "instalacja": [
+   "Скачайте и распакуйте архив, затем закройте FreeCAD.",
+   "Linux: запустите `bash zainstaluj_linux.sh`. Windows: запустите `zainstaluj_windows.bat`.",
+   "Запустите FreeCAD и выберите верстак **Generator Pudełek**."
+  ],
+  "ograniczenia": [
+   "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
+   "Версия 3.1 не проверена полностью в интерфейсе FreeCAD 1.1. Новые крышки и батарейные отсеки требуют пробной печати."
+  ]
+ }
+}

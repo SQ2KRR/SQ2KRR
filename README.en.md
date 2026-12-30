@@ -1,0 +1,64 @@
+<!-- Ten plik tworzy standard/zbuduj.py. Zmieniaj dane w standard/profil.json i standard/projekty/. -->
+<p align="center"><img src="grafiki/naglowek.webp" width="100%" alt="SQ2KRR"></p>
+
+# SQ2KRR – engineering workshop
+
+[Polski](README.md) · **English** · [Русский](README.ru.md)
+
+I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The projects are free. The FreeCAD add-ons and the BRC app work offline.
+
+## FreeCAD add-ons
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md">Generator Pudełek</a></strong> 3.1 · for testing<br>3D-printable electronics enclosures, designed around your boards.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md">Generator Anten</a></strong> 7.1 · for testing<br>Antenna design: dimensions, simulation and 3D-printable parts.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md">Uszczelki</a></strong> 2.0 · for testing<br>3D-printable TPU and TPE seals, matched to your measurements.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 3.1 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 0.8.0 · for testing<br>A folding tripod for GNSS antennas and phone holders, for 3D printing.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md">Gwintownik</a></strong> 0.5.2 · in development<br>Parametric threads in FreeCAD, including threads for 3D printing.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md">Rysunek Techniczny</a></strong> 1.0.10 · for testing<br>From a 3D model to an editable engineering drawing.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md">Wzory Powierzchni</a></strong> 1.0.0 · for testing<br>Knurling, textures and 3D reliefs on model faces.</td>
+</tr>
+</table>
+
+## Electronics and LPG diagnostics
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32/blob/main/README.en.md"><img src="grafiki/karty/Interfejs-LPG-ESP32.webp" alt="Interfejs LPG ESP32"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32/blob/main/README.en.md">Interfejs LPG ESP32</a></strong> 0.17.1 · for testing<br>Dual-channel LPG diagnostic interface with a screen, Bluetooth and Wi-Fi.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/blob/main/README.en.md"><img src="grafiki/karty/BRC-Sequent32-Diagnostics.webp" alt="BRC Sequent 32 Diagnostics"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics/blob/main/README.en.md">BRC Sequent 32 Diagnostics</a></strong> 1.0.0 · completed<br>Monitor a BRC Sequent 32 system on your phone, without a laptop.</td>
+</tr>
+</table>
+
+## Radio
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026/blob/main/README.en.md"><img src="grafiki/karty/EU1KY-Analyzer-2026.webp" alt="EU1KY Analyzer 2026"></a><br><strong><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026/blob/main/README.en.md">EU1KY Analyzer 2026</a></strong> 2.2.1 · stable<br>Extended firmware for the EU1KY antenna analyzer.</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+## TRAWIATOR RTK
+
+A GNSS RTK base station with a printed enclosure and QFH antenna. It brings Generator Pudełek, Generator Anten and Uszczelki together in one project. Prototype, sealing not yet tested.
+
+<p align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="RTK base station taken apart, prototype"></a></p>
+
+[Build gallery (Polish)](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md)
+
+## Shared principles
+
+- Every page has the same layout and three languages: Polish, English and Russian.
+- The status shows what has really been checked. “For testing” means that prints, measurements or tests are still under way.
+- My own code is released under the [MIT](LICENSE) licence. EU1KY Analyzer 2026 builds on an earlier project and stays under GPL v3.
+- Full standard: [Project constitution (Polish)](KONSTYTUCJA.md).
+
+<sub>I use AI tools for coding, illustrations and editing selected photos. Test and measurement results are described separately in each project.</sub>

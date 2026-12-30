@@ -1,0 +1,126 @@
+{
+ "nazwa": "Generator Anten",
+ "kolejnosc": 2,
+ "dziedzina": "freecad",
+ "wersja": "7.1",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.0+",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/releases/tag/v7.1",
+ "baner": {
+  "zdjecia": [
+   "GeneratorAnten/grafiki/prototyp/qfh-gora.jpg"
+  ],
+  "polozenie": "50% 48%"
+ },
+ "obrazy": [
+  "grafiki/prototyp/qfh-rtk-fix.webp",
+  "QFHStudio/docs/obrazy/n1_panel.png",
+  "QFHStudio/docs/obrazy/n5_zlozenie.png"
+ ],
+ "dokumenty": [
+  [
+   "QFHStudio/docs/INSTRUKCJA.pdf",
+   "Instrukcja PDF",
+   "User guide, PDF (Polish)",
+   "Инструкция, PDF (на польском)"
+  ],
+  [
+   "QFHStudio/README.md",
+   "Lista anten",
+   "Antenna list (Polish)",
+   "Список антенн (на польском)"
+  ],
+  [
+   "QFHStudio/RAPORT_TESTOW.md",
+   "Raport testów",
+   "Test report (Polish)",
+   "Отчёт об испытаниях (на польском)"
+  ],
+  [
+   "QFHStudio/CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Projektowanie anten: wymiary, symulacja i części do druku 3D.",
+  "opis": "Podajesz częstotliwość i typ anteny, a dodatek dobiera wymiary, liczy parametry i buduje model z mocowaniami. Działa bez internetu. Dawniej Antenna Studio i QFH Studio.",
+  "mozliwosci": [
+   "Yagi-Uda, Moxon, Delta Loop, biquad, LPDA, dipol, GP, QFH, helisy i anteny Wi-Fi",
+   "Wzory ze źródłami, dobór wymiarów i symulacja parametrów",
+   "Uchwyty na nośnik i maszt, złącza, puszki i osłony",
+   "Rysunki złożeniowe i wykaz części",
+   "Eksport STL, 3MF, STEP, PDF, SVG i CSV"
+  ],
+  "podpisy": [
+   "Wydrukowana antena QFH z odbiornikiem RTK",
+   "Panel dodatku, wcześniejsza wersja",
+   "Rysunek złożeniowy"
+  ],
+  "instalacja": [
+   "Pobierz paczkę i wypakuj z niej `QFHStudio/Instaluj.FCMacro`.",
+   "Uruchom makro w FreeCAD i wskaż pobrany plik ZIP.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Generator Anten**."
+  ],
+  "ograniczenia": [
+   "Wyniki RF pochodzą z modelu obliczeniowego. Parametry gotowej anteny trzeba zmierzyć.",
+   "Prototyp QFH uzyskał RTK FIX, ale jego zysku i charakterystyki nie zmierzono.",
+   "Folder `QFHStudio` zachowuje starą nazwę, żeby otwierały się wcześniejsze projekty."
+  ]
+ },
+ "en": {
+  "haslo": "Antenna design: dimensions, simulation and 3D-printable parts.",
+  "opis": "Enter a frequency and antenna type. The add-on works out the dimensions and performance, then builds a model with its mounts. It works offline. Formerly Antenna Studio and QFH Studio.",
+  "mozliwosci": [
+   "Yagi-Uda, Moxon, Delta Loop, biquad, LPDA, dipole, GP, QFH, helical and Wi-Fi antennas",
+   "Formulas with sources, sizing and performance simulation",
+   "Boom and mast mounts, connectors, junction boxes and covers",
+   "Assembly drawings and parts lists",
+   "STL, 3MF, STEP, PDF, SVG and CSV export"
+  ],
+  "podpisy": [
+   "Printed QFH antenna with an RTK receiver",
+   "Add-on panel, earlier version",
+   "Assembly drawing"
+  ],
+  "instalacja": [
+   "Download the package and extract `QFHStudio/Instaluj.FCMacro` from it.",
+   "Run the macro in FreeCAD and select the downloaded ZIP file.",
+   "Restart FreeCAD and select the **Generator Anten** workbench."
+  ],
+  "ograniczenia": [
+   "RF results come from a computational model. A finished antenna must be measured.",
+   "The QFH prototype reached RTK FIX, but its gain and radiation pattern have not been measured.",
+   "The `QFHStudio` folder keeps its old name so that earlier projects still open."
+  ]
+ },
+ "ru": {
+  "haslo": "Проектирование антенн: размеры, моделирование и детали для 3D-печати.",
+  "opis": "Укажите частоту и тип антенны. Дополнение подберёт размеры, рассчитает параметры и построит модель с креплениями. Работает без интернета. Прежние названия — Antenna Studio и QFH Studio.",
+  "mozliwosci": [
+   "Уда — Яги, Moxon, Delta Loop, биквадрат, LPDA, диполь, GP, QFH, спиральные и Wi-Fi антенны",
+   "Формулы с источниками, подбор размеров и моделирование параметров",
+   "Крепления к траверсе и мачте, разъёмы, коробки и кожухи",
+   "Сборочные чертежи и перечень деталей",
+   "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV"
+  ],
+  "podpisy": [
+   "Напечатанная антенна QFH с приёмником RTK",
+   "Панель дополнения, более ранняя версия",
+   "Сборочный чертёж"
+  ],
+  "instalacja": [
+   "Скачайте архив и извлеките из него `QFHStudio/Instaluj.FCMacro`.",
+   "Запустите макрос в FreeCAD и укажите скачанный ZIP-файл.",
+   "Перезапустите FreeCAD и выберите верстак **Generator Anten**."
+  ],
+  "ograniczenia": [
+   "Радиочастотные параметры получены расчётом. Готовую антенну нужно измерить.",
+   "Прототип QFH получил RTK FIX, но его усиление и диаграмма направленности не измерены.",
+   "Папка `QFHStudio` сохраняет старое имя, чтобы открывались прежние проекты."
+  ]
+ }
+}

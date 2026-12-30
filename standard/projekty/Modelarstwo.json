@@ -1,0 +1,128 @@
+{
+ "nazwa": "Modelarstwo",
+ "kolejnosc": 4,
+ "dziedzina": "freecad",
+ "wersja": "3.1",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.1+",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/3.1/Modelarstwo-3.1.zip",
+ "baner": {
+  "zdjecia": [
+   "Modelarstwo/modelarstwo/zasoby/podglad/parowoz_ol49.png",
+   "Modelarstwo/modelarstwo/zasoby/podglad/polski_fiat_126p.png",
+   "Modelarstwo/modelarstwo/zasoby/podglad/motocykl_wfm_m06.png",
+   "Modelarstwo/modelarstwo/zasoby/podglad/samolot_gornoplat.png"
+  ]
+ },
+ "obrazy": [
+  "modelarstwo/zasoby/podglad/parowoz_ol49.png",
+  "modelarstwo/zasoby/podglad/syrena_105.png",
+  "modelarstwo/zasoby/podglad/samolot_gornoplat_lot.png"
+ ],
+ "dokumenty": [
+  [
+   "wydania/3.1/README.md",
+   "Paczki i sumy kontrolne",
+   "Packages and checksums (Polish)",
+   "Архивы и контрольные суммы (на польском)"
+  ],
+  [
+   "STAN_PROJEKTU.md",
+   "Co sprawdzono",
+   "Test status (Polish)",
+   "Что проверено (на польском)"
+  ],
+  [
+   "ARCHITEKTURA.md",
+   "Architektura kodu",
+   "Code architecture (Polish)",
+   "Архитектура кода (на польском)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
+  ]
+ ],
+ "pl": {
+  "haslo": "Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.",
+  "opis": "Wybierasz model, wielkość i drukarkę, a dostajesz części do wydrukowania, listę zakupów i instrukcję z rysunkami. Działa bez internetu.",
+  "mozliwosci": [
+   "Siedem modeli konkretnych konstrukcji: SM42, EU07, Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 i WFM M06",
+   "Modele ogólne: siedem samolotów i cztery samochody, a do tego szkice w trybie zaawansowanym",
+   "Prototypy latające RC z doborem napędu, wyważeniem i oceną trudności lotu",
+   "Podział na części dopasowany do stołu drukarki oraz próbnik luzu",
+   "Zmiana wymiarów bez utraty własnych przeróbek"
+  ],
+  "podpisy": [
+   "Parowóz Ol49",
+   "Syrena 105",
+   "Górnopłat RC, prototyp"
+  ],
+  "instalacja": [
+   "Pobierz i rozpakuj paczkę.",
+   "W FreeCAD otwórz plik `Instaluj.FCMacro` i uruchom go (Makro → Wykonaj makro). Poprzednia wersja trafi do kopii.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Modelarstwo**."
+  ],
+  "ograniczenia": [
+   "**Żadnego modelu jeszcze nie wydrukowano, nie oblatano ani nie postawiono na torach.**",
+   "Modele latające policzono metodami wstępnego projektu. Nie zbadano drgań skrzydeł ani wytrzymałości skorupy.",
+   "Lokomotywy nie mają napędu, a Ol49 jest tylko modelem wystawowym."
+  ]
+ },
+ "en": {
+  "haslo": "3D-printable vehicle and aircraft models, with parts and assembly instructions.",
+  "opis": "Choose a model, size and printer to get printable parts, a shopping list and illustrated instructions. It works offline.",
+  "mozliwosci": [
+   "Seven models of specific designs: SM42, EU07 and Ol49 locomotives, Syrena 105, Polski Fiat 126p, Sokół 600 and WFM M06",
+   "Generic models: seven aircraft and four road vehicles, plus sketches in advanced mode",
+   "Flying RC prototypes with motor selection, balancing and a flight difficulty rating",
+   "Parts split to fit your print bed, and a clearance test piece",
+   "Dimensions can change without losing your own modifications"
+  ],
+  "podpisy": [
+   "Ol49 steam locomotive",
+   "Syrena 105",
+   "High-wing RC aircraft, prototype"
+  ],
+  "instalacja": [
+   "Download and extract the package.",
+   "Open `Instaluj.FCMacro` in FreeCAD and run it (Macro → Execute macro). The previous version is backed up.",
+   "Restart FreeCAD and select the **Modelarstwo** workbench."
+  ],
+  "ograniczenia": [
+   "**No model has been printed, flown or run on track yet.**",
+   "The flying models use preliminary design calculations. Wing flutter and shell strength have not been analysed.",
+   "The locomotives are unpowered, and the Ol49 is for display only."
+  ]
+ },
+ "ru": {
+  "haslo": "Модели транспорта и самолётов для 3D-печати, с деталями и инструкцией по сборке.",
+  "opis": "Выберите модель, размер и принтер и получите детали для печати, список покупок и инструкцию с рисунками. Работает без интернета.",
+  "mozliwosci": [
+   "Семь моделей конкретных машин: локомотивы SM42, EU07 и Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 и WFM M06",
+   "Обобщённые модели: семь самолётов и четыре автомобиля, а также эскизы в расширенном режиме",
+   "Летающие RC-прототипы с подбором мотора, балансировкой и оценкой сложности полёта",
+   "Разделение на детали под размер стола принтера и образец для проверки зазора",
+   "Изменение размеров без потери собственных доработок"
+  ],
+  "podpisy": [
+   "Паровоз Ol49",
+   "Syrena 105",
+   "RC-высокоплан, прототип"
+  ],
+  "instalacja": [
+   "Скачайте и распакуйте архив.",
+   "Откройте `Instaluj.FCMacro` в FreeCAD и запустите его (Макрос → Выполнить). Прежняя версия сохранится в копии.",
+   "Перезапустите FreeCAD и выберите верстак **Modelarstwo**."
+  ],
+  "ograniczenia": [
+   "**Ни одна модель ещё не напечатана, не облётана и не поставлена на рельсы.**",
+   "Летающие модели рассчитаны методами эскизного проектирования. Флаттер крыла и прочность оболочки не исследованы.",
+   "Локомотивы без привода, а Ol49 — только стендовая модель."
+  ]
+ }
+}

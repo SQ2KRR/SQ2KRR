@@ -1,0 +1,56 @@
+{
+ "pl": {
+  "tytul": "SQ2KRR – pracownia techniczna",
+  "opis": "Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamatorów. Projekty są bezpłatne. Dodatki do FreeCAD i aplikacja BRC działają bez internetu.",
+  "zasady_tytul": "Wspólne zasady",
+  "zasady": [
+   "Każda strona ma ten sam układ i trzy języki: polski, angielski i rosyjski.",
+   "Stan projektu mówi, co naprawdę sprawdzono. „Do prób” oznacza, że wydruki, pomiary lub testy jeszcze trwają.",
+   "Własny kod udostępniam na licencji [MIT](LICENSE). EU1KY Analyzer 2026 rozwija wcześniejszy projekt i pozostaje na GPL v3.",
+   "Pełny standard: [Konstytucja projektów](KONSTYTUCJA.md)."
+  ],
+  "ai": "Przy tworzeniu kodu, ilustracji i obróbce wybranych zdjęć korzystam z narzędzi AI. Wyniki prób i pomiarów opisuję osobno w projektach.",
+  "wspolny": {
+   "tytul": "TRAWIATOR RTK",
+   "opis": "Stacja bazowa GNSS RTK z wydrukowaną obudową i anteną QFH. Łączy Generator Pudełek, Generator Anten i Uszczelki w jednym projekcie. Prototyp, przed próbami szczelności.",
+   "odnosnik": "Galeria montażu",
+   "podpis": "Stacja bazowa RTK rozłożona na części, prototyp"
+  }
+ },
+ "en": {
+  "tytul": "SQ2KRR – engineering workshop",
+  "opis": "I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The projects are free. The FreeCAD add-ons and the BRC app work offline.",
+  "zasady_tytul": "Shared principles",
+  "zasady": [
+   "Every page has the same layout and three languages: Polish, English and Russian.",
+   "The status shows what has really been checked. “For testing” means that prints, measurements or tests are still under way.",
+   "My own code is released under the [MIT](LICENSE) licence. EU1KY Analyzer 2026 builds on an earlier project and stays under GPL v3.",
+   "Full standard: [Project constitution (Polish)](KONSTYTUCJA.md)."
+  ],
+  "ai": "I use AI tools for coding, illustrations and editing selected photos. Test and measurement results are described separately in each project.",
+  "wspolny": {
+   "tytul": "TRAWIATOR RTK",
+   "opis": "A GNSS RTK base station with a printed enclosure and QFH antenna. It brings Generator Pudełek, Generator Anten and Uszczelki together in one project. Prototype, sealing not yet tested.",
+   "odnosnik": "Build gallery (Polish)",
+   "podpis": "RTK base station taken apart, prototype"
+  }
+ },
+ "ru": {
+  "tytul": "SQ2KRR – техническая мастерская",
+  "opis": "Я создаю дополнения для FreeCAD, устройства на ESP32 и программы для радиолюбителей. Проекты бесплатны. Дополнения для FreeCAD и приложение BRC работают без интернета.",
+  "zasady_tytul": "Общие правила",
+  "zasady": [
+   "У всех страниц одинаковая структура и три языка: польский, английский и русский.",
+   "Состояние показывает, что действительно проверено. «Для испытаний» означает, что печать, измерения или тесты ещё продолжаются.",
+   "Собственный код публикуется по лицензии [MIT](LICENSE). EU1KY Analyzer 2026 развивает более ранний проект и остаётся под GPL v3.",
+   "Полный стандарт: [Конституция проектов (на польском)](KONSTYTUCJA.md)."
+  ],
+  "ai": "При создании кода, иллюстраций и обработке отдельных фотографий я использую инструменты ИИ. Результаты испытаний и измерений описаны отдельно в каждом проекте.",
+  "wspolny": {
+   "tytul": "TRAWIATOR RTK",
+   "opis": "Базовая станция GNSS RTK с напечатанным корпусом и антенной QFH. Она объединяет Generator Pudełek, Generator Anten и Uszczelki в одном проекте. Прототип, герметичность ещё не проверена.",
+   "odnosnik": "Галерея сборки (на польском)",
+   "podpis": "Базовая станция RTK в разобранном виде, прототип"
+  }
+ }
+}

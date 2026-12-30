@@ -1,0 +1,130 @@
+{
+ "nazwa": "EU1KY Analyzer 2026",
+ "kolejnosc": 1,
+ "dziedzina": "radio",
+ "wersja": "2.2.1",
+ "stan": "stabilna",
+ "licencja": "GPL v3",
+ "dokumentacja": "docs",
+ "wymaga": "STM32F746G-DISCO",
+ "pobierz": "https://github.com/SQ2KRR/EU1KY-Analyzer-2026/raw/main/firmware/EU1KY-PL_2026_V2.2.1.bin",
+ "baner": {
+  "zdjecia": [
+   "EU1KY-Analyzer-2026/images/screenshots/03-smith-chart-en.png"
+  ],
+  "polozenie": "50% 50%",
+  "dopasowanie": "contain"
+ },
+ "obrazy": [
+  "images/screenshots/01-main-menu-v21.png",
+  "images/screenshots/03-swr-graph-v21.png",
+  "images/screenshots/04-rf-components-v21.png"
+ ],
+ "dokumenty": [
+  [
+   "docs/EU1KY-PL_2026_V2.2_ANALIZA_Rozdzialy_6-7.pdf",
+   "Analiza: S21, skaner, TDR",
+   "Analysis: S21, scanner, TDR (Polish)",
+   "Анализ: S21, сканер, TDR (на польском)"
+  ],
+  [
+   "docs/EU1KY-PL_2026_V2.1_Manual_Part_1_Measurement.pdf",
+   "Pomiary",
+   "Measurements (Polish)",
+   "Измерения (на польском)"
+  ],
+  [
+   "docs/EU1KY-RU_2026_V2.1_Manual_Part_1_Measurement.pdf",
+   "Pomiary po rosyjsku",
+   "Measurements (Russian)",
+   "Измерения"
+  ],
+  [
+   "https://github.com/SQ2KRR/EU1KY-Analyzer-2026/releases",
+   "Wcześniejsze wersje",
+   "Previous versions",
+   "Предыдущие версии"
+  ]
+ ],
+ "pl": {
+  "haslo": "Rozbudowane oprogramowanie analizatora antenowego EU1KY.",
+  "opis": "Nowy interfejs i dodatkowe pomiary dla analizatora na płytce STM32F746G-DISCO. Menu po polsku, angielsku, niemiecku i rosyjsku.",
+  "mozliwosci": [
+   "Impedancja, SWR, wykres Smitha i strojenie anten",
+   "Skalarny pomiar S21 z analizą filtrów",
+   "TDR: długość kabla i miejsca nieciągłości",
+   "Skaner RF, pomiar elementów L, C, R i kwarców",
+   "Generator sygnału, WSPR i FT8"
+  ],
+  "podpisy": [
+   "Menu główne",
+   "Wykres SWR",
+   "Pomiar indukcyjności"
+  ],
+  "instalacja": [
+   "Pobierz plik BIN.",
+   "Podłącz płytkę STM32F746G-DISCO przez USB i skopiuj plik na jej dysk.",
+   "Po uruchomieniu sprawdź stan kalibracji przed dokładnymi pomiarami."
+  ],
+  "ograniczenia": [
+   "**Na wejściu analizatora nie może być mocy nadajnika.** Przed pomiarem odłącz nadajnik od anteny.",
+   "S21 wymaga wyprowadzenia wyjścia CLK2 z Si5351 na dodatkowe złącze. Wiele analizatorów go nie ma.",
+   "To przyrząd amatorski. Pomiar S21 nie obejmuje fazy."
+  ],
+  "niezaleznosc": "Projekt rozwija oprogramowanie, które stworzyli Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC i inni współtwórcy. Dlatego obowiązuje licencja GPL v3."
+ },
+ "en": {
+  "haslo": "Extended firmware for the EU1KY antenna analyzer.",
+  "opis": "A new interface and extra measurements for analyzers based on the STM32F746G-DISCO board. Menus in Polish, English, German and Russian.",
+  "mozliwosci": [
+   "Impedance, SWR, Smith chart and antenna tuning",
+   "Scalar S21 measurement with filter analysis",
+   "TDR: cable length and impedance discontinuities",
+   "RF scanner, and L, C, R and crystal measurements",
+   "Signal generator, WSPR and FT8"
+  ],
+  "podpisy": [
+   "Main menu",
+   "SWR graph",
+   "Inductance measurement"
+  ],
+  "instalacja": [
+   "Download the BIN file.",
+   "Connect the STM32F746G-DISCO board over USB and copy the file to its drive.",
+   "After start-up, check the calibration status before taking precise measurements."
+  ],
+  "ograniczenia": [
+   "**Transmitter power must never reach the analyzer input.** Disconnect the transmitter from the antenna before measuring.",
+   "S21 needs the Si5351 CLK2 output wired to an extra connector. Many analyzers do not have one.",
+   "This is an amateur instrument. S21 phase is not measured."
+  ],
+  "niezaleznosc": "This project builds on firmware created by Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC and other contributors. That is why the GPL v3 licence applies."
+ },
+ "ru": {
+  "haslo": "Расширенная прошивка для антенного анализатора EU1KY.",
+  "opis": "Новый интерфейс и дополнительные измерения для анализатора на плате STM32F746G-DISCO. Меню на польском, английском, немецком и русском языках.",
+  "mozliwosci": [
+   "Импеданс, КСВ, диаграмма Смита и настройка антенн",
+   "Скалярное измерение S21 с анализом фильтров",
+   "TDR: длина кабеля и места неоднородностей",
+   "ВЧ-сканер, измерение L, C, R и кварцев",
+   "Генератор сигналов, WSPR и FT8"
+  ],
+  "podpisy": [
+   "Главное меню",
+   "График КСВ",
+   "Измерение индуктивности"
+  ],
+  "instalacja": [
+   "Скачайте файл BIN.",
+   "Подключите плату STM32F746G-DISCO по USB и скопируйте файл на её диск.",
+   "После запуска проверьте состояние калибровки перед точными измерениями."
+  ],
+  "ograniczenia": [
+   "**Мощность передатчика не должна попадать на вход анализатора.** Перед измерением отключите передатчик от антенны.",
+   "Для S21 выход CLK2 микросхемы Si5351 нужно вывести на дополнительный разъём. На многих анализаторах его нет.",
+   "Это любительский прибор. Фаза S21 не измеряется."
+  ],
+  "niezaleznosc": "Проект развивает прошивку, которую создали Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC и другие участники. Поэтому действует лицензия GPL v3."
+ }
+}

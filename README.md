@@ -1,62 +1,64 @@
-<h1 align="center">SQ2KRR · Pracownia techniczna</h1>
-<p align="center"><strong>Mechatronika · FreeCAD · ESP32 · Radio</strong><br>Independent engineering · Offline tools · Repairable designs</p>
+<!-- Ten plik tworzy standard/zbuduj.py. Zmieniaj dane w standard/profil.json i standard/projekty/. -->
+<p align="center"><img src="grafiki/naglowek.webp" width="100%" alt="SQ2KRR"></p>
 
-Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne oraz dodatki CAD. / I build and document practical engineering tools.
+# SQ2KRR – pracownia techniczna
 
-## Dodatki FreeCAD · projektowanie i druk 3D / CAD &amp; 3D printing
+**Polski** · [English](README.en.md) · [Русский](README.ru.md)
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/surface.webp" width="440" alt="Grafika prezentacyjna — powierzchnie moletowane"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong><br>Faktury 3D i moletowanie · Real 3D textures<br><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wersja / Version 1.0.0</a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/thread.webp" width="440" alt="Grafika prezentacyjna — gwinty i nakrętka"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong><br>Gwinty parametryczne · Parametric threads<br><a href="https://github.com/SQ2KRR/Gwintownik">Wersja / Version 0.5.2</a><br><sub>Rozwojowa / Development</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/techdraw.webp" width="440" alt="Grafika prezentacyjna — detal i rysunek techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong><br>Rysunki techniczne · Engineering drawings<br><a href="https://github.com/SQ2KRR/RysunekTechniczny">Wersja / Version 1.0.10</a><br><sub>Testowa / Preview</sub></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/enclosure-fix.webp" width="440" alt="Fotografia działającego odbiornika TRAWIATOR RTK z anteną QFH"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek</a></strong><br>Obudowy elektroniki · Electronics enclosures<br><a href="https://github.com/SQ2KRR/GeneratorPudelek/releases/tag/v3.1">Wersja / Version 3.1</a><br><sub>Do prób wydruku / Print testing pending</sub></td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="center"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/antenna-prototyp.webp" width="660" alt="Własnoręcznie wykonana antena QFH — widok z boku oraz z góry"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong><br>Projektowanie anten, symulacje i druk 3D · Antenna design, simulation &amp; 3D printing<br><a href="https://github.com/SQ2KRR/GeneratorAnten/releases/tag/v7.1">Wersja / Version 7.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/releases/tag/v2.5">Wersja / Version 2.5</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/main/dokumentacja/obrazy/wydruki/uszczelka-wargowa-01-prezentacja.webp" width="440" alt="Uszczelka wargowa — zbliżenie prezentacyjne"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.1">Wersja / Version 1.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
-</tr>
-</table>
+Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamatorów. Projekty są bezpłatne. Dodatki do FreeCAD i aplikacja BRC działają bez internetu.
 
-<sub>Wersje odpowiadają aktualnym wydaniom poszczególnych dodatków. Nowe wydania Generatora Anten, Generatora Pudełek, Modelarstwa, Uszczelek i Statywów są wydaniami testowymi z poprawką okna ustawień. Pełne oznaczenia kompilacji, w tym przyrostki rozwojowe, oraz stan testów znajdziesz w repozytoriach. / Versions reflect the current project editions. Full build identifiers and test status are available in the repositories.</sub>
-
-## TRAWIATOR RTK — stacja bazowa / Base station
-
-<a href="https://github.com/SQ2KRR/GeneratorPudelek/tree/main/grafiki/prototyp/bs"><img src="https://raw.githubusercontent.com/SQ2KRR/GeneratorPudelek/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs/01_widok_rozstrzelony.webp" width="880" alt="Rzeczywisty prototyp stacji bazowej RTK z anteną, korpusem i elektroniką"></a>
-
-Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany według wcześniejszego projektu. / Physical prototype of a GNSS RTK base station, showing printed antenna support, enclosure and removable electronics carrier.
-
-[Poprawione sanki NodeMCU / Updated NodeMCU carrier (29.12.2026)](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/wydania/Stacja_BS_sanki_poprawka_2026-12-29.zip) · [Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/main/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
-
-## Elektronika samochodowa · diagnostyka LPG / Automotive electronics
+## Dodatki do FreeCAD
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32"><img src="grafiki/lpg.webp" width="440" alt="Fotografie własnego interfejsu dwukanałowego oraz rzeczywistego ekranu TFT"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32">Interfejs LPG ESP32</a></strong><br>Dwa kanały · Bluetooth · Wi-Fi</td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics"><img src="grafiki/brc.webp" width="440" alt="Fotografie rzeczywistego interfejsu BRC i jego wyświetlacza OLED"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics">BRC Sequent 32 Diagnostics</a></strong><br>Interfejs K-Line · Aplikacja Android</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek</a></strong> 3.1 · do prób<br>Obudowy elektroniki do druku 3D, zaprojektowane wokół Twoich płytek.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten</a></strong> 7.1 · do prób<br>Projektowanie anten: wymiary, symulacja i części do druku 3D.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong> 2.0 · do prób<br>Uszczelki z TPU i TPE do druku 3D, dobrane do Twoich pomiarów.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong> 3.1 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy</a></strong> 0.8.0 · do prób<br>Składany statyw do anteny GNSS i uchwyty do telefonu, do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong> 0.5.2 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong> 1.0.10 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong> 1.0.0 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
 </tr>
 </table>
 
-## Radiotechnika · pomiary RF / Radio &amp; RF measurements
+## Elektronika i diagnostyka LPG
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026"><img src="grafiki/eu1ky.webp" width="440" alt="Rzeczywisty ekran pomiarowy oprogramowania analizatora EU1KY"></a></td>
-<td width="50%" valign="middle"><strong><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026">EU1KY Analyzer 2026</a></strong><br>Wielojęzyczne oprogramowanie analizatora antenowego · Multilingual antenna analyzer firmware.<br>STM32F746G-DISCO</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32"><img src="grafiki/karty/Interfejs-LPG-ESP32.webp" alt="Interfejs LPG ESP32"></a><br><strong><a href="https://github.com/SQ2KRR/Interfejs-LPG-ESP32">Interfejs LPG ESP32</a></strong> 0.17.1 · do prób<br>Dwukanałowy interfejs diagnostyczny LPG z ekranem, Bluetooth i Wi-Fi.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics"><img src="grafiki/karty/BRC-Sequent32-Diagnostics.webp" alt="BRC Sequent 32 Diagnostics"></a><br><strong><a href="https://github.com/SQ2KRR/BRC-Sequent32-Diagnostics">BRC Sequent 32 Diagnostics</a></strong> 1.0.0 · zakończona<br>Podgląd instalacji BRC Sequent 32 na telefonie, bez laptopa.</td>
 </tr>
 </table>
 
-## Statywy / Tripods
+## Radiotechnika
 
-[Statywy](https://github.com/SQ2KRR/Statywy) · [Wersja / Version 0.5](https://github.com/SQ2KRR/Statywy/releases/tag/v0.5) – składany statyw Mini QFH, generator FreeCAD i modele do druku 3D.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026"><img src="grafiki/karty/EU1KY-Analyzer-2026.webp" alt="EU1KY Analyzer 2026"></a><br><strong><a href="https://github.com/SQ2KRR/EU1KY-Analyzer-2026">EU1KY Analyzer 2026</a></strong> 2.2.1 · stabilna<br>Rozbudowane oprogramowanie analizatora antenowego EU1KY.</td>
+<td width="50%"></td>
+</tr>
+</table>
 
-## Licencje / Licences
+## TRAWIATOR RTK
 
-Własny kod i własne materiały publikowane są na licencji [MIT](LICENSE). Licencje zależności i cudzych materiałów pozostają niezmienione; szczegóły w repozytoriach. / Original code and original materials are published under MIT. Third-party licence terms remain unchanged.
+Stacja bazowa GNSS RTK z wydrukowaną obudową i anteną QFH. Łączy Generator Pudełek, Generator Anten i Uszczelki w jednym projekcie. Prototyp, przed próbami szczelności.
 
-<sub>Przy tworzeniu kodu, ilustracji prezentacyjnych i obróbce wybranych zdjęć korzystam z narzędzi AI. Widoki prezentacyjne mogą różnić się od dokumentacji źródłowej; wyniki prób i pomiary opisano osobno w projektach. / AI-assisted coding, illustrations and selected photo editing; original documentation and test results are in the individual projects.</sub>
+<p align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="Stacja bazowa RTK rozłożona na części, prototyp"></a></p>
+
+[Galeria montażu](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md)
+
+## Wspólne zasady
+
+- Każda strona ma ten sam układ i trzy języki: polski, angielski i rosyjski.
+- Stan projektu mówi, co naprawdę sprawdzono. „Do prób” oznacza, że wydruki, pomiary lub testy jeszcze trwają.
+- Własny kod udostępniam na licencji [MIT](LICENSE). EU1KY Analyzer 2026 rozwija wcześniejszy projekt i pozostaje na GPL v3.
+- Pełny standard: [Konstytucja projektów](KONSTYTUCJA.md).
+
+<sub>Przy tworzeniu kodu, ilustracji i obróbce wybranych zdjęć korzystam z narzędzi AI. Wyniki prób i pomiarów opisuję osobno w projektach.</sub>
