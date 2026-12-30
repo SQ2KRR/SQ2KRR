@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "3.2",
+ "wersja": "3.3",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.2.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.3.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -17,7 +17,7 @@
   "pakiety": [
    "numpy"
   ],
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -147,10 +147,10 @@
    "Version 3.1 has not been fully tested in the FreeCAD 1.1 interface. The new caps and battery compartments still need test prints."
   ],
   "kroki": [
-   "Choose **Menu → Obudowa krok po kroku…** (enclosure step by step) or drag components from the library onto the board. Add your own PCB with **Nowy ze zdjęcia…** (new from photo).",
-   "In **Prosty** (simple) mode choose a profile such as **Terenowa** (rugged), then press **Zaproponuj układ…** (suggest layout).",
-   "Measure the dimensions marked as estimates and confirm them in **Zaawansowany** (advanced) mode.",
-   "Press **Przelicz bryły** (rebuild solids). Print the test pieces first, then the whole enclosure.",
+   "Choose **Menu → Obudowa krok po kroku…** (enclosure step by step) or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
+   "In **Simple** mode choose a profile such as **Rugged**, then press **Suggest a layout…**.",
+   "Measure the dimensions marked as estimates and confirm them in **Advanced** mode.",
+   "Press **Calculate solids**. Print the test pieces first, then the whole enclosure.",
    "To look at a finished project first, open **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**."
   ]
  },
@@ -179,10 +179,10 @@
    "Версия 3.1 не проверена полностью в интерфейсе FreeCAD 1.1. Новые крышки и батарейные отсеки требуют пробной печати."
   ],
   "kroki": [
-   "Выберите **Menu → Obudowa krok po kroku…** (корпус шаг за шагом) или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Nowy ze zdjęcia…** (новая по фото).",
-   "В режиме **Prosty** (простой) выберите профиль, например **Terenowa** (полевой), и нажмите **Zaproponuj układ…** (предложить компоновку).",
-   "Измерьте размеры, отмеченные как приблизительные, и подтвердите их в режиме **Zaawansowany** (расширенный).",
-   "Нажмите **Przelicz bryły** (перестроить тела). Сначала напечатайте образцы, затем весь корпус.",
+   "Выберите **Menu → Obudowa krok po kroku…** (корпус шаг за шагом) или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
+   "В режиме **Простой** выберите профиль, например **Полевой**, и нажмите **Предложить компоновку…**.",
+   "Измерьте размеры, отмеченные как приблизительные, и подтвердите их в режиме **Расширенный**.",
+   "Нажмите **Рассчитать тела**. Сначала напечатайте образцы, затем весь корпус.",
    "Чтобы сначала посмотреть готовый проект, откройте **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**."
   ]
  }

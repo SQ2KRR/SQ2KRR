@@ -2,19 +2,19 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "3.2",
+ "wersja": "3.3",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-3.2.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-3.3.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
   "ikona": "modelarstwo/zasoby/modelarstwo.svg",
   "freecad": "1.1.0",
   "data": "2026-12-30",
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -127,10 +127,10 @@
    "The locomotives are unpowered, and the Ol49 is for display only."
   ],
   "kroki": [
-   "Print the **Próbnik luzu** (clearance gauge) from the Modelarstwo menu. Find the first hole that takes the rod by hand and enter its clearance in advanced mode.",
-   "Choose a model, size and printer, then press **Zbuduj model** (build model).",
-   "**Rozłóż na części** (explode) shows how the model goes together.",
-   "**Zapisz pliki do druku…** (save print files) creates a folder with parts laid out on the bed. Start with the `instrukcja` file."
+   "Print the **Clearance gauge** from the Modelarstwo menu. Find the first hole that takes the rod by hand and enter its clearance in advanced mode.",
+   "Choose a model, size and printer, then press **Build model**.",
+   "**Spread into parts** shows how the model goes together.",
+   "**Save files for printing…** creates a folder with parts laid out on the bed. Start with the `instrukcja` file."
   ]
  },
  "ru": {
@@ -159,10 +159,10 @@
    "Локомотивы без привода, а Ol49 — только стендовая модель."
   ],
   "kroki": [
-   "Напечатайте **Próbnik luzu** (образец зазора) из меню Modelarstwo. Найдите первое отверстие, в которое стержень входит рукой, и введите его зазор в расширенном режиме.",
-   "Выберите модель, размер и принтер, затем нажмите **Zbuduj model** (построить модель).",
-   "**Rozłóż na części** (разобрать) покажет, как собирается модель.",
-   "**Zapisz pliki do druku…** (сохранить файлы) создаст папку с деталями, разложенными на столе. Начните с файла `instrukcja`."
+   "Напечатайте **Калибр зазора** из меню Modelarstwo. Найдите первое отверстие, в которое стержень входит рукой, и введите его зазор в расширенном режиме.",
+   "Выберите модель, размер и принтер, затем нажмите **Построить модель**.",
+   "**Разложить на детали** покажет, как собирается модель.",
+   "**Сохранить файлы для печати…** создаст папку с деталями, разложенными на столе. Начните с файла `instrukcja`."
   ]
  }
 }

@@ -11,12 +11,12 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md">Generator Pudełek</a></strong> 3.2 · for testing<br>3D-printable electronics enclosures, designed around your boards.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md">Generator Pudełek</a></strong> 3.3 · for testing<br>3D-printable electronics enclosures, designed around your boards.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md">Generator Anten</a></strong> 7.2 · for testing<br>Antenna design: dimensions, simulation and 3D-printable parts.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md">Uszczelki</a></strong> 3.2 · for testing<br>3D-printable TPU seals and suction cups, matched to your measurements.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 3.2 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 3.3 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 2.1 · for testing<br>Folding tripods, phone holders, booms and microphone housings for 3D printing.</td>

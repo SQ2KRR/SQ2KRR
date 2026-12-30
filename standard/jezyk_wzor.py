@@ -110,6 +110,11 @@ def dodaj_menu_jezyka(srodowisko, menu):
     srodowisko.appendMenu([menu, "Język / Language"], nazwy)
 
 
+def znak():
+    """Znak dziesiętny w języku sesji."""
+    return "." if jezyk() == "en" else ","
+
+
 def przecinek(tekst):
     """Znak dziesiętny zgodny z językiem: kropka po angielsku, przecinek po polsku i rosyjsku."""
     return tekst if jezyk() == "en" else tekst.replace(".", ",")
