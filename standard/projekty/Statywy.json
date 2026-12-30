@@ -71,12 +71,12 @@
    "Model CAD: uchwyt telefonu z przekładnią, wersja 1.7"
   ],
   "instalacja": [
-   "Pobierz `Statywy-1.9.zip` i rozpakuj go. W środku jest folder `Statywy`.",
+   "Pobierz `Statywy-2.0.zip` i rozpakuj go. W środku jest folder `Statywy`.",
    "Usuń cały stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
   ],
   "ograniczenia": [
-   "Autor wydrukował statyw 0.8 z PLA: gwint G 1/2 pasuje i nogi składają się poprawnie, ale motylek nie mieścił się przy dolnym zawiasie, a stopki wyszły za małe. Poprawiono to w wersji 0.9. Wersji od 0.9 do 1.9 nie wydrukowano: nowe części są sprawdzone tylko w programie.",
+   "Autor wydrukował statyw 0.8 z PLA: gwint G 1/2 pasuje i nogi składają się poprawnie, ale motylek nie mieścił się przy dolnym zawiasie, a stopki wyszły za małe. Poprawiono to w wersji 0.9. Wersji od 0.9 do 2.0 nie wydrukowano: nowe części są sprawdzone tylko w programie.",
    "Nośności i trwałości żadnego wariantu nie liczono ani nie mierzono. Uchwyt telefonu, zacisk stołowy i wysięgniki wypróbuj najpierw z atrapą nad miękkim podłożem. Nie używaj ich na pojazdach ani nad ludźmi.",
    "96 testów programu przechodzi w FreeCAD 1.1.3 i 26.3. Okna sprawdzono tylko w FreeCAD 1.1.3 bez ekranu; w 26.3 nie sprawdzono. Znany błąd: w części instalacji FreeCAD 26.3 luz gwintu 0,30 mm z prawdziwym gwintem kończy się błędem; luzy 0,10 i 0,20 mm działają."
   ],
@@ -104,12 +104,12 @@
    "CAD model: geared phone holder, version 1.7"
   ],
   "instalacja": [
-   "Download `Statywy-1.9.zip` and extract it. It contains the `Statywy` folder.",
+   "Download `Statywy-2.0.zip` and extract it. It contains the `Statywy` folder.",
    "Delete the whole old `Statywy` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **Statywy** workbench."
   ],
   "ograniczenia": [
-   "The author printed tripod 0.8 in PLA: the G 1/2 thread fits and the legs fold correctly, but the wing knob did not fit at the bottom hinge and the feet came out too small. This was corrected in version 0.9. Versions 0.9 to 1.9 have not been printed: the new parts have been checked only in the program.",
+   "The author printed tripod 0.8 in PLA: the G 1/2 thread fits and the legs fold correctly, but the wing knob did not fit at the bottom hinge and the feet came out too small. This was corrected in version 0.9. Versions 0.9 to 2.0 have not been printed: the new parts have been checked only in the program.",
    "Load capacity and durability have not been calculated or measured for any variant. Try the phone holder, table clamp and booms with a dummy load over a soft surface first. Do not use them on vehicles or above people.",
    "96 program tests pass in FreeCAD 1.1.3 and 26.3. The windows were checked only in FreeCAD 1.1.3 without a display; they were not checked in 26.3. Known issue: in some FreeCAD 26.3 installations the 0.30 mm thread clearance with a real thread ends with an error; 0.10 and 0.20 mm work."
   ],
@@ -137,12 +137,12 @@
    "CAD-модель: держатель телефона с передачей, версия 1.7"
   ],
   "instalacja": [
-   "Скачайте `Statywy-1.9.zip` и распакуйте его. Внутри находится папка `Statywy`.",
+   "Скачайте `Statywy-2.0.zip` и распакуйте его. Внутри находится папка `Statywy`.",
    "Удалите всю старую папку `Statywy` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **Statywy**."
   ],
   "ograniczenia": [
-   "Автор напечатал штатив 0.8 из PLA: резьба G 1/2 подходит, ножки складываются правильно, но барашек не помещался у нижнего шарнира, а опоры вышли слишком маленькими. Это исправлено в версии 0.9. Версии с 0.9 по 1.9 не печатались: новые детали проверены только в программе.",
+   "Автор напечатал штатив 0.8 из PLA: резьба G 1/2 подходит, ножки складываются правильно, но барашек не помещался у нижнего шарнира, а опоры вышли слишком маленькими. Это исправлено в версии 0.9. Версии с 0.9 по 2.0 не печатались: новые детали проверены только в программе.",
    "Нагрузочная способность и долговечность ни одного варианта не рассчитывались и не измерялись. Держатель телефона, струбцину и штанги сначала испытайте с макетом над мягкой поверхностью. Не используйте их на транспорте и над людьми.",
    "96 тестов программы проходят в FreeCAD 1.1.3 и 26.3. Окна проверены только в FreeCAD 1.1.3 без экрана; в 26.3 не проверялись. Известная ошибка: в некоторых установках FreeCAD 26.3 зазор резьбы 0,30 мм с настоящей резьбой завершается ошибкой; зазоры 0,10 и 0,20 мм работают."
   ],
