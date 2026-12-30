@@ -71,7 +71,13 @@
    "S21 wymaga wyprowadzenia wyjścia CLK2 z Si5351 na dodatkowe złącze. Wiele analizatorów go nie ma.",
    "To przyrząd amatorski. Pomiar S21 nie obejmuje fazy."
   ],
-  "niezaleznosc": "Projekt rozwija oprogramowanie, które stworzyli Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC i inni współtwórcy. Dlatego obowiązuje licencja GPL v3."
+  "niezaleznosc": "Projekt rozwija oprogramowanie, które stworzyli Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC i inni współtwórcy. Dlatego obowiązuje licencja GPL v3.",
+  "kroki": [
+   "Wykonaj kalibrację OSL na końcu przewodu pomiarowego: OPEN, SHORT i LOAD.",
+   "Podłącz antenę, wybierz pasmo i uruchom wykres SWR.",
+   "Aby zmierzyć kabel, wybierz **Analiza → TDR**. Dla kabla o znanej długości ustaw Vf i zapisz go.",
+   "Do pomiaru S21 wykonaj najpierw kalibrację THRU, a potem kalibrację z tłumikiem 30 dB."
+  ]
  },
  "en": {
   "haslo": "Extended firmware for the EU1KY antenna analyzer.",
@@ -98,7 +104,13 @@
    "S21 needs the Si5351 CLK2 output wired to an extra connector. Many analyzers do not have one.",
    "This is an amateur instrument. S21 phase is not measured."
   ],
-  "niezaleznosc": "This project builds on firmware created by Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC and other contributors. That is why the GPL v3 licence applies."
+  "niezaleznosc": "This project builds on firmware created by Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC and other contributors. That is why the GPL v3 licence applies.",
+  "kroki": [
+   "Run the OSL calibration at the end of the test cable: OPEN, SHORT and LOAD.",
+   "Connect the antenna, choose a band and run the SWR graph.",
+   "To measure a cable, choose **Analysis → TDR**. For a cable of known length, set and save its Vf.",
+   "For S21, first run the THRU calibration, then calibrate with a 30 dB attenuator."
+  ]
  },
  "ru": {
   "haslo": "Расширенная прошивка для антенного анализатора EU1KY.",
@@ -125,6 +137,12 @@
    "Для S21 выход CLK2 микросхемы Si5351 нужно вывести на дополнительный разъём. На многих анализаторах его нет.",
    "Это любительский прибор. Фаза S21 не измеряется."
   ],
-  "niezaleznosc": "Проект развивает прошивку, которую создали Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC и другие участники. Поэтому действует лицензия GPL v3."
+  "niezaleznosc": "Проект развивает прошивку, которую создали Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC и другие участники. Поэтому действует лицензия GPL v3.",
+  "kroki": [
+   "Выполните калибровку OSL на конце измерительного кабеля: OPEN, SHORT и LOAD.",
+   "Подключите антенну, выберите диапазон и запустите график КСВ.",
+   "Чтобы измерить кабель, выберите **Анализ → TDR**. Для кабеля известной длины задайте и сохраните Vf.",
+   "Для S21 сначала выполните калибровку THRU, затем калибровку с аттенюатором 30 дБ."
+  ]
  }
 }

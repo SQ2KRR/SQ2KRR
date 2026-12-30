@@ -20,11 +20,11 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy</a></strong> 0.8.0 · do prób<br>Składany statyw do anteny GNSS i uchwyty do telefonu, do druku 3D.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong> 0.5.2 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong> 0.6 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong> 1.0.10 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong> 1.0.0 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong> 1.1 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong> 1.3 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
 </tr>
 </table>
 

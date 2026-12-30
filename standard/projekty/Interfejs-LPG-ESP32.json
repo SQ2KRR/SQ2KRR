@@ -22,6 +22,12 @@
  ],
  "dokumenty": [
   [
+   "docs/BUDOWA.md",
+   "Budowa: części i połączenia",
+   "Build guide: parts and wiring (Polish)",
+   "Сборка: детали и соединения (на польском)"
+  ],
+  [
    "docs/Instrukcja_PL.pdf",
    "Instrukcja PDF",
    "User guide, PDF (Polish)",
@@ -62,11 +68,17 @@
   ],
   "ograniczenia": [
    "**Nie podawaj 12 V na GPIO ESP32.** K-Line wymaga właściwego transceivera.",
-   "Sprawdzono parametry transmisji LPGTECH TECH-324 i BRC Sequent 32. Pozostałe profile pochodzą z dokumentacji albo są próbne.",
+   "U autora działa z LPGTECH TECH-324, KING/Vogels i BRC Sequent 32. Pozostałe profile pochodzą z dokumentacji albo są próbne.",
    "Pełnych prób sprzętowych wersji 0.17.1 nie potwierdzono. Nie zmieniaj ustawień podczas jazdy.",
    "TCP nie ma hasła, więc używaj tylko zaufanej sieci."
   ],
-  "niezaleznosc": "Projekt niezależny. Nazwy producentów służą tylko do wskazania zgodności."
+  "niezaleznosc": "Projekt niezależny. Nazwy producentów służą tylko do wskazania zgodności.",
+  "kroki": [
+   "Zbierz części i połącz je według [opisu budowy](docs/BUDOWA.md): ESP32, ekran, enkoder, dwa przyciski i przetwornica 12 V na 5 V.",
+   "Uruchom urządzenie bez sterownika i sprawdź menu. Zmień fabryczne hasło i PIN.",
+   "Zmierz napięcie na linii danych sterownika. Powyżej 3,3 V użyj konwertera poziomów.",
+   "Wybierz profil, połącz się przez Bluetooth lub Wi-Fi i zacznij od samego odczytu."
+  ]
  },
  "en": {
   "haslo": "Dual-channel LPG diagnostic interface with a screen, Bluetooth and Wi-Fi.",
@@ -90,11 +102,17 @@
   ],
   "ograniczenia": [
    "**Never apply 12 V to the ESP32 GPIO pins.** K-Line needs a suitable transceiver.",
-   "Communication parameters are verified for LPGTECH TECH-324 and BRC Sequent 32. Other profiles come from documentation or are experimental.",
+   "It works for the author with LPGTECH TECH-324, KING/Vogels and BRC Sequent 32. Other profiles come from documentation or are experimental.",
    "Full hardware tests of version 0.17.1 have not been confirmed. Do not change settings while driving.",
    "TCP has no password, so use a trusted network only."
   ],
-  "niezaleznosc": "Independent project. Manufacturer names only indicate compatibility."
+  "niezaleznosc": "Independent project. Manufacturer names only indicate compatibility.",
+  "kroki": [
+   "Gather and connect the parts as described in the [build guide (Polish)](docs/BUDOWA.md): ESP32, screen, encoder, two buttons and a 12 V to 5 V converter.",
+   "Start the device without a controller and check the menu. Change the factory password and PIN.",
+   "Measure the voltage on the controller's data line. Above 3.3 V, use a level converter.",
+   "Choose a profile, connect over Bluetooth or Wi-Fi and begin with reading only."
+  ]
  },
  "ru": {
   "haslo": "Двухканальный диагностический интерфейс ГБО с экраном, Bluetooth и Wi-Fi.",
@@ -118,10 +136,16 @@
   ],
   "ograniczenia": [
    "**Не подавайте 12 В на GPIO ESP32.** Для K-Line нужен подходящий трансивер.",
-   "Параметры связи проверены для LPGTECH TECH-324 и BRC Sequent 32. Остальные профили взяты из документации или являются пробными.",
+   "У автора работает с LPGTECH TECH-324, KING/Vogels и BRC Sequent 32. Остальные профили взяты из документации или являются пробными.",
    "Полные аппаратные испытания версии 0.17.1 не подтверждены. Не меняйте настройки во время движения.",
    "TCP не защищён паролем, поэтому используйте только доверенную сеть."
   ],
-  "niezaleznosc": "Независимый проект. Названия производителей лишь указывают на совместимость."
+  "niezaleznosc": "Независимый проект. Названия производителей лишь указывают на совместимость.",
+  "kroki": [
+   "Соберите и соедините детали по [описанию сборки (на польском)](docs/BUDOWA.md): ESP32, экран, энкодер, две кнопки и преобразователь 12 В в 5 В.",
+   "Включите устройство без блока управления и проверьте меню. Смените заводские пароль и PIN.",
+   "Измерьте напряжение на линии данных блока управления. Если оно выше 3,3 В, используйте преобразователь уровней.",
+   "Выберите профиль, подключитесь по Bluetooth или Wi-Fi и начните только с чтения."
+  ]
  }
 }

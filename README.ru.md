@@ -20,11 +20,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md">Statywy</a></strong> 0.8.0 · для испытаний<br>Складной штатив для GNSS-антенны и держатели для телефона под 3D-печать.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 0.5.2 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 0.6 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny</a></strong> 1.0.10 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni</a></strong> 1.0.0 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny</a></strong> 1.1 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni</a></strong> 1.3 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
 </tr>
 </table>
 

@@ -30,15 +30,15 @@ STANY = {
 }
 TEKSTY = {
     'pl': {'wersja': 'Wersja', 'stan': 'Stan', 'wymaga': 'Wymagania', 'licencja': 'Licencja', 'pobierz': 'Pobierz wersję',
-           'mozliwosci': 'Możliwości', 'instalacja': 'Instalacja', 'ograniczenia': 'Zanim użyjesz', 'dokumentacja': 'Dokumentacja',
+           'mozliwosci': 'Możliwości', 'instalacja': 'Instalacja', 'kroki': 'Pierwsze kroki', 'ograniczenia': 'Zanim użyjesz', 'dokumentacja': 'Dokumentacja',
            'szczegoly': 'Szczegółowy opis', 'jezyk_szczegolow': '', 'blad': 'Zgłoś błąd', 'inne': 'Wszystkie projekty', 'zasady': 'Zasady projektów',
            'warunki': 'Kod i dokumentacja projektu: [{0}](LICENSE). Biblioteki i materiały innych autorów zachowują własne licencje.'},
     'en': {'wersja': 'Version', 'stan': 'Status', 'wymaga': 'Requires', 'licencja': 'Licence', 'pobierz': 'Download version',
-           'mozliwosci': 'Features', 'instalacja': 'Installation', 'ograniczenia': 'Before you use it', 'dokumentacja': 'Documentation',
+           'mozliwosci': 'Features', 'instalacja': 'Installation', 'kroki': 'First steps', 'ograniczenia': 'Before you use it', 'dokumentacja': 'Documentation',
            'szczegoly': 'Detailed description', 'jezyk_szczegolow': ' (Polish)', 'blad': 'Report a problem', 'inne': 'All projects', 'zasady': 'Project standard (Polish)',
            'warunki': 'Project code and documentation: [{0}](LICENSE). Third-party libraries and materials keep their own licences.'},
     'ru': {'wersja': 'Версия', 'stan': 'Состояние', 'wymaga': 'Требования', 'licencja': 'Лицензия', 'pobierz': 'Скачать версию',
-           'mozliwosci': 'Возможности', 'instalacja': 'Установка', 'ograniczenia': 'Перед использованием', 'dokumentacja': 'Документация',
+           'mozliwosci': 'Возможности', 'instalacja': 'Установка', 'kroki': 'Первые шаги', 'ograniczenia': 'Перед использованием', 'dokumentacja': 'Документация',
            'szczegoly': 'Подробное описание', 'jezyk_szczegolow': ' (на польском)', 'blad': 'Сообщить об ошибке', 'inne': 'Все проекты', 'zasady': 'Правила проектов (на польском)',
            'warunki': 'Код и документация проекта: [{0}](LICENSE). Библиотеки и материалы других авторов сохраняют свои лицензии.'},
 }
@@ -117,6 +117,10 @@ def strona_projektu(projekt, jezyk):
 ## {t['instalacja']}
 
 {kroki(tresc['instalacja'])}
+
+## {t['kroki']}
+
+{kroki(tresc['kroki'])}
 
 ## {t['ograniczenia']}
 

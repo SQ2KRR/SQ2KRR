@@ -7,7 +7,7 @@
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Uszczelki/releases",
+ "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-2.0.zip",
  "baner": {
   "zdjecia": [
    "Uszczelki/dokumentacja/obrazy/wydruki/uszczelka-wargowa-01-prezentacja.webp"
@@ -25,6 +25,12 @@
    "Instrukcja",
    "User guide (Polish)",
    "Инструкция (на польском)"
+  ],
+  [
+   "dokumentacja/DRUK_TPU.md",
+   "Druk z TPU i rozwiązywanie problemów",
+   "Printing with TPU (Polish)",
+   "Печать из TPU (на польском)"
   ],
   [
    "dokumentacja/BIBLIOTEKA_PRZEKROJOW.md",
@@ -67,7 +73,13 @@
   ],
   "ograniczenia": [
    "**Uszczelka z drukarki nie zastępuje fabrycznej.** Nie nadaje się do gazu, LPG, hydrauliki wysokociśnieniowej, hamulców, urządzeń medycznych ani innych zastosowań, w których przeciek zagraża ludziom.",
-   "Pierwsze pierścienie wydrukowano. Próby szczelności jeszcze nie było."
+   "Pierwsze pierścienie wydrukowano ze zwykłego TPU 95A. Mają nitki i zgrubienia przy szwie, a szczelności jeszcze nie sprawdzono."
+  ],
+  "kroki": [
+   "Otwórz nowy dokument. W sekcji **Dobór z pomiarów** wybierz, co uszczelniasz, i wpisz wymiary z suwmiarki.",
+   "Naciśnij **Dobierz uszczelkę** i przeczytaj uwagi na dole panelu.",
+   "Naciśnij **Utwórz uszczelkę**, a w sekcji **Eksport** zapisz plik do druku.",
+   "Wysusz TPU i wydrukuj najpierw jeden mały pierścień. Ustawienia opisuje [druk z TPU](dokumentacja/DRUK_TPU.md)."
   ]
  },
  "en": {
@@ -92,7 +104,13 @@
   ],
   "ograniczenia": [
    "**A printed seal does not replace a factory-made one.** Do not use it for gas, LPG, high-pressure hydraulics, brakes, medical devices or anything else where a leak could endanger people.",
-   "The first rings have been printed. Leak tightness has not been tested yet."
+   "The first rings were printed in ordinary TPU 95A. They show stringing and blobs at the seam, and leak tightness has not been tested yet."
+  ],
+  "kroki": [
+   "Open a new document. In **Dobór z pomiarów** (select from measurements), choose what you are sealing and enter your caliper readings.",
+   "Press **Dobierz uszczelkę** (select seal) and read the notes at the bottom of the panel.",
+   "Press **Utwórz uszczelkę** (create seal), then save a print file in the **Eksport** section.",
+   "Dry the TPU and print one small ring first. See [printing with TPU (Polish)](dokumentacja/DRUK_TPU.md) for settings."
   ]
  },
  "ru": {
@@ -117,7 +135,13 @@
   ],
   "ograniczenia": [
    "**Напечатанное уплотнение не заменяет заводское.** Не используйте его для газа, ГБО, гидравлики высокого давления, тормозов, медицинских устройств и везде, где утечка опасна для людей.",
-   "Первые кольца напечатаны. Герметичность ещё не проверялась."
+   "Первые кольца напечатаны из обычного TPU 95A. На них есть нити и утолщения у шва, а герметичность ещё не проверялась."
+  ],
+  "kroki": [
+   "Откройте новый документ. В разделе **Dobór z pomiarów** (подбор по замерам) выберите, что вы уплотняете, и введите размеры со штангенциркуля.",
+   "Нажмите **Dobierz uszczelkę** (подобрать) и прочитайте замечания внизу панели.",
+   "Нажмите **Utwórz uszczelkę** (создать), затем сохраните файл для печати в разделе **Eksport**.",
+   "Высушите TPU и сначала напечатайте одно маленькое кольцо. Настройки описаны в [руководстве по печати TPU (на польском)](dokumentacja/DRUK_TPU.md)."
   ]
  }
 }

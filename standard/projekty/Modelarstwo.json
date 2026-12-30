@@ -71,6 +71,12 @@
    "**Żadnego modelu jeszcze nie wydrukowano, nie oblatano ani nie postawiono na torach.**",
    "Modele latające policzono metodami wstępnego projektu. Nie zbadano drgań skrzydeł ani wytrzymałości skorupy.",
    "Lokomotywy nie mają napędu, a Ol49 jest tylko modelem wystawowym."
+  ],
+  "kroki": [
+   "Wydrukuj **Próbnik luzu** z menu Modelarstwo. Znajdź pierwszy otwór, w który pręt wchodzi ręką, i wpisz jego luz w trybie zaawansowanym.",
+   "Wybierz model, wielkość i drukarkę, a potem naciśnij **Zbuduj model**.",
+   "**Rozłóż na części** pokaże, jak model się składa.",
+   "**Zapisz pliki do druku…** utworzy folder z częściami ułożonymi na stole. Zacznij od pliku `instrukcja`."
   ]
  },
  "en": {
@@ -97,6 +103,12 @@
    "**No model has been printed, flown or run on track yet.**",
    "The flying models use preliminary design calculations. Wing flutter and shell strength have not been analysed.",
    "The locomotives are unpowered, and the Ol49 is for display only."
+  ],
+  "kroki": [
+   "Print the **Próbnik luzu** (clearance gauge) from the Modelarstwo menu. Find the first hole that takes the rod by hand and enter its clearance in advanced mode.",
+   "Choose a model, size and printer, then press **Zbuduj model** (build model).",
+   "**Rozłóż na części** (explode) shows how the model goes together.",
+   "**Zapisz pliki do druku…** (save print files) creates a folder with parts laid out on the bed. Start with the `instrukcja` file."
   ]
  },
  "ru": {
@@ -123,6 +135,12 @@
    "**Ни одна модель ещё не напечатана, не облётана и не поставлена на рельсы.**",
    "Летающие модели рассчитаны методами эскизного проектирования. Флаттер крыла и прочность оболочки не исследованы.",
    "Локомотивы без привода, а Ol49 — только стендовая модель."
+  ],
+  "kroki": [
+   "Напечатайте **Próbnik luzu** (образец зазора) из меню Modelarstwo. Найдите первое отверстие, в которое стержень входит рукой, и введите его зазор в расширенном режиме.",
+   "Выберите модель, размер и принтер, затем нажмите **Zbuduj model** (построить модель).",
+   "**Rozłóż na części** (разобрать) покажет, как собирается модель.",
+   "**Zapisz pliki do druku…** (сохранить файлы) создаст папку с деталями, разложенными на столе. Начните с файла `instrukcja`."
   ]
  }
 }

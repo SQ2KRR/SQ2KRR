@@ -20,11 +20,11 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 0.8.0 · for testing<br>A folding tripod for GNSS antennas and phone holders, for 3D printing.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md">Gwintownik</a></strong> 0.5.2 · in development<br>Parametric threads in FreeCAD, including threads for 3D printing.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.en.md">Gwintownik</a></strong> 0.6 · in development<br>Parametric threads in FreeCAD, including threads for 3D printing.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md">Rysunek Techniczny</a></strong> 1.0.10 · for testing<br>From a 3D model to an editable engineering drawing.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md">Wzory Powierzchni</a></strong> 1.0.0 · for testing<br>Knurling, textures and 3D reliefs on model faces.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md">Rysunek Techniczny</a></strong> 1.1 · for testing<br>From a 3D model to an editable engineering drawing.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md">Wzory Powierzchni</a></strong> 1.3 · for testing<br>Knurling, textures and 3D reliefs on model faces.</td>
 </tr>
 </table>
 

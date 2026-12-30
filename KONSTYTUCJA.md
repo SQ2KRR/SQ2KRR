@@ -52,11 +52,19 @@ Kolejność jest stała:
 6. trzy podpisane zdjęcia,
 7. możliwości, najwyżej pięć punktów,
 8. instalacja w trzech krokach,
-9. „Zanim użyjesz”: ograniczenia i bezpieczeństwo,
-10. dokumentacja,
-11. licencja.
+9. „Pierwsze kroki”: najkrótsza droga do pierwszego wyniku,
+10. „Zanim użyjesz”: ograniczenia i bezpieczeństwo,
+11. dokumentacja,
+12. licencja.
 
 Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w folderze dokumentacji. Na stronę główną ich nie kopiujemy.
+
+### Żeby dało się to powtórzyć
+
+1. Urządzenie ma opis budowy: lista części, tabela połączeń, kolejność prac i pomiary przed włączeniem zasilania.
+2. Wydruk ma podany materiał, drukarkę i ustawienia. Gdy wyszedł niedoskonały, piszemy, co poszło źle.
+3. Czego nie wiemy, wypisujemy wprost w dziale „Czego tu jeszcze brakuje”. Nie zgadujemy.
+4. Nazwy przycisków są takie same jak w programie. W innych językach obok polskiej nazwy jest tłumaczenie.
 
 ## 7. Grafika
 
@@ -92,7 +100,8 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 2. Dopisz zmiany do `CHANGELOG.md` i zaktualizuj `STAN_PROJEKTU.md`, jeśli projekt go ma.
 3. Zmień numer, odnośnik i treść we wszystkich językach w `standard/projekty/<repozytorium>.json`.
 4. Uruchom `python SQ2KRR/standard/zbuduj.py`. Skrypt tworzy strony i sprawdza wersje oraz odnośniki.
-5. Opublikuj wydanie `vX.Y` z paczką, a potem strony projektu i profilu.
+5. Połóż paczkę w folderze `wydania/` w repozytorium, żeby odnośnik na stronie od razu działał.
+6. Opublikuj wydanie `vX.Y` z tą samą paczką, a potem strony projektu i profilu.
 
 Plików `README` nie poprawia się ręcznie, bo następne uruchomienie skryptu cofnie zmianę.
 

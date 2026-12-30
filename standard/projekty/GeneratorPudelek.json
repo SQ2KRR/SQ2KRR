@@ -39,6 +39,12 @@
    "Ограничения (на польском)"
   ],
   [
+   "https://github.com/SQ2KRR/GeneratorAnten/blob/main/QFHStudio/docs/STACJA_BS.md",
+   "Jak zbudować stację bazową RTK",
+   "How to build the RTK base station (Polish)",
+   "Как собрать базовую станцию RTK (на польском)"
+  ],
+  [
    "grafiki/prototyp/bs/README.md",
    "Galeria stacji bazowej",
    "Base station gallery (Polish)",
@@ -74,6 +80,13 @@
   "ograniczenia": [
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
    "Wersji 3.1 nie przetestowano w pełnym oknie FreeCAD 1.1. Nowe dekielki i komory baterii wymagają próby wydruku."
+  ],
+  "kroki": [
+   "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
+   "W trybie **Prosty** wybierz profil, na przykład **Terenowa**, i naciśnij **Zaproponuj układ…**.",
+   "Zmierz suwmiarką wymiary oznaczone jako szacunek i potwierdź je w trybie **Zaawansowany**.",
+   "Naciśnij **Przelicz bryły**, wydrukuj próbniki, a dopiero potem całą obudowę.",
+   "Chcesz najpierw obejrzeć gotowy projekt? Otwórz **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**."
   ]
  },
  "en": {
@@ -99,6 +112,13 @@
   "ograniczenia": [
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
    "Version 3.1 has not been fully tested in the FreeCAD 1.1 interface. The new caps and battery compartments still need test prints."
+  ],
+  "kroki": [
+   "Choose **Menu → Obudowa krok po kroku…** (enclosure step by step) or drag components from the library onto the board. Add your own PCB with **Nowy ze zdjęcia…** (new from photo).",
+   "In **Prosty** (simple) mode choose a profile such as **Terenowa** (rugged), then press **Zaproponuj układ…** (suggest layout).",
+   "Measure the dimensions marked as estimates and confirm them in **Zaawansowany** (advanced) mode.",
+   "Press **Przelicz bryły** (rebuild solids). Print the test pieces first, then the whole enclosure.",
+   "To look at a finished project first, open **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**."
   ]
  },
  "ru": {
@@ -124,6 +144,13 @@
   "ograniczenia": [
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
    "Версия 3.1 не проверена полностью в интерфейсе FreeCAD 1.1. Новые крышки и батарейные отсеки требуют пробной печати."
+  ],
+  "kroki": [
+   "Выберите **Menu → Obudowa krok po kroku…** (корпус шаг за шагом) или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Nowy ze zdjęcia…** (новая по фото).",
+   "В режиме **Prosty** (простой) выберите профиль, например **Terenowa** (полевой), и нажмите **Zaproponuj układ…** (предложить компоновку).",
+   "Измерьте размеры, отмеченные как приблизительные, и подтвердите их в режиме **Zaawansowany** (расширенный).",
+   "Нажмите **Przelicz bryły** (перестроить тела). Сначала напечатайте образцы, затем весь корпус.",
+   "Чтобы сначала посмотреть готовый проект, откройте **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**."
   ]
  }
 }

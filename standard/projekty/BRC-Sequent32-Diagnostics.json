@@ -82,9 +82,16 @@
    "**Używaj aplikacji do podglądu parametrów.** Regulacja, kalibracja i zapis nastaw są eksperymentalne i niesprawdzone na sprzęcie.",
    "Przed podłączeniem ESP32 ustaw przetwornicę na 5 V. Nie podawaj 12 V na ESP32.",
    "Nie obsługuj aplikacji podczas jazdy. Nie zastępuje ona serwisu LPG.",
-   "Projekt jest zakończony i nie jest dalej rozwijany. Źródła aplikacji w repozytorium to wersja 0.7.6."
+   "Projekt jest zakończony i nie jest dalej rozwijany. Źródła aplikacji w repozytorium to wersja 0.7.6.",
+   "Plików 3MF obudowy jeszcze nie ma w repozytorium."
   ],
-  "niezaleznosc": "Projekt niezależny, niepowiązany z firmą BRC. Nazwa wskazuje tylko zgodność."
+  "niezaleznosc": "Projekt niezależny, niepowiązany z firmą BRC. Nazwa wskazuje tylko zgodność.",
+  "kroki": [
+   "Uruchom aplikację przy stojącym samochodzie, z włączonym zapłonem.",
+   "Połącz się z interfejsem. Ekran OLED pokaże ruch danych.",
+   "Otwórz kokpit i sprawdź, czy temperatura i napięcie mają sens.",
+   "Włącz zapis do CSV, jeśli chcesz porównać pracę na benzynie i na gazie."
+  ]
  },
  "en": {
   "haslo": "Monitor a BRC Sequent 32 system on your phone, without a laptop.",
@@ -110,9 +117,16 @@
    "**Use the app for monitoring.** Adjustment, calibration and writing settings are experimental and have not been verified on hardware.",
    "Set the converter to 5 V before connecting the ESP32. Never apply 12 V to the ESP32.",
    "Do not operate the app while driving. It does not replace professional LPG service.",
-   "The project is complete and no longer developed. The app source in this repository is version 0.7.6."
+   "The project is complete and no longer developed. The app source in this repository is version 0.7.6.",
+   "The 3MF enclosure files are not in the repository yet."
   ],
-  "niezaleznosc": "Independent project, not affiliated with BRC. The name only indicates compatibility."
+  "niezaleznosc": "Independent project, not affiliated with BRC. The name only indicates compatibility.",
+  "kroki": [
+   "Start the app with the car stationary and the ignition on.",
+   "Connect to the interface. The OLED screen shows the data traffic.",
+   "Open the dashboard and check that the temperature and voltage look plausible.",
+   "Turn on CSV logging if you want to compare running on petrol and on LPG."
+  ]
  },
  "ru": {
   "haslo": "Контроль системы BRC Sequent 32 на телефоне, без ноутбука.",
@@ -138,8 +152,15 @@
    "**Используйте приложение только для наблюдения.** Регулировка, калибровка и запись настроек экспериментальны и не проверены на оборудовании.",
    "Перед подключением ESP32 установите преобразователь на 5 В. Не подавайте 12 В на ESP32.",
    "Не пользуйтесь приложением за рулём. Оно не заменяет сервис ГБО.",
-   "Проект завершён и больше не развивается. Исходный код приложения в репозитории — версия 0.7.6."
+   "Проект завершён и больше не развивается. Исходный код приложения в репозитории — версия 0.7.6.",
+   "Файлов 3MF для корпуса пока нет в репозитории."
   ],
-  "niezaleznosc": "Независимый проект, не связанный с компанией BRC. Название лишь указывает на совместимость."
+  "niezaleznosc": "Независимый проект, не связанный с компанией BRC. Название лишь указывает на совместимость.",
+  "kroki": [
+   "Запустите приложение на стоящем автомобиле с включённым зажиганием.",
+   "Подключитесь к интерфейсу. OLED-экран покажет обмен данными.",
+   "Откройте панель приборов и проверьте, правдоподобны ли температура и напряжение.",
+   "Включите запись в CSV, если хотите сравнить работу на бензине и на газе."
+  ]
  }
 }

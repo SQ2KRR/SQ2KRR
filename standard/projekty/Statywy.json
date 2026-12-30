@@ -54,9 +54,15 @@
    "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
   ],
   "ograniczenia": [
-   "Nie sprawdzono nośności, siły zacisku, trwałości ani gwintów po wydruku.",
-   "Uchwyt najpierw wypróbuj z atrapą telefonu nad miękkim podłożem. Nie używaj go na pojazdach ani nad ludźmi.",
+   "Autor wydrukował statyw 0.8 z PLA: gwint G 1/2 i śruby M3 pasują, a nogi składają się poprawnie. Nośności i trwałości nie sprawdzono.",
+   "Uchwytu telefonu jeszcze nie wydrukowano. Najpierw wypróbuj go z atrapą telefonu nad miękkim podłożem. Nie używaj go na pojazdach ani nad ludźmi.",
    "Testy silnika wykonano w FreeCAD 1.0. Pełnego okna w FreeCAD 1.1 nie sprawdzono."
+  ],
+  "kroki": [
+   "Wybierz **Nowy statyw**. Zostaw wymiary domyślne, jeśli budujesz pierwszy egzemplarz.",
+   "Naciśnij **Przygotuj osobne stoły i 3MF** i wybierz grupy części. Autor wydrukował cały statyw z PLA.",
+   "Przygotuj śruby: 3 × M3×25 na górę i 3 × M3×20 na dół, a do nich nakrętki i podkładki M3.",
+   "Wciśnij nakrętki w motylki, skręć nogi z podstawą i wsuń podeszwy z boku, do oporu."
   ]
  },
  "en": {
@@ -80,9 +86,15 @@
    "Restart FreeCAD and select the **Statywy** workbench."
   ],
   "ograniczenia": [
-   "Load capacity, clamping force, durability and printed threads have not been tested.",
-   "Try the phone holder with a dummy phone over a soft surface first. Do not use it on vehicles or above people.",
+   "The author printed tripod 0.8 in PLA: the G 1/2 thread and M3 screws fit, and the legs fold correctly. Load capacity and durability have not been tested.",
+   "The phone holder has not been printed yet. Try it with a dummy phone over a soft surface first. Do not use it on vehicles or above people.",
    "The engine was tested in FreeCAD 1.0. The full FreeCAD 1.1 interface has not been tested."
+  ],
+  "kroki": [
+   "Choose **Nowy statyw** (new tripod). Keep the default dimensions for your first build.",
+   "Press **Przygotuj osobne stoły i 3MF** (prepare separate beds and 3MF) and select the part groups. The author printed the whole tripod in PLA.",
+   "Get the screws: 3 × M3×25 for the top hinges and 3 × M3×20 for the bottom, with M3 nuts and washers.",
+   "Press the nuts into the wing knobs, screw the legs to the base and slide the soles in from the side until they stop."
   ]
  },
  "ru": {
@@ -106,9 +118,15 @@
    "Перезапустите FreeCAD и выберите верстак **Statywy**."
   ],
   "ograniczenia": [
-   "Нагрузочная способность, сила зажима, долговечность и напечатанные резьбы не проверены.",
-   "Сначала испытайте держатель с макетом телефона над мягкой поверхностью. Не используйте его на транспорте и над людьми.",
+   "Автор напечатал штатив 0.8 из PLA: резьба G 1/2 и винты M3 подходят, ножки складываются правильно. Нагрузочная способность и долговечность не проверены.",
+   "Держатель телефона ещё не напечатан. Сначала испытайте его с макетом телефона над мягкой поверхностью. Не используйте его на транспорте и над людьми.",
    "Расчётный модуль проверен в FreeCAD 1.0. Полный интерфейс в FreeCAD 1.1 не проверялся."
+  ],
+  "kroki": [
+   "Выберите **Nowy statyw** (новый штатив). Для первого экземпляра оставьте размеры по умолчанию.",
+   "Нажмите **Przygotuj osobne stoły i 3MF** (подготовить столы и 3MF) и выберите группы деталей. Автор напечатал весь штатив из PLA.",
+   "Подготовьте винты: 3 × M3×25 для верхних шарниров и 3 × M3×20 для нижних, а также гайки и шайбы M3.",
+   "Вдавите гайки в барашки, привинтите ножки к основанию и вставьте подошвы сбоку до упора."
   ]
  }
 }

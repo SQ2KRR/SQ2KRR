@@ -2,12 +2,12 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.0.10",
+ "wersja": "1.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/TechDrawStudio_1.0.10_MOD.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.1.zip",
  "baner": {
   "zdjecia": [
    "SQ2KRR/grafiki/techdraw.webp"
@@ -31,12 +31,6 @@
    "Galeria 18 przykładów",
    "Gallery of 18 examples",
    "Галерея: 18 примеров"
-  ],
-  [
-   "RELEASE_NOTES_1.0.10.md",
-   "Nowości w 1.0.10",
-   "What is new in 1.0.10",
-   "Новое в 1.0.10"
   ],
   [
    "CHANGELOG.md",
@@ -69,12 +63,18 @@
   "instalacja": [
    "Zamknij FreeCAD i przenieś poprzednią wersję poza katalog `Mod`.",
    "Rozpakuj folder `RysunekTechniczny` do `Mod`. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
-   "Uruchom FreeCAD. Na liście środowisk dodatek ma jeszcze starą nazwę **TechDraw Studio**."
+   "Uruchom FreeCAD i wybierz środowisko **Rysunek Techniczny**."
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję sprawdzono na wybranych modelach w FreeCAD 1.0 pod Linuksem. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 1.1 sprawdzono w FreeCAD 26.3 pod Linuksem na rysunku kołnierza. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
+  ],
+  "kroki": [
+   "Otwórz model i zaznacz gotową bryłę lub Body.",
+   "Wybierz styl, na przykład **ISO**, i skalę. **Wypełnij** dopasuje rysunek do arkusza.",
+   "Naciśnij **Opracuj rysunek** i przeczytaj raport.",
+   "Popraw wymiary i tabliczkę w TechDraw, a potem zapisz PDF, SVG lub PNG."
   ]
  },
  "en": {
@@ -95,12 +95,18 @@
   "instalacja": [
    "Close FreeCAD and move any previous version out of the `Mod` folder.",
    "Extract the `RysunekTechniczny` folder into `Mod`. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
-   "Start FreeCAD. The workbench list still shows the old name, **TechDraw Studio**."
+   "Start FreeCAD and select the **Rysunek Techniczny** workbench."
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Tested on selected models in FreeCAD 1.0 on Linux. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 1.1 was checked in FreeCAD 26.3 on Linux with a flange drawing. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
+  ],
+  "kroki": [
+   "Open a model and select the finished solid or Body.",
+   "Choose a style, for example **ISO**, and a scale. **Fill** fits the drawing to the sheet.",
+   "Press **Generate drawing** and read the report.",
+   "Adjust the dimensions and title block in TechDraw, then save as PDF, SVG or PNG."
   ]
  },
  "ru": {
@@ -121,12 +127,18 @@
   "instalacja": [
    "Закройте FreeCAD и переместите прежнюю версию за пределы каталога `Mod`.",
    "Распакуйте папку `RysunekTechniczny` в `Mod`. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
-   "Запустите FreeCAD. В списке верстаков пока осталось старое имя **TechDraw Studio**."
+   "Запустите FreeCAD и выберите верстак **Rysunek Techniczny**."
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия проверена на отдельных моделях в FreeCAD 1.0 под Linux. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 1.1 проверена в FreeCAD 26.3 под Linux на чертеже фланца. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
+  ],
+  "kroki": [
+   "Откройте модель и выделите готовое тело или Body.",
+   "Выберите стиль, например **ISO**, и масштаб. **Fill** подгоняет чертёж под лист.",
+   "Нажмите **Generate drawing** (создать чертёж) и прочитайте отчёт.",
+   "Исправьте размеры и основную надпись в TechDraw, затем сохраните PDF, SVG или PNG."
   ]
  }
 }

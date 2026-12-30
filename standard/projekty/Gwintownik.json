@@ -2,12 +2,12 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "0.5.2",
+ "wersja": "0.6",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
- "wymaga": "FreeCAD",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/archive/refs/heads/main.zip",
+ "wymaga": "FreeCAD 26.3",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.6.zip",
  "baner": {
   "zdjecia": [
    "Gwintownik/grafiki/baner.webp"
@@ -16,7 +16,7 @@
  },
  "obrazy": [
   "grafiki/profile/auto/UNC.svg",
-  "grafiki/profile/tr.svg",
+  "grafiki/profile/auto/ACME.svg",
   "grafiki/profile/auto/Rd.svg"
  ],
  "dokumenty": [
@@ -25,6 +25,12 @@
    "Instrukcja i ograniczenia",
    "User guide and limitations (Polish)",
    "Инструкция и ограничения (на польском)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)"
   ],
   [
    "grafiki/zdjecia/ATRYBUCJA.txt",
@@ -45,18 +51,24 @@
   ],
   "podpisy": [
    "Zarys UNC",
-   "Zarys Tr",
+   "Zarys ACME",
    "Zarys Rd"
   ],
   "instalacja": [
-   "Pobierz ZIP, rozpakuj go i zmień nazwę folderu `Gwintownik-main` na `ThreadStudio`.",
-   "Skopiuj folder do katalogu `Mod`. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
-   "Uruchom FreeCAD ponownie. Na liście środowisk dodatek ma jeszcze starą nazwę **Thread Studio**."
+   "Usuń z katalogu `Mod` stary folder `ThreadStudio`, jeśli tam jest. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
+   "Rozpakuj paczkę do `Mod`. Ma powstać `Mod/Gwintownik/InitGui.py`.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Gwintownik**."
   ],
   "ograniczenia": [
    "To wersja rozwojowa. Żadna rodzina gwintów nie ma potwierdzonego pasowania ani pełnej zgodności z normą.",
    "Przy zerowym luzie pary G i Tr kolidują ze sobą. Najpierw wydrukuj próbkę.",
    "Nie używaj do połączeń ciśnieniowych, mających kontakt z żywnością ani odpowiadających za bezpieczeństwo."
+  ],
+  "kroki": [
+   "Otwórz model z bryłą. Panel z zakładką **Gwint wewnętrzny** pojawi się sam.",
+   "Kliknij miejsce otworu na ścianie albo zaznacz szkic z okręgami.",
+   "Wybierz rodzinę, rozmiar i model. Do druku 3D służy model **Ze zwojami FDM**.",
+   "Naciśnij **Utwórz otwór**. Wydrukuj małą próbkę i skręć ją ze śrubą, zanim wydrukujesz całą część."
   ]
  },
  "en": {
@@ -71,18 +83,24 @@
   ],
   "podpisy": [
    "UNC profile",
-   "Tr profile",
+   "ACME profile",
    "Rd profile"
   ],
   "instalacja": [
-   "Download and extract the ZIP, then rename the `Gwintownik-main` folder to `ThreadStudio`.",
-   "Copy the folder into `Mod`. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
-   "Restart FreeCAD. The workbench list still shows the old name, **Thread Studio**."
+   "Remove the old `ThreadStudio` folder from `Mod` if it is there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Extract the package into `Mod`. You should get `Mod/Gwintownik/InitGui.py`.",
+   "Restart FreeCAD and select the **Gwintownik** workbench."
   ],
   "ograniczenia": [
    "This is a development version. No thread family has a confirmed fit or full compliance with a standard.",
    "G and Tr pairs interfere at zero clearance. Print a test sample first.",
    "Do not use for pressurised, food-contact or safety-critical connections."
+  ],
+  "kroki": [
+   "Open a model with a solid. The panel opens on the **Gwint wewnętrzny** (internal thread) tab.",
+   "Click the hole position on a face, or select a sketch with circles.",
+   "Choose the family, size and model. For 3D printing use the **Ze zwojami FDM** (FDM thread) model.",
+   "Press **Utwórz otwór** (create hole). Print a small sample and try it with a screw before printing the whole part."
   ]
  },
  "ru": {
@@ -97,18 +115,24 @@
   ],
   "podpisy": [
    "Профиль UNC",
-   "Профиль Tr",
+   "Профиль ACME",
    "Профиль Rd"
   ],
   "instalacja": [
-   "Скачайте и распакуйте ZIP, затем переименуйте папку `Gwintownik-main` в `ThreadStudio`.",
-   "Скопируйте папку в каталог `Mod`. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
-   "Перезапустите FreeCAD. В списке верстаков пока осталось старое имя **Thread Studio**."
+   "Удалите из каталога `Mod` старую папку `ThreadStudio`, если она есть. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
+   "Распакуйте архив в `Mod`. Должен появиться `Mod/Gwintownik/InitGui.py`.",
+   "Перезапустите FreeCAD и выберите верстак **Gwintownik**."
   ],
   "ograniczenia": [
    "Это версия в разработке. Ни у одного семейства резьб не подтверждены посадка и полное соответствие стандарту.",
    "При нулевом зазоре пары G и Tr пересекаются. Сначала напечатайте образец.",
    "Не используйте для соединений под давлением, контактирующих с пищей или отвечающих за безопасность."
+  ],
+  "kroki": [
+   "Откройте модель с телом. Панель откроется на вкладке **Gwint wewnętrzny** (внутренняя резьба).",
+   "Щёлкните место отверстия на грани или выберите эскиз с окружностями.",
+   "Выберите семейство, размер и модель. Для 3D-печати используйте модель **Ze zwojami FDM** (резьба для FDM).",
+   "Нажмите **Utwórz otwór** (создать отверстие). Напечатайте небольшой образец и проверьте его винтом, прежде чем печатать всю деталь."
   ]
  }
 }
