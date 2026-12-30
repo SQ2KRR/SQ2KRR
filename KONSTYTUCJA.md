@@ -40,10 +40,12 @@ Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad n
 1. Strona projektu jest po polsku (`README.md`), angielsku (`README.en.md`) i rosyjsku (`README.ru.md`).
 2. Wszystkie trzy mają tę samą treść i zmieniają się razem.
 3. Dokumentacja szczegółowa może być tylko po polsku. Odnośnik mówi wtedy, w jakim jest języku.
-4. Program ma interfejs w tych samych trzech językach. Bierze język z systemu albo z FreeCAD, a użytkownik może wybrać inny w menu **Język / Language**. Gdy brakuje tłumaczenia, pokazuje angielski, a dla brakującego zdania polski oryginał.
-5. Tłumaczymy tylko to, co widać. Nazwy opcji i właściwości zapisane w projekcie zostają po polsku, żeby plik otwierał się tak samo w każdym języku.
-6. Każdy nowy tekst na ekranie dostaje od razu tłumaczenie angielskie i rosyjskie. Przed wydaniem uruchom `standard/brakujace_tlumaczenia.py <folder dodatku>`: ma nie zgłosić braków.
-7. Dodatki do FreeCAD korzystają ze wspólnego modułu `standard/jezyk_wzor.py`. Zmieniasz go tutaj i kopiujesz do dodatków. Zdania leżą w `jezyki/en.json` i `jezyki/ru.json`.
+4. Program ma interfejs w tych samych trzech językach. Bierze język z systemu albo z FreeCAD, a użytkownik może wybrać inny. Gdy brakuje tłumaczenia, pokazuje angielski, a dla brakującego zdania polski oryginał.
+5. Język wybiera się przyciskiem z flagą w nagłówku panelu (`przycisk_jezyka`) albo w menu **Język / Language**. Do wyboru są Auto (jak FreeCAD), polski, angielski i rosyjski. Przycisk wygląda tak samo we wszystkich dodatkach.
+6. Wybór jest wspólny dla wszystkich dodatków SQ2KRR. Po zmianie program proponuje ponowne uruchomienie FreeCAD, bo dopiero wtedy cały interfejs, razem z menu i opisami właściwości, jest w nowym języku. Nie zostawiamy interfejsu w dwóch językach naraz.
+7. Tłumaczymy tylko to, co widać. Nazwy opcji i właściwości zapisane w projekcie zostają po polsku, żeby plik otwierał się tak samo w każdym języku.
+8. Każdy nowy tekst na ekranie dostaje od razu tłumaczenie angielskie i rosyjskie. Przed wydaniem uruchom `standard/brakujace_tlumaczenia.py <folder dodatku>`: ma nie zgłosić braków.
+9. Dodatki do FreeCAD korzystają ze wspólnego modułu `standard/jezyk_wzor.py`. Zmieniasz go tutaj i kopiujesz do dodatków. Zdania leżą w `jezyki/en.json` i `jezyki/ru.json`.
 
 ## 6. Strona projektu
 
