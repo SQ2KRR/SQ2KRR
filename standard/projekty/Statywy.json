@@ -37,8 +37,8 @@
   ]
  },
  "obrazy": [
-  "grafiki/statyw_rozlozony.webp",
-  "grafiki/statyw_zlozony.webp",
+  "grafiki/wydruk/odbiornik-antena-statyw.webp",
+  "grafiki/wydruk/nogi-statywu.webp",
   "grafiki/uchwyt_przekladnia.webp"
  ],
  "dokumenty": [
@@ -47,6 +47,12 @@
    "Co sprawdzono",
    "Test status (Polish)",
    "Что проверено (на польском)"
+  ],
+  [
+   "grafiki/wydruk/README.md",
+   "Galeria wydruku",
+   "Print gallery (Polish)",
+   "Галерея печати (на польском)"
   ],
   [
    "CHANGELOG.md",
@@ -66,8 +72,8 @@
    "Podgląd wybranej części na żywo i osobne plansze 3MF według materiału albo koloru"
   ],
   "podpisy": [
-   "Model CAD: wariant heavy duty rozłożony, wersja 1.7",
-   "Model CAD: wariant heavy duty złożony, wersja 1.7",
+   "Wydrukowany statyw z anteną QFH i odbiornikiem RTK",
+   "Wydruk: nogi, motylki i gumowe podeszwy",
    "Model CAD: uchwyt telefonu z przekładnią, wersja 1.7"
   ],
   "instalacja": [
@@ -99,8 +105,8 @@
    "Live preview of the selected part, and separate 3MF plates by material or colour"
   ],
   "podpisy": [
-   "CAD model: heavy-duty variant unfolded, version 1.7",
-   "CAD model: heavy-duty variant folded, version 1.7",
+   "Printed tripod with a QFH antenna and an RTK receiver",
+   "Print: legs, wing knobs and rubber soles",
    "CAD model: geared phone holder, version 1.7"
   ],
   "instalacja": [
@@ -132,8 +138,8 @@
    "Живой просмотр выбранной детали и отдельные столы 3MF по материалу или цвету"
   ],
   "podpisy": [
-   "CAD-модель: вариант heavy duty разложен, версия 1.7",
-   "CAD-модель: вариант heavy duty сложен, версия 1.7",
+   "Напечатанный штатив с антенной QFH и приёмником RTK",
+   "Печать: ножки, барашки и резиновые подошвы",
    "CAD-модель: держатель телефона с передачей, версия 1.7"
   ],
   "instalacja": [

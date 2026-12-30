@@ -49,7 +49,7 @@
  },
  "obrazy": [
   "grafiki/prototyp/proba_fix/01_zestaw_fix.webp",
-  "grafiki/prototyp/bs/01_widok_rozstrzelony.webp",
+  "grafiki/prototyp/bs/10_zlozona_marmur.webp",
   "grafiki/prototyp/montaz/04_obudowa_pokrywa_uszczelka.webp"
  ],
  "dokumenty": [
@@ -84,6 +84,12 @@
    "Галерея базовой станции (на польском)"
   ],
   [
+   "grafiki/prototyp/odbiornik/README.md",
+   "Galeria odbiornika",
+   "Receiver gallery (Polish)",
+   "Галерея приёмника (на польском)"
+  ],
+  [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
@@ -102,7 +108,7 @@
   ],
   "podpisy": [
    "Odbiornik TRAWIATOR RTK, próba terenowa",
-   "Stacja bazowa RTK, prototyp",
+   "Złożona stacja bazowa RTK, tło zmienione",
    "Montaż elektroniki i uszczelki"
   ],
   "instalacja": [
@@ -134,7 +140,7 @@
   ],
   "podpisy": [
    "TRAWIATOR RTK receiver, field test",
-   "RTK base station, prototype",
+   "Assembled RTK base station, background replaced",
    "Electronics and seal assembly"
   ],
   "instalacja": [
@@ -166,7 +172,7 @@
   ],
   "podpisy": [
    "Приёмник TRAWIATOR RTK, полевое испытание",
-   "Базовая станция RTK, прототип",
+   "Собранная базовая станция RTK, фон заменён",
    "Сборка электроники и уплотнения"
   ],
   "instalacja": [

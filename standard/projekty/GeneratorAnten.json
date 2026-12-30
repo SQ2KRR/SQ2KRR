@@ -42,7 +42,7 @@
  },
  "obrazy": [
   "grafiki/prototyp/qfh-rtk-fix.webp",
-  "QFHStudio/docs/obrazy/n1_panel.png",
+  "grafiki/prototyp/qfh-oslona-statyw-marmur.webp",
   "QFHStudio/docs/obrazy/n5_zlozenie.png"
  ],
  "dokumenty": [
@@ -77,6 +77,12 @@
    "Отчёт об испытаниях (на польском)"
   ],
   [
+   "https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md",
+   "Galeria stacji bazowej",
+   "Base station gallery (Polish)",
+   "Галерея базовой станции (на польском)"
+  ],
+  [
    "QFHStudio/CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
@@ -95,7 +101,7 @@
   ],
   "podpisy": [
    "Wydrukowana antena QFH z odbiornikiem RTK",
-   "Panel dodatku, wcześniejsza wersja",
+   "Antena QFH w osłonie na statywie, tło zmienione",
    "Rysunek złożeniowy"
   ],
   "instalacja": [
@@ -127,7 +133,7 @@
   ],
   "podpisy": [
    "Printed QFH antenna with an RTK receiver",
-   "Add-on panel, earlier version",
+   "QFH antenna in its radome on a tripod, background replaced",
    "Assembly drawing"
   ],
   "instalacja": [
@@ -159,7 +165,7 @@
   ],
   "podpisy": [
    "Напечатанная антенна QFH с приёмником RTK",
-   "Панель дополнения, более ранняя версия",
+   "Антенна QFH в обтекателе на штативе, фон заменён",
    "Сборочный чертёж"
   ],
   "instalacja": [
