@@ -5,6 +5,7 @@ FCStd zostają po polsku, żeby projekt otworzył się tak samo w każdym język
 """
 import json
 import os
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -112,3 +113,87 @@ def dodaj_menu_jezyka(srodowisko, menu):
 def przecinek(tekst):
     """Znak dziesiętny zgodny z językiem: kropka po angielsku, przecinek po polsku i rosyjsku."""
     return tekst if jezyk() == "en" else tekst.replace(".", ",")
+
+
+def Lista(*argumenty):
+    """QComboBox, który pokazuje tłumaczenie, a oddaje i przyjmuje polski oryginał.
+
+    Dzięki temu nastawy zapisane w dokumencie i porównania w kodzie nie zależą od języka.
+    """
+    return klasa_listy()(*argumenty)
+
+
+@lru_cache(maxsize=1)
+def klasa_listy():
+    try:
+        from PySide import QtCore, QtWidgets
+    except ImportError:
+        from PySide6 import QtCore, QtWidgets
+    sygnal = getattr(QtCore, "Signal", None) or QtCore.pyqtSignal
+    ORYGINAL = QtCore.Qt.UserRole + 77
+
+    class ListaJezykowa(QtWidgets.QComboBox):
+        currentTextChanged = sygnal(str)
+
+        def __init__(self, *argumenty):
+            super().__init__(*argumenty)
+            self.currentIndexChanged.connect(lambda *_: self.currentTextChanged.emit(self.currentText()))
+
+        def addItem(self, *argumenty):
+            miejsce = next(i for i, a in enumerate(argumenty) if isinstance(a, str))
+            tekst = argumenty[miejsce]
+            super().addItem(*argumenty[:miejsce], T(tekst), *argumenty[miejsce + 1:])
+            self.setItemData(self.count() - 1, tekst, ORYGINAL)
+
+        def addItems(self, teksty):
+            for tekst in teksty:
+                self.addItem(tekst)
+
+        def itemText(self, numer):
+            oryginal = self.itemData(numer, ORYGINAL)
+            return super().itemText(numer) if oryginal is None else oryginal
+
+        def currentText(self):
+            return super().currentText() if self.isEditable() else self.itemText(self.currentIndex())
+
+        def findText(self, tekst, *_):
+            return next((i for i in range(self.count()) if self.itemText(i) == tekst), -1)
+
+        def setCurrentText(self, tekst):
+            numer = self.findText(tekst)
+            if numer >= 0:
+                self.setCurrentIndex(numer)
+            elif self.isEditable():
+                super().setCurrentText(tekst)
+
+    return ListaJezykowa
+
+
+@lru_cache(maxsize=None)
+def _szablony(kod):
+    """Wpisy z polami {0} jako wyrażenia: „Koło {0}” rozpozna gotowe „Koło 3”."""
+    wynik = []
+    for wzor, tlumaczenie in katalog(kod).items():
+        if "{" not in wzor or len(re.sub(r"\{[^}]*\}|\W", "", wzor)) < 3:
+            continue
+        czesci = re.split(r"\{\d[^}]*\}", wzor)
+        wynik.append((re.compile("(.+?)".join(map(re.escape, czesci)), re.DOTALL), re.findall(r"\{(\d)[^}]*\}", wzor),
+                      re.sub(r"\{(\d)[^}]*\}", r"{\1}", tlumaczenie)))
+    # Najdłuższy wzór jest najdokładniejszy, więc ma pierwszeństwo.
+    return sorted(wynik, key=lambda w: -len(w[0].pattern))
+
+
+def Tn(nazwa):
+    """Nazwa złożona zapisana po polsku w danych, np. część modelu, w języku sesji."""
+    gotowa = T(nazwa)
+    if gotowa != nazwa or jezyk() == "pl" or not isinstance(nazwa, str):
+        return gotowa
+    for wzor, numery, tlumaczenie in _szablony(jezyk()):
+        pasuje = wzor.fullmatch(nazwa)
+        if pasuje:
+            pola = [Tn(pasuje[1 + numery.index(str(i))]) for i in range(len(set(numery)))]
+            if jezyk() == "en":
+                pola = [re.sub(r"(?<=\d),(?=\d)", ".", p) for p in pola]
+            return tlumaczenie.format(*pola)
+    rdzen, _, koniec = nazwa.rpartition(" ")     # „Kadłub 2” to drugi segment części „Kadłub”
+    return f"{Tn(rdzen)} {koniec}" if rdzen and koniec.isdigit() else nazwa

@@ -2,19 +2,19 @@
  "nazwa": "Statywy",
  "kolejnosc": 5,
  "dziedzina": "freecad",
- "wersja": "1.9",
+ "wersja": "2.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-1.9.zip",
+ "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-2.0.zip",
  "dodatek": {
   "folder": "",
   "klasa": "StatywyWorkbench",
   "ikona": "ikony/statywy.svg",
   "freecad": "1.1.0",
   "data": "2026-12-30",
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -114,9 +114,9 @@
    "96 program tests pass in FreeCAD 1.1.3 and 26.3. The windows were checked only in FreeCAD 1.1.3 without a display; they were not checked in 26.3. Known issue: in some FreeCAD 26.3 installations the 0.30 mm thread clearance with a real thread ends with an error; 0.10 and 0.20 mm work."
   ],
   "kroki": [
-   "Choose **Nowy statyw** (new tripod) and pick a ready set of dimensions in “Wariant statywu” (tripod variant). Keep the dimensions unchanged for your first build.",
+   "Choose **New tripod** and pick a ready set of dimensions in “Wariant statywu” (tripod variant). Keep the dimensions unchanged for your first build.",
    "To change one part, pick it from the list above the preview, whose first entry is “Cały statyw” (whole tripod).",
-   "Press **Przygotuj osobne stoły i 3MF** (prepare separate beds and 3MF) and select the part groups.",
+   "Press **Prepare separate plates and 3MF** and select the part groups.",
    "Get the screws: 6 × M3×25 for the mini variant or 6 × M4×35 for heavy duty, with nuts and washers.",
    "Press the nuts into the knobs, screw the legs to the base and slide the soles in from the side until they stop."
   ]
@@ -147,9 +147,9 @@
    "96 тестов программы проходят в FreeCAD 1.1.3 и 26.3. Окна проверены только в FreeCAD 1.1.3 без экрана; в 26.3 не проверялись. Известная ошибка: в некоторых установках FreeCAD 26.3 зазор резьбы 0,30 мм с настоящей резьбой завершается ошибкой; зазоры 0,10 и 0,20 мм работают."
   ],
   "kroki": [
-   "Выберите **Nowy statyw** (новый штатив) и готовый набор размеров в поле «Wariant statywu» (вариант штатива). Для первого экземпляра оставьте размеры без изменений.",
+   "Выберите **Новый штатив** и готовый набор размеров в поле «Wariant statywu» (вариант штатива). Для первого экземпляра оставьте размеры без изменений.",
    "Чтобы изменить одну деталь, выберите её в списке над просмотром, первая строка которого — «Cały statyw» (весь штатив).",
-   "Нажмите **Przygotuj osobne stoły i 3MF** (подготовить столы и 3MF) и выберите группы деталей.",
+   "Нажмите **Подготовить отдельные столы и 3MF** и выберите группы деталей.",
    "Подготовьте винты: 6 × M3×25 для варианта мини или 6 × M4×35 для heavy duty, а также гайки и шайбы.",
    "Вдавите гайки в ручки, привинтите ножки к основанию и вставьте подошвы сбоку до упора."
   ]
