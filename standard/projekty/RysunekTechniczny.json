@@ -2,12 +2,61 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.2",
+ "wersja": "1.3",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.2.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.3.zip",
+ "dodatek": {
+  "folder": "RysunekTechniczny",
+  "klasa": "RysunekTechnicznyWorkbench",
+  "ikona": "ikona.svg",
+  "freecad": "1.0.0",
+  "data": "2026-12-30",
+  "pakiety": [
+   "numpy"
+  ],
+  "jezyk": "Interface in English and Polish.",
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ],
+   [
+    "OFL-1.1",
+    "czcionki/OFL-IBM-Plex.txt"
+   ],
+   [
+    "OFL-1.1",
+    "fonty_historyczne/fondamento-OFL.txt"
+   ],
+   [
+    "OFL-1.1",
+    "fonty_historyczne/herrvonmuellerhoff-OFL.txt"
+   ],
+   [
+    "OFL-1.1",
+    "fonty_historyczne/notosansmath-OFL.txt"
+   ],
+   [
+    "OFL-1.1",
+    "fonty_historyczne/oldstandardtt-OFL.txt"
+   ],
+   [
+    "OFL-1.1",
+    "fonty_historyczne/pinyonscript-OFL.txt"
+   ]
+  ],
+  "tagi": [
+   "TechDraw",
+   "drawing",
+   "dimensions",
+   "ISO",
+   "poster",
+   "rysunek techniczny"
+  ]
+ },
  "baner": {
   "zdjecia": [
    "SQ2KRR/grafiki/techdraw.webp"
@@ -67,7 +116,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 1.2 sprawdzono w FreeCAD 26.3 pod Linuksem na siedmiu częściach. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 1.3 sprawdzono w FreeCAD 26.3 pod Linuksem na siedmiu częściach. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -99,7 +148,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 1.2 was checked in FreeCAD 26.3 on Linux with seven parts. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 1.3 was checked in FreeCAD 26.3 on Linux with seven parts. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -131,7 +180,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 1.2 проверена в FreeCAD 26.3 под Linux на семи деталях. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 1.3 проверена в FreeCAD 26.3 под Linux на семи деталях. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [

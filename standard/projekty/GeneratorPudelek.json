@@ -2,12 +2,45 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "3.1",
+ "wersja": "3.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/releases/tag/v3.1",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.2.zip",
+ "dodatek": {
+  "folder": "GeneratorPudelek",
+  "klasa": "EnclosureStudioWorkbench",
+  "ikona": "zasoby/ikony/obudowa.svg",
+  "freecad": "1.1.0",
+  "data": "2026-12-30",
+  "pakiety": [
+   "numpy"
+  ],
+  "jezyk": "Interface in Polish.",
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ],
+   [
+    "OFL-1.1",
+    "zasoby/czcionki/OFL-IBM-Plex.txt"
+   ],
+   [
+    "OFL-1.1",
+    "zasoby/czcionki/OFL-Saira-Stencil-One.txt"
+   ]
+  ],
+  "tagi": [
+   "enclosure",
+   "electronics",
+   "box",
+   "TPU",
+   "3D printing",
+   "obudowa"
+  ]
+ },
  "baner": {
   "zdjecia": [
    "GeneratorPudelek/grafiki/prototyp/montaz/elementy_marmur.webp"

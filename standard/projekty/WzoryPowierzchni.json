@@ -2,12 +2,34 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "1.3",
+ "wersja": "1.4",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.3.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.4.zip",
+ "dodatek": {
+  "folder": "freecad/SurfaceStudio",
+  "klasa": "SurfaceStudioWorkbench",
+  "ikona": "ikona.svg",
+  "freecad": "1.0.0",
+  "data": "2026-12-30",
+  "jezyk": "Interface in English and Polish.",
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ]
+  ],
+  "tagi": [
+   "knurling",
+   "texture",
+   "relief",
+   "surface",
+   "3D printing",
+   "moletowanie"
+  ]
+ },
  "baner": {
   "zdjecia": [
    "SQ2KRR/grafiki/surface.webp"

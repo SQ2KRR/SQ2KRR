@@ -2,12 +2,34 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "0.6",
+ "wersja": "0.7",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 26.3",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.6.zip",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.7.zip",
+ "dodatek": {
+  "folder": "",
+  "klasa": "ThreadStudioWorkbench",
+  "ikona": "thread.svg",
+  "freecad": "26.3.0",
+  "data": "2026-12-30",
+  "jezyk": "Interface in Polish.",
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ]
+  ],
+  "tagi": [
+   "thread",
+   "screw",
+   "metric",
+   "tapped hole",
+   "3D printing",
+   "gwint"
+  ]
+ },
  "baner": {
   "zdjecia": [
    "Gwintownik/grafiki/baner.webp"

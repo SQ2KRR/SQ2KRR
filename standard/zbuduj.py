@@ -2,7 +2,7 @@
 """Buduje strony README i banery wszystkich projektów według KONSTYTUCJA.md.
 
 Użycie, z katalogu, w którym repozytoria leżą obok siebie:
-    python SQ2KRR/standard/zbuduj.py            strony README
+    python SQ2KRR/standard/zbuduj.py            strony README i pliki package.xml dodatków
     python SQ2KRR/standard/zbuduj.py --banery   strony i banery (wymaga playwright)
     python SQ2KRR/standard/zbuduj.py --sprawdz  kontrola bez zapisywania
 """
@@ -11,6 +11,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 STANDARD = Path(__file__).resolve().parent
 PROFIL = STANDARD.parent
@@ -18,6 +19,9 @@ KATALOG = PROFIL.parent
 KONTO = 'https://github.com/SQ2KRR'
 KONSTYTUCJA = f'{KONTO}/SQ2KRR/blob/main/KONSTYTUCJA.md'
 PLIKI = {'pl': 'README.md', 'en': 'README.en.md', 'ru': 'README.ru.md'}
+# Adres techniczny GitHub: nie ujawnia prywatnego, ale nie przyjmuje poczty. Zgłoszenia opisuje SECURITY.md.
+KONTAKT = '45143725+SQ2KRR@users.noreply.github.com'
+OPIEKUN = 'Stefan (SQ2KRR)'
 NAZWY_JEZYKOW = {'pl': 'Polski', 'en': 'English', 'ru': 'Русский'}
 KOLORY = {'freecad': '#f2953f', 'elektronika': '#4bb8e6', 'radio': '#7fcb6d'}
 NAPISY_BANERA = {'freecad': 'FreeCAD', 'elektronika': 'ESP32', 'radio': 'STM32'}
@@ -30,14 +34,17 @@ STANY = {
 }
 TEKSTY = {
     'pl': {'wersja': 'Wersja', 'stan': 'Stan', 'wymaga': 'Wymagania', 'licencja': 'Licencja', 'pobierz': 'Pobierz wersję',
+           'z_menedzera': '**Z menedżera dodatków FreeCAD.** Usuń z katalogu `Mod` kopię zainstalowaną ręcznie. W ustawieniach menedżera, w tabeli **Custom repositories**, dodaj adres `{0}` i gałąź `main`. Potem znajdź dodatek na liście i zainstaluj go.', 'z_paczki': '**Ręcznie z paczki:**',
            'mozliwosci': 'Możliwości', 'instalacja': 'Instalacja', 'kroki': 'Pierwsze kroki', 'ograniczenia': 'Zanim użyjesz', 'dokumentacja': 'Dokumentacja',
            'szczegoly': 'Szczegółowy opis', 'jezyk_szczegolow': '', 'blad': 'Zgłoś błąd', 'inne': 'Wszystkie projekty', 'zasady': 'Zasady projektów',
            'warunki': 'Kod i dokumentacja projektu: [{0}](LICENSE). Biblioteki i materiały innych autorów zachowują własne licencje.'},
     'en': {'wersja': 'Version', 'stan': 'Status', 'wymaga': 'Requires', 'licencja': 'Licence', 'pobierz': 'Download version',
+           'z_menedzera': '**From the FreeCAD Addon Manager.** Remove any copy you installed by hand from the `Mod` folder. In the manager settings, under **Custom repositories**, add `{0}` with the branch `main`. Then find the add-on in the list and install it.', 'z_paczki': '**By hand from the package:**',
            'mozliwosci': 'Features', 'instalacja': 'Installation', 'kroki': 'First steps', 'ograniczenia': 'Before you use it', 'dokumentacja': 'Documentation',
            'szczegoly': 'Detailed description', 'jezyk_szczegolow': ' (Polish)', 'blad': 'Report a problem', 'inne': 'All projects', 'zasady': 'Project standard (Polish)',
            'warunki': 'Project code and documentation: [{0}](LICENSE). Third-party libraries and materials keep their own licences.'},
     'ru': {'wersja': 'Версия', 'stan': 'Состояние', 'wymaga': 'Требования', 'licencja': 'Лицензия', 'pobierz': 'Скачать версию',
+           'z_menedzera': '**Через менеджер дополнений FreeCAD.** Удалите из папки `Mod` копию, установленную вручную. В настройках менеджера, в таблице **Custom repositories**, добавьте адрес `{0}` и ветку `main`. Затем найдите дополнение в списке и установите его.', 'z_paczki': '**Вручную из пакета:**',
            'mozliwosci': 'Возможности', 'instalacja': 'Установка', 'kroki': 'Первые шаги', 'ograniczenia': 'Перед использованием', 'dokumentacja': 'Документация',
            'szczegoly': 'Подробное описание', 'jezyk_szczegolow': ' (на польском)', 'blad': 'Сообщить об ошибке', 'inne': 'Все проекты', 'zasady': 'Правила проектов (на польском)',
            'warunki': 'Код и документация проекта: [{0}](LICENSE). Библиотеки и материалы других авторов сохраняют свои лицензии.'},
@@ -86,6 +93,63 @@ def dokumenty(projekt, jezyk, t):
     return lista(pozycje)
 
 
+def instalacja(projekt, tresc, t):
+    recznie = kroki(tresc['instalacja'])
+    if 'dodatek' not in projekt:
+        return recznie
+    return f"{t['z_menedzera'].format(KONTO + '/' + projekt['repo'])}\n\n{t['z_paczki']}\n\n{recznie}"
+
+
+def manifest(projekt, w_podfolderze):
+    """package.xml dla menedżera dodatków FreeCAD.
+
+    Leży w katalogu głównym repozytorium, bo tylko tam szuka go menedżer. Gdy kod
+    jest w podfolderze, drugi egzemplarz trafia do niego razem z ręczną paczką.
+    """
+    d = projekt['dodatek']
+    adres = f"{KONTO}/{projekt['repo']}"
+    przed = '' if w_podfolderze or not d['folder'] else d['folder'] + '/'
+    podfolder = './' if w_podfolderze or not d['folder'] else d['folder']
+    licencje = ''.join(f'  <license file="{przed if plik != "LICENSE" else ""}{plik}">{nazwa}</license>\n' for nazwa, plik in d['licencje'])
+    zaleznosci = ''.join(f'  <depend type="python">{escape(pakiet)}</depend>\n' for pakiet in d.get('pakiety', []))
+    tagi = ''.join(f'  <tag>{escape(tag)}</tag>\n' for tag in d['tagi'])
+    nazwa = escape(projekt['nazwa'])
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ten plik tworzy SQ2KRR/standard/zbuduj.py. Zmieniaj dane w SQ2KRR/standard/projekty/{projekt['repo']}.json. -->
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>{nazwa}</name>
+  <description>{escape(projekt['en']['haslo'])} {escape(projekt['en']['opis'])} {escape(d['jezyk'])}</description>
+  <version>{projekt['wersja']}.0</version>
+  <date>{d['data']}</date>
+  <maintainer email="{KONTAKT}">{OPIEKUN}</maintainer>
+  <author>{OPIEKUN}</author>
+{licencje}  <url type="repository" branch="main">{adres}</url>
+  <url type="readme">https://raw.githubusercontent.com/SQ2KRR/{projekt['repo']}/main/README.en.md</url>
+  <url type="bugtracker">{adres}/issues</url>
+  <icon>{przed}{d['ikona']}</icon>
+  <freecadmin>{d['freecad']}</freecadmin>
+{zaleznosci}{tagi}  <content>
+    <workbench>
+      <name>{nazwa}</name>
+      <classname>{d['klasa']}</classname>
+      <subdirectory>{podfolder}</subdirectory>
+    </workbench>
+  </content>
+</package>
+"""
+
+
+def manifesty(projekty):
+    wynik = {}
+    for projekt in projekty:
+        if 'dodatek' in projekt:
+            repo, folder = KATALOG / projekt['repo'], projekt['dodatek']['folder']
+            wynik[repo / 'package.xml'] = manifest(projekt, False)
+            if folder and 'freecad/' not in folder:
+                wynik[repo / folder / 'package.xml'] = manifest(projekt, True)
+    return wynik
+
+
 def strona_projektu(projekt, jezyk):
     t, tresc = TEKSTY[jezyk], projekt[jezyk]
     warunki = t['warunki'].format(projekt['licencja'])
@@ -116,7 +180,7 @@ def strona_projektu(projekt, jezyk):
 
 ## {t['instalacja']}
 
-{kroki(tresc['instalacja'])}
+{instalacja(projekt, tresc, t)}
 
 ## {t['kroki']}
 
@@ -193,7 +257,7 @@ def strony(projekty):
     wynik = {PROFIL / PLIKI[j]: strona_profilu(projekty, j) for j in PLIKI}
     for projekt in projekty:
         wynik |= {KATALOG / projekt['repo'] / PLIKI[j]: strona_projektu(projekt, j) for j in PLIKI}
-    return wynik
+    return wynik | manifesty(projekty)
 
 
 def brakujace_odnosniki(plik, tresc):
@@ -201,18 +265,16 @@ def brakujace_odnosniki(plik, tresc):
     return [f'{plik}: brak {o}' for o in odnosniki if '://' not in o and not (plik.parent / o).exists()]
 
 
-def niezgodna_wersja(projekt):
-    # Część dodatków trzyma package.xml w podfolderze, dlatego szukamy też poziom niżej.
-    katalog = KATALOG / projekt['repo']
-    for plik in [*katalog.glob('package.xml'), *katalog.glob('*/package.xml')]:
-        wersja = re.search(r'<version>([^<]+)</version>', plik.read_text(encoding='utf-8')).group(1)
-        if wersja != projekt['wersja']:
-            return [f"{projekt['repo']}: kod ma {wersja}, a strona {projekt['wersja']}"]
-    return []
+def brak_plikow_dodatku(projekt):
+    if 'dodatek' not in projekt:
+        return []
+    d, katalog = projekt['dodatek'], KATALOG / projekt['repo']
+    potrzebne = [katalog / d['folder'] / d['ikona'], *(katalog / (d['folder'] if p != 'LICENSE' else '') / p for _, p in d['licencje'])]
+    return [f'{plik}: brak pliku podanego w package.xml' for plik in potrzebne if not plik.exists()]
 
 
 def sprawdz(projekty):
-    bledy = [b for p in projekty for b in niezgodna_wersja(p)]
+    bledy = [b for p in projekty for b in brak_plikow_dodatku(p)]
     for plik, tresc in strony(projekty).items():
         if not plik.exists() or plik.read_text(encoding='utf-8') != tresc:
             bledy.append(f'{plik}: strona nieaktualna, uruchom zbuduj.py')

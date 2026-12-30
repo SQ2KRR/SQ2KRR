@@ -2,12 +2,38 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "7.1",
+ "wersja": "7.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/releases/tag/v7.1",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.2.zip",
+ "dodatek": {
+  "folder": "QFHStudio",
+  "klasa": "SrodowiskoQFH",
+  "ikona": "ikony/qfh.svg",
+  "freecad": "1.0.0",
+  "data": "2026-12-30",
+  "pakiety": [
+   "numpy"
+  ],
+  "jezyk": "Interface in Polish.",
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ]
+  ],
+  "tagi": [
+   "antenna",
+   "GNSS",
+   "Yagi",
+   "QFH",
+   "Wi-Fi",
+   "3D printing",
+   "anteny"
+  ]
+ },
  "baner": {
   "zdjecia": [
    "GeneratorAnten/grafiki/prototyp/qfh-gora.jpg"

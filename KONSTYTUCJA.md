@@ -23,7 +23,8 @@ Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad n
 3. **Y** rośnie przy każdej innej zmianie. Po X.9 jest następny numer główny.
 4. Każda wydana paczka ma nowy numer, a numer jest w nazwie pliku: `Nazwa-3.1.zip`.
 5. Wydanych paczek się nie podmienia.
-6. Projekty z numerem X.Y.Z przechodzą na X.Y przy następnym wydaniu. Starych numerów nie zmieniamy.
+6. Plik `package.xml` dodatku ma numer X.Y.0, bo menedżer dodatków FreeCAD wymaga trzech liczb. Nigdzie indziej nie dopisujemy zera.
+7. Projekty z numerem X.Y.Z przechodzą na X.Y przy następnym wydaniu. Starych numerów nie zmieniamy.
 
 ## 4. Stan projektu
 
@@ -114,15 +115,15 @@ Skąd ten rozdział: obudowa stacji BS przeszła wszystkie testy, a nie dało si
 1. Zmień numer w kodzie i uruchom testy.
 2. Dopisz zmiany do `CHANGELOG.md` i zaktualizuj `STAN_PROJEKTU.md`, jeśli projekt go ma.
 3. Zmień numer, odnośnik i treść we wszystkich językach w `standard/projekty/<repozytorium>.json`.
-4. Uruchom `python SQ2KRR/standard/zbuduj.py`. Skrypt tworzy strony i sprawdza wersje oraz odnośniki.
+4. W dodatku do FreeCAD zmień też datę w dziale `dodatek`. Potem uruchom `python SQ2KRR/standard/zbuduj.py`. Skrypt tworzy strony i `package.xml` oraz sprawdza odnośniki.
 5. Połóż paczkę w folderze `wydania/` w repozytorium, żeby odnośnik na stronie od razu działał.
 6. Opublikuj wydanie `vX.Y` z tą samą paczką, a potem strony projektu i profilu.
 
-Plików `README` nie poprawia się ręcznie, bo następne uruchomienie skryptu cofnie zmianę.
+Plików `README` i `package.xml` nie poprawia się ręcznie, bo następne uruchomienie skryptu cofnie zmianę.
 
 ## 13. Nowy projekt
 
-1. Utwórz repozytorium z plikami `LICENSE`, `CHANGELOG.md` i `AGENTS.md`.
+1. Utwórz repozytorium z plikami `LICENSE`, `CHANGELOG.md`, `AGENTS.md` i `SECURITY.md`. Dodatek do FreeCAD ma też `.gitattributes`, które pomija paczki i grafiki przy instalacji z menedżera.
 2. Skopiuj plik podobnego projektu w `standard/projekty/` i zmień dane.
 3. Uruchom `python SQ2KRR/standard/zbuduj.py --banery`.
 
