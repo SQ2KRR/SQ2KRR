@@ -2,19 +2,19 @@
  "nazwa": "Uszczelki",
  "kolejnosc": 3,
  "dziedzina": "freecad",
- "wersja": "3.0",
+ "wersja": "3.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "UszczelkiWorkbench",
   "ikona": "ikony/uszczelki.svg",
   "freecad": "1.1.0",
   "data": "2026-12-30",
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -82,11 +82,11 @@
  ],
  "pl": {
   "haslo": "Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.",
-  "opis": "Wpisujesz wymiary z suwmiarki, a dodatek dobiera uszczelkę, rowek i ustawienia druku. Działa bez internetu.",
+  "opis": "Wpisujesz wymiary z suwmiarki, a dodatek dobiera uszczelkę, rowek i ustawienia druku. Działa bez internetu, po polsku, angielsku i rosyjsku.",
   "mozliwosci": [
    "Dobór z pomiarów: czapki, pokrywy, wałki, przewody, krawędzie blachy, rurki i przyssawki",
    "26 przekrojów, uszczelki płaskie, przepusty, zaślepki, kapturki, korki, V-ringi, membrany i mieszki",
-   "Przyssawki z uchem, dźwignią, uchwytem na wężyk lub rurkę i przyłączem podciśnienia",
+   "Przyssawki z uchem, dźwignią, uchwytem na wężyk lub rurkę i przyłączem podciśnienia, także niskie z rurką z boku do chwytaka",
    "Panel mówi, czy wydruk obejdzie się bez podpór; rowki i obliczenia zgniotu, wypełnienia oraz rozciągnięcia",
    "Eksport 3MF, STL i STEP oraz profile dla Bambu Studio, OrcaSlicera i PrusaSlicera"
   ],
@@ -103,7 +103,7 @@
   "ograniczenia": [
    "**Uszczelka z drukarki nie zastępuje fabrycznej.** Nie nadaje się do gazu, LPG, hydrauliki wysokociśnieniowej, hamulców, urządzeń medycznych ani innych zastosowań, w których przeciek zagraża ludziom.",
    "Pierwsze pierścienie wydrukowano ze zwykłego TPU 95A. Mają nitki i zgrubienia przy szwie, a szczelności jeszcze nie sprawdzono.",
-   "Przyssawek, kapturków, korków i V-ringów jeszcze nikt nie wydrukował. Siła przyssawki w programie to obliczenie, a nie pomiar; nie wieszaj na niej niczego nad ludźmi."
+   "Przyssawek, kapturków, korków i V-ringów z tego dodatku jeszcze nikt nie wydrukował. Siła przyssawki w programie to obliczenie, a nie pomiar; nie wieszaj na niej niczego nad ludźmi."
   ],
   "kroki": [
    "Otwórz nowy dokument. W trybie **Prosty** wybierz, co uszczelniasz, i wpisz wymiary z suwmiarki. Uszczelka dobierze się sama.",
@@ -114,11 +114,11 @@
  },
  "en": {
   "haslo": "3D-printable TPU seals and suction cups, matched to your measurements.",
-  "opis": "Enter your caliper readings and the add-on selects the seal, groove and print settings. It works offline.",
+  "opis": "Enter your caliper readings and the add-on selects the seal, groove and print settings. It works offline, in English, Polish and Russian.",
   "mozliwosci": [
    "Selection from measurements: caps, covers, shafts, cables, sheet edges, tubes and suction cups",
    "26 cross-sections, flat gaskets, grommets, plugs, tube caps, V-rings, diaphragms and bellows",
-   "Suction cups with a pull ring, a lever, a hose or tube clip, or a vacuum port",
+   "Suction cups with a pull loop, a lever, a hose or tube holder or a vacuum port, including a low one with a side tube for grippers",
    "The panel tells you whether a print needs supports; grooves and calculations of squeeze, groove fill and stretch",
    "3MF, STL and STEP export, with profiles for Bambu Studio, OrcaSlicer and PrusaSlicer"
   ],
@@ -135,22 +135,22 @@
   "ograniczenia": [
    "**A printed seal does not replace a factory-made one.** Do not use it for gas, LPG, high-pressure hydraulics, brakes, medical devices or anything else where a leak could endanger people.",
    "The first rings were printed in ordinary TPU 95A. They show stringing and blobs at the seam, and leak tightness has not been tested yet.",
-   "Nobody has printed the suction cups, tube caps, plugs or V-rings yet. The holding force shown is calculated, not measured; never hang anything above people."
+   "Nobody has printed this add-on's suction cups, tube caps, plugs or V-rings yet. The holding force shown is calculated, not measured; never hang anything above people."
   ],
   "kroki": [
-   "Open a new document. In **Prosty** (simple) mode, choose what you are sealing and enter your caliper readings. The seal is selected automatically.",
+   "Open a new document. In **Simple** mode, choose what you are sealing and enter your caliper readings. The seal is selected automatically.",
    "Pick your filament and read the notes at the bottom of the panel.",
-   "Press **Zapisz do druku…** (save for printing), or **Utwórz uszczelkę** (create seal) if you want the solid in your model.",
+   "Press **Save for printing…**, or **Create the seal** if you want the solid in your model.",
    "Dry the TPU and print one small ring first. See [printing with TPU (Polish)](dokumentacja/DRUK_TPU.md) for settings."
   ]
  },
  "ru": {
   "haslo": "Уплотнения и присоски из TPU для 3D-печати, подобранные по вашим замерам.",
-  "opis": "Введите размеры, снятые штангенциркулем, а дополнение подберёт уплотнение, канавку и настройки печати. Работает без интернета.",
+  "opis": "Введите размеры, снятые штангенциркулем, а дополнение подберёт уплотнение, канавку и настройки печати. Работает без интернета, на русском, польском и английском.",
   "mozliwosci": [
    "Подбор по замерам: колпаки, крышки, валы, кабели, кромки листа, трубки и присоски",
    "26 сечений, плоские прокладки, проходные втулки, заглушки, колпачки, V-образные кольца, мембраны и сильфоны",
-   "Присоски с ушком, рычагом, держателем шланга или трубки и вакуумным штуцером",
+   "Присоски с ушком, рычагом, держателем шланга или трубки и вакуумным штуцером, в том числе низкая с трубкой сбоку для захвата",
    "Панель сообщает, нужны ли поддержки; канавки и расчёт сжатия, заполнения канавки и растяжения",
    "Экспорт в 3MF, STL и STEP, профили для Bambu Studio, OrcaSlicer и PrusaSlicer"
   ],
@@ -167,12 +167,12 @@
   "ograniczenia": [
    "**Напечатанное уплотнение не заменяет заводское.** Не используйте его для газа, ГБО, гидравлики высокого давления, тормозов, медицинских устройств и везде, где утечка опасна для людей.",
    "Первые кольца напечатаны из обычного TPU 95A. На них есть нити и утолщения у шва, а герметичность ещё не проверялась.",
-   "Присоски, колпачки, пробки и V-образные кольца ещё никто не печатал. Сила присоски в программе рассчитана, а не измерена; ничего не подвешивайте над людьми."
+   "Присоски, колпачки, пробки и V-образные кольца из этого дополнения ещё никто не печатал. Сила присоски в программе рассчитана, а не измерена; ничего не подвешивайте над людьми."
   ],
   "kroki": [
-   "Откройте новый документ. В режиме **Prosty** (простой) выберите, что вы уплотняете, и введите размеры со штангенциркуля. Уплотнение подберётся само.",
+   "Откройте новый документ. В режиме **Простой** выберите, что вы уплотняете, и введите размеры со штангенциркуля. Уплотнение подберётся само.",
    "Выберите филамент и прочитайте замечания внизу панели.",
-   "Нажмите **Zapisz do druku…** (сохранить для печати) или **Utwórz uszczelkę** (создать), если нужно тело в модели.",
+   "Нажмите **Сохранить для печати…** или **Создать уплотнение**, если нужно тело в модели.",
    "Высушите TPU и сначала напечатайте одно маленькое кольцо. Настройки описаны в [руководстве по печати TPU (на польском)](dokumentacja/DRUK_TPU.md)."
   ]
  }
