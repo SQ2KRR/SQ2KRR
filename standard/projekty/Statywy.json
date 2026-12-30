@@ -2,12 +2,12 @@
  "nazwa": "Statywy",
  "kolejnosc": 5,
  "dziedzina": "freecad",
- "wersja": "0.8.0",
+ "wersja": "1.7",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
- "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/Statywy/archive/refs/heads/main.zip",
+ "wymaga": "FreeCAD 1.1+",
+ "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-1.7.zip",
  "baner": {
   "zdjecia": [
    "SQ2KRR/standard/zrodla/statyw_rozlozony.png",
@@ -17,7 +17,7 @@
  "obrazy": [
   "grafiki/statyw_rozlozony.webp",
   "grafiki/statyw_zlozony.webp",
-  "grafiki/statyw_czesci.webp"
+  "grafiki/uchwyt_przekladnia.webp"
  ],
  "dokumenty": [
   [
@@ -34,99 +34,102 @@
   ]
  ],
  "pl": {
-  "haslo": "Składany statyw do anteny GNSS i uchwyty do telefonu, do druku 3D.",
-  "opis": "Nogi statywu domykają się w walec, a części drukują się płasko. Mocowanie anteny ma gwint G 1/2. Statyw nosi nazwę Mini QFH.",
+  "haslo": "Składane statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.",
+  "opis": "Nogi statywu domykają się w walec, a części drukują się płasko. Mocowanie anteny ma gwint G 1/2. Każdą część można zmieniać osobno, a wysięgniki, zacisk stołowy i uchwyty łączy jedno złącze na śrubę M5.",
   "mozliwosci": [
-   "Podgląd na żywo oraz cofanie i ponawianie zmian",
-   "Cztery przekroje nóg, regulowane zwężenie i cztery warianty budowy",
-   "Uchwyt na telefon z czterema rodzajami zacisku",
-   "Dobór materiałów i kolorów: PETG, PLA, TPU",
-   "Osobne pliki 3MF dla każdego stołu i analiza nawisów"
+   "Cztery warianty statywu: mini, heavy duty, mech i taktyczny; każdą część edytuje się osobno",
+   "Molet na nogach, podstawie, stopkach i pokrętłach oraz pięć bieżników gumowej podeszwy",
+   "Elementy na wspólnym złączu M5: zacisk stołowy, wysięgniki, uchwyt telefonu z przekładnią zębatą, kosz mikrofonu",
+   "Obudowy mikrofonów na gotową wkładkę, w dwóch stylach",
+   "Podgląd wybranej części na żywo i osobne plansze 3MF według materiału albo koloru"
   ],
   "podpisy": [
-   "Statyw rozłożony, wersja 0.4",
-   "Statyw złożony, wersja 0.4",
-   "Części, wersja 0.4"
+   "Model CAD: wariant heavy duty rozłożony, wersja 1.7",
+   "Model CAD: wariant heavy duty złożony, wersja 1.7",
+   "Model CAD: uchwyt telefonu z przekładnią, wersja 1.7"
   ],
   "instalacja": [
-   "Pobierz ZIP, rozpakuj go i zmień nazwę folderu `Statywy-main` na `Statywy`.",
-   "Usuń stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
+   "Pobierz `Statywy-1.7.zip` i rozpakuj go. W środku jest folder `Statywy`.",
+   "Usuń cały stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
   ],
   "ograniczenia": [
-   "Autor wydrukował statyw 0.8 z PLA: gwint G 1/2 i śruby M3 pasują, a nogi składają się poprawnie. Nośności i trwałości nie sprawdzono.",
-   "Uchwytu telefonu jeszcze nie wydrukowano. Najpierw wypróbuj go z atrapą telefonu nad miękkim podłożem. Nie używaj go na pojazdach ani nad ludźmi.",
-   "Testy silnika wykonano w FreeCAD 1.0. Pełnego okna w FreeCAD 1.1 nie sprawdzono."
+   "Autor wydrukował statyw 0.8 z PLA: gwint G 1/2 pasuje i nogi składają się poprawnie, ale motylek nie mieścił się przy dolnym zawiasie, a stopki wyszły za małe. Poprawiono to w wersji 0.9. Wersji od 0.9 do 1.7 nie wydrukowano: nowe części są sprawdzone tylko w programie.",
+   "Nośności i trwałości żadnego wariantu nie liczono ani nie mierzono. Uchwyt telefonu, zacisk stołowy i wysięgniki wypróbuj najpierw z atrapą nad miękkim podłożem. Nie używaj ich na pojazdach ani nad ludźmi.",
+   "94 testy programu przechodzą w FreeCAD 1.1.3 i 26.3. Okna sprawdzono tylko w FreeCAD 1.1.3 bez ekranu; w 26.3 nie sprawdzono."
   ],
   "kroki": [
-   "Wybierz **Nowy statyw**. Zostaw wymiary domyślne, jeśli budujesz pierwszy egzemplarz.",
-   "Naciśnij **Przygotuj osobne stoły i 3MF** i wybierz grupy części. Autor wydrukował cały statyw z PLA.",
-   "Przygotuj śruby: 3 × M3×25 na górę i 3 × M3×20 na dół, a do nich nakrętki i podkładki M3.",
-   "Wciśnij nakrętki w motylki, skręć nogi z podstawą i wsuń podeszwy z boku, do oporu."
+   "Wybierz **Nowy statyw**, a w polu „Wariant statywu” gotowy zestaw wymiarów. Na pierwszy egzemplarz zostaw wymiary bez zmian.",
+   "Żeby zmienić jedną część, wybierz ją z listy nad podglądem, na której pierwsza pozycja to „Cały statyw”.",
+   "Naciśnij **Przygotuj osobne stoły i 3MF** i wybierz grupy części.",
+   "Przygotuj śruby: wariant mini 6 × M3×25, heavy duty 6 × M4×35, a do nich nakrętki i podkładki.",
+   "Wciśnij nakrętki w pokrętła, skręć nogi z podstawą i wsuń podeszwy z boku, do oporu."
   ]
  },
  "en": {
-  "haslo": "A folding tripod for GNSS antennas and phone holders, for 3D printing.",
-  "opis": "The tripod legs close into a cylinder and the parts print flat. The antenna mount has a G 1/2 thread. The tripod is called Mini QFH.",
+  "haslo": "Folding tripods, phone holders, booms and microphone housings for 3D printing.",
+  "opis": "The tripod legs close into a cylinder and the parts print flat. The antenna mount has a G 1/2 thread. Every part can be edited on its own, and the booms, table clamp and holders share one joint on an M5 screw.",
   "mozliwosci": [
-   "Live preview with undo and redo",
-   "Four leg cross-sections, adjustable taper and four structural variants",
-   "A phone holder with four clamping mechanisms",
-   "Material and colour selection: PETG, PLA, TPU",
-   "Separate 3MF files for each print bed, and overhang analysis"
+   "Four tripod variants: mini, heavy duty, mech and tactical; each part is edited separately",
+   "Knurling on legs, base, feet and knobs, and five tread patterns for the rubber soles",
+   "Parts on a shared M5 joint: table clamp, booms, a geared phone holder and a microphone shock mount",
+   "Microphone housings for a ready-made capsule, in two styles",
+   "Live preview of the selected part, and separate 3MF plates by material or colour"
   ],
   "podpisy": [
-   "Unfolded tripod, version 0.4",
-   "Folded tripod, version 0.4",
-   "Parts, version 0.4"
+   "CAD model: heavy-duty variant unfolded, version 1.7",
+   "CAD model: heavy-duty variant folded, version 1.7",
+   "CAD model: geared phone holder, version 1.7"
   ],
   "instalacja": [
-   "Download and extract the ZIP, then rename the `Statywy-main` folder to `Statywy`.",
-   "Replace the old `Statywy` folder in `Mod` with the new one. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Download `Statywy-1.7.zip` and extract it. It contains the `Statywy` folder.",
+   "Delete the whole old `Statywy` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **Statywy** workbench."
   ],
   "ograniczenia": [
-   "The author printed tripod 0.8 in PLA: the G 1/2 thread and M3 screws fit, and the legs fold correctly. Load capacity and durability have not been tested.",
-   "The phone holder has not been printed yet. Try it with a dummy phone over a soft surface first. Do not use it on vehicles or above people.",
-   "The engine was tested in FreeCAD 1.0. The full FreeCAD 1.1 interface has not been tested."
+   "The author printed tripod 0.8 in PLA: the G 1/2 thread fits and the legs fold correctly, but the wing knob did not fit at the bottom hinge and the feet came out too small. This was corrected in version 0.9. Versions 0.9 to 1.7 have not been printed: the new parts have been checked only in the program.",
+   "Load capacity and durability have not been calculated or measured for any variant. Try the phone holder, table clamp and booms with a dummy load over a soft surface first. Do not use them on vehicles or above people.",
+   "94 program tests pass in FreeCAD 1.1.3 and 26.3. The windows were checked only in FreeCAD 1.1.3 without a display; they were not checked in 26.3."
   ],
   "kroki": [
-   "Choose **Nowy statyw** (new tripod). Keep the default dimensions for your first build.",
-   "Press **Przygotuj osobne stoły i 3MF** (prepare separate beds and 3MF) and select the part groups. The author printed the whole tripod in PLA.",
-   "Get the screws: 3 × M3×25 for the top hinges and 3 × M3×20 for the bottom, with M3 nuts and washers.",
-   "Press the nuts into the wing knobs, screw the legs to the base and slide the soles in from the side until they stop."
+   "Choose **Nowy statyw** (new tripod) and pick a ready set of dimensions in “Wariant statywu” (tripod variant). Keep the dimensions unchanged for your first build.",
+   "To change one part, pick it from the list above the preview, whose first entry is “Cały statyw” (whole tripod).",
+   "Press **Przygotuj osobne stoły i 3MF** (prepare separate beds and 3MF) and select the part groups.",
+   "Get the screws: 6 × M3×25 for the mini variant or 6 × M4×35 for heavy duty, with nuts and washers.",
+   "Press the nuts into the knobs, screw the legs to the base and slide the soles in from the side until they stop."
   ]
  },
  "ru": {
-  "haslo": "Складной штатив для GNSS-антенны и держатели для телефона под 3D-печать.",
-  "opis": "Ножки штатива складываются в цилиндр, а детали печатаются плашмя. Крепление антенны имеет резьбу G 1/2. Штатив называется Mini QFH.",
+  "haslo": "Складные штативы, держатели телефона, штанги и корпуса микрофонов под 3D-печать.",
+  "opis": "Ножки штатива складываются в цилиндр, а детали печатаются плашмя. Крепление антенны имеет резьбу G 1/2. Каждую деталь можно изменять отдельно, а штанги, струбцину и держатели соединяет один узел на винте M5.",
   "mozliwosci": [
-   "Живой просмотр, отмена и повтор изменений",
-   "Четыре сечения ножек, регулируемое сужение и четыре варианта конструкции",
-   "Держатель телефона с четырьмя видами зажима",
-   "Выбор материалов и цветов: PETG, PLA, TPU",
-   "Отдельные файлы 3MF для каждого стола и анализ нависаний"
+   "Четыре варианта штатива: мини, heavy duty, мех и тактический; каждая деталь редактируется отдельно",
+   "Накатка на ножках, основании, опорах и ручках и пять рисунков протектора резиновой подошвы",
+   "Детали на общем узле M5: струбцина, штанги, держатель телефона с зубчатой передачей, подвес микрофона",
+   "Корпуса микрофонов под готовый капсюль, в двух стилях",
+   "Живой просмотр выбранной детали и отдельные столы 3MF по материалу или цвету"
   ],
   "podpisy": [
-   "Разложенный штатив, версия 0.4",
-   "Сложенный штатив, версия 0.4",
-   "Детали, версия 0.4"
+   "CAD-модель: вариант heavy duty разложен, версия 1.7",
+   "CAD-модель: вариант heavy duty сложен, версия 1.7",
+   "CAD-модель: держатель телефона с передачей, версия 1.7"
   ],
   "instalacja": [
-   "Скачайте и распакуйте ZIP, затем переименуйте папку `Statywy-main` в `Statywy`.",
-   "Замените старую папку `Statywy` в каталоге `Mod` новой. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
+   "Скачайте `Statywy-1.7.zip` и распакуйте его. Внутри находится папка `Statywy`.",
+   "Удалите всю старую папку `Statywy` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **Statywy**."
   ],
   "ograniczenia": [
-   "Автор напечатал штатив 0.8 из PLA: резьба G 1/2 и винты M3 подходят, ножки складываются правильно. Нагрузочная способность и долговечность не проверены.",
-   "Держатель телефона ещё не напечатан. Сначала испытайте его с макетом телефона над мягкой поверхностью. Не используйте его на транспорте и над людьми.",
-   "Расчётный модуль проверен в FreeCAD 1.0. Полный интерфейс в FreeCAD 1.1 не проверялся."
+   "Автор напечатал штатив 0.8 из PLA: резьба G 1/2 подходит, ножки складываются правильно, но барашек не помещался у нижнего шарнира, а опоры вышли слишком маленькими. Это исправлено в версии 0.9. Версии с 0.9 по 1.7 не печатались: новые детали проверены только в программе.",
+   "Нагрузочная способность и долговечность ни одного варианта не рассчитывались и не измерялись. Держатель телефона, струбцину и штанги сначала испытайте с макетом над мягкой поверхностью. Не используйте их на транспорте и над людьми.",
+   "94 теста программы проходят в FreeCAD 1.1.3 и 26.3. Окна проверены только в FreeCAD 1.1.3 без экрана; в 26.3 не проверялись."
   ],
   "kroki": [
-   "Выберите **Nowy statyw** (новый штатив). Для первого экземпляра оставьте размеры по умолчанию.",
-   "Нажмите **Przygotuj osobne stoły i 3MF** (подготовить столы и 3MF) и выберите группы деталей. Автор напечатал весь штатив из PLA.",
-   "Подготовьте винты: 3 × M3×25 для верхних шарниров и 3 × M3×20 для нижних, а также гайки и шайбы M3.",
-   "Вдавите гайки в барашки, привинтите ножки к основанию и вставьте подошвы сбоку до упора."
+   "Выберите **Nowy statyw** (новый штатив) и готовый набор размеров в поле «Wariant statywu» (вариант штатива). Для первого экземпляра оставьте размеры без изменений.",
+   "Чтобы изменить одну деталь, выберите её в списке над просмотром, первая строка которого — «Cały statyw» (весь штатив).",
+   "Нажмите **Przygotuj osobne stoły i 3MF** (подготовить столы и 3MF) и выберите группы деталей.",
+   "Подготовьте винты: 6 × M3×25 для варианта мини или 6 × M4×35 для heavy duty, а также гайки и шайбы.",
+   "Вдавите гайки в ручки, привинтите ножки к основанию и вставьте подошвы сбоку до упора."
   ]
  }
 }
