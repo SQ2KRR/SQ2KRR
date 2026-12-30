@@ -2,12 +2,12 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "7.2",
+ "wersja": "7.3",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.2.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.3.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
@@ -17,7 +17,7 @@
   "pakiety": [
    "numpy"
   ],
-  "jezyk": "Interface in Polish.",
+  "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -141,8 +141,8 @@
    "The `QFHStudio` folder keeps its old name so that earlier projects still open."
   ],
   "kroki": [
-   "On the **Projekt** tab, choose an antenna type such as **QFH klasyczna** (classic QFH) and enter the band and wire diameter.",
-   "Press **Zbuduj antenę** (build antenna). Check the results and the **Teoria i wzory** (theory and formulas) window.",
+   "On the **Design** tab, choose an antenna type such as **Classic QFH, one cable** and enter the band and wire diameter.",
+   "Press **Build antenna**. Check the results and the **Theory and formulas** window.",
    "Save the parts as STL or 3MF, and the assembly drawing and parts list as PDF.",
    "Build the antenna from the parts list and measure it. An example with wire lengths: [QFH antenna step by step (Polish)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
   ]
@@ -173,8 +173,8 @@
    "Папка `QFHStudio` сохраняет старое имя, чтобы открывались прежние проекты."
   ],
   "kroki": [
-   "На вкладке **Projekt** выберите тип антенны, например **QFH klasyczna** (классическая QFH), и введите диапазон и диаметр провода.",
-   "Нажмите **Zbuduj antenę** (построить антенну). Проверьте результаты и окно **Teoria i wzory** (теория и формулы).",
+   "На вкладке **Проект** выберите тип антенны, например **Классическая QFH, один кабель**, и введите диапазон и диаметр провода.",
+   "Нажмите **Построить антенну**. Проверьте результаты и окно **Теория и формулы**.",
    "Сохраните детали в STL или 3MF, а сборочный чертёж и перечень деталей в PDF.",
    "Соберите антенну по перечню и измерьте её. Пример с длинами проводов: [антенна QFH шаг за шагом (на польском)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
   ]

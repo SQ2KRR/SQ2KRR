@@ -147,7 +147,7 @@
    "Version 3.1 has not been fully tested in the FreeCAD 1.1 interface. The new caps and battery compartments still need test prints."
   ],
   "kroki": [
-   "Choose **Menu → Obudowa krok po kroku…** (enclosure step by step) or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
+   "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
    "In **Simple** mode choose a profile such as **Rugged**, then press **Suggest a layout…**.",
    "Measure the dimensions marked as estimates and confirm them in **Advanced** mode.",
    "Press **Calculate solids**. Print the test pieces first, then the whole enclosure.",
@@ -179,7 +179,7 @@
    "Версия 3.1 не проверена полностью в интерфейсе FreeCAD 1.1. Новые крышки и батарейные отсеки требуют пробной печати."
   ],
   "kroki": [
-   "Выберите **Menu → Obudowa krok po kroku…** (корпус шаг за шагом) или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
+   "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
    "В режиме **Простой** выберите профиль, например **Полевой**, и нажмите **Предложить компоновку…**.",
    "Измерьте размеры, отмеченные как приблизительные, и подтвердите их в режиме **Расширенный**.",
    "Нажмите **Рассчитать тела**. Сначала напечатайте образцы, затем весь корпус.",

@@ -10,14 +10,14 @@ Repozytorium musi mieć co najmniej 30 dni. Wcześniejsze zgłoszenia są zamyka
 |---|---|---|
 | Wzory Powierzchni | 5 stycznia 2027 | tak |
 | Rysunek Techniczny | 11 stycznia 2027 | tak |
-| Gwintownik | 12 stycznia 2027 | nie |
-| Generator Pudełek | 25 stycznia 2027 | nie |
-| Generator Anten | 25 stycznia 2027 | nie |
-| Modelarstwo | 27 stycznia 2027 | nie |
-| Uszczelki | 27 stycznia 2027 | nie |
-| Statywy | 27 stycznia 2027 | nie |
+| Gwintownik | 12 stycznia 2027 | tak |
+| Generator Pudełek | 25 stycznia 2027 | tak |
+| Generator Anten | 25 stycznia 2027 | tak |
+| Modelarstwo | 27 stycznia 2027 | tak |
+| Uszczelki | 27 stycznia 2027 | tak |
+| Statywy | 27 stycznia 2027 | tak |
 
-Zacznij od Wzorów Powierzchni i Rysunku Technicznego, bo mają angielski interfejs. Brak angielskiego nie jest wymieniony wśród przeszkód, ale większość użytkowników spisu nie zna polskiego.
+Zacznij od Wzorów Powierzchni i Rysunku Technicznego, bo ich termin mija najwcześniej. Wszystkie dodatki mają interfejs po angielsku.
 
 ## Przed pierwszym zgłoszeniem
 
@@ -84,7 +84,7 @@ Minimum FreeCAD: 26.3.0. Tested on 26.3 (Linux).
 Dependencies: none required
 
 Parametric threads in FreeCAD, including threads for 3D printing. Choose a thread from the catalogue and the add-on creates it as a new body or on a selected cylinder. It works offline. Formerly Thread Studio.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench (legacy layout). Module names are stored in saved documents, so they cannot be renamed.
 No network access, no telemetry, no account.
@@ -103,7 +103,7 @@ Minimum FreeCAD: 1.1.0. Tested on 26.3 (Linux).
 Dependencies: numpy (on the allow-list)
 
 3D-printable electronics enclosures, designed around your boards. Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench in a subdirectory (legacy layout). Bundled fonts are under OFL-1.1 and declared in package.xml.
 No network access, no telemetry, no account.
@@ -122,7 +122,7 @@ Minimum FreeCAD: 1.0.0. Tested on 26.3 (Linux).
 Dependencies: numpy (on the allow-list)
 
 Antenna design: dimensions, simulation and 3D-printable parts. Enter a frequency and antenna type. The add-on works out the dimensions and performance, then builds a model with its mounts. It works offline. Formerly Antenna Studio and QFH Studio.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench in a subdirectory (legacy layout). Module names are stored in saved documents, so they cannot be renamed.
 No network access, no telemetry, no account.
@@ -141,7 +141,7 @@ Minimum FreeCAD: 1.1.0. Tested on 26.3 (Linux).
 Dependencies: none required
 
 3D-printable vehicle and aircraft models, with parts and assembly instructions. Choose a model, size and printer to get printable parts, a shopping list and illustrated instructions. It works offline.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench (legacy layout).
 No network access, no telemetry, no account.
@@ -160,7 +160,7 @@ Minimum FreeCAD: 1.1.0. Tested on 26.3 (Linux).
 Dependencies: none required
 
 3D-printable TPU and TPE seals, matched to your measurements. Enter your caliper readings and the add-on selects the seal, groove and print settings. It works offline.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench (legacy layout).
 No network access, no telemetry, no account.
@@ -179,9 +179,9 @@ Minimum FreeCAD: 1.1.0. Tested on 26.3 (Linux).
 Dependencies: none required
 
 Folding tripods, phone holders, booms and microphone housings for 3D printing. The tripod legs close into a cylinder and the parts print flat. The antenna mount has a G 1/2 thread. Every part can be edited on its own, and the booms, table clamp and holders share one joint on an M5 screw.
-Interface in Polish.
+Interface in English, Polish and Russian.
 
-Type: workbench (legacy layout). Known issue: the loose thread setting (0.30 mm) fails in FreeCAD 26.3.
+Type: workbench (legacy layout).
 No network access, no telemetry, no account.
 The code was developed with the help of an AI assistant under the author's direction.
 ```
