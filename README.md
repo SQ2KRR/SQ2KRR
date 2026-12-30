@@ -19,7 +19,7 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="https://raw.githubusercontent.com/SQ2KRR/Modelarstwo/v2.0/Modelarstwo_podglad-2.0.webp" width="440" alt="Podgląd CAD modeli samolotów, w tym prototypów RC"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong><br>Modele do druku 3D · Printable scale models<br><a href="https://github.com/SQ2KRR/Modelarstwo/releases/tag/v2.5">Wersja / Version 2.5</a><br><sub>RC nieoblatane / RC flight testing pending</sub></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/v1.0/dokumentacja/obrazy/obudowa.png" width="440" alt="Rzeczywisty podgląd CAD obudowy z uszczelką"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.1">Wersja / Version 1.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="https://raw.githubusercontent.com/SQ2KRR/Uszczelki/main/dokumentacja/obrazy/wydruki/uszczelka-wargowa-01-prezentacja.webp" width="440" alt="Uszczelka wargowa — zbliżenie prezentacyjne"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong><br>Uszczelki TPU/TPE do druku · Printable seals<br><a href="https://github.com/SQ2KRR/Uszczelki/releases/tag/v1.1">Wersja / Version 1.1</a><br><sub>Do prób fizycznych / Physical testing pending</sub></td>
 </tr>
 </table>
 
@@ -27,11 +27,11 @@ Tworzę i dokumentuję własne narzędzia warsztatowe, urządzenia elektroniczne
 
 ## TRAWIATOR RTK — stacja bazowa / Base station
 
-<a href="https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs"><img src="https://raw.githubusercontent.com/SQ2KRR/GeneratorPudelek/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs/01_widok_rozstrzelony.webp" width="880" alt="Rzeczywisty prototyp stacji bazowej RTK z anteną, korpusem i elektroniką"></a>
+<a href="https://github.com/SQ2KRR/GeneratorPudelek/tree/main/grafiki/prototyp/bs"><img src="https://raw.githubusercontent.com/SQ2KRR/GeneratorPudelek/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs/01_widok_rozstrzelony.webp" width="880" alt="Rzeczywisty prototyp stacji bazowej RTK z anteną, korpusem i elektroniką"></a>
 
 Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany według wcześniejszego projektu. / Physical prototype of a GNSS RTK base station, showing printed antenna support, enclosure and removable electronics carrier.
 
-[Poprawione sanki NodeMCU / Updated NodeMCU carrier (29.12.2026)](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/wydania/Stacja_BS_sanki_poprawka_2026-12-29.zip) · [Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/acfe7420a2583a7893fe408f0e13ef9ab6b83692/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
+[Poprawione sanki NodeMCU / Updated NodeMCU carrier (29.12.2026)](https://github.com/SQ2KRR/GeneratorPudelek/blob/main/wydania/Stacja_BS_sanki_poprawka_2026-12-29.zip) · [Galeria montażu / Build gallery](https://github.com/SQ2KRR/GeneratorPudelek/tree/main/grafiki/prototyp/bs) · [Generator Anten](https://github.com/SQ2KRR/GeneratorAnten) · [Generator Pudełek](https://github.com/SQ2KRR/GeneratorPudelek)
 
 ## Elektronika samochodowa · diagnostyka LPG / Automotive electronics
 
@@ -51,8 +51,6 @@ Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany wed
 </tr>
 </table>
 
-<sub>Wzory Powierzchni, Gwintownik i Rysunek Techniczny: grafiki prezentacyjne; Generator Pudełek, Generator Anten i LPG: fotografie prototypów; EU1KY: zrzut ekranu. / Surface patterns, threads and drawings: illustrative artwork; enclosure, antenna and LPG projects: actual prototype photos; EU1KY: screenshot. Dokumentacja, rzeczywiste eksporty CAD i wyniki prób w poszczególnych repozytoriach.</sub>
-
 ## Statywy / Tripods
 
 [Statywy](https://github.com/SQ2KRR/Statywy) · [Wersja / Version 0.5](https://github.com/SQ2KRR/Statywy/releases/tag/v0.5) – składany statyw Mini QFH, generator FreeCAD i modele do druku 3D.
@@ -60,3 +58,5 @@ Rzeczywisty prototyp z anteną QFH i wysuwaną płytą elektroniki, wykonany wed
 ## Licencje / Licences
 
 Własny kod i własne materiały publikowane są na licencji [MIT](LICENSE). Licencje zależności i cudzych materiałów pozostają niezmienione; szczegóły w repozytoriach. / Original code and original materials are published under MIT. Third-party licence terms remain unchanged.
+
+<sub>Przy tworzeniu kodu, ilustracji prezentacyjnych i obróbce wybranych zdjęć korzystam z narzędzi AI. Widoki prezentacyjne mogą różnić się od dokumentacji źródłowej; wyniki prób i pomiary opisano osobno w projektach. / AI-assisted coding, illustrations and selected photo editing; original documentation and test results are in the individual projects.</sub>
