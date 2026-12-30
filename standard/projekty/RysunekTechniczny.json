@@ -2,12 +2,12 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.1",
+ "wersja": "1.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.1.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.2.zip",
  "baner": {
   "zdjecia": [
    "SQ2KRR/grafiki/techdraw.webp"
@@ -67,7 +67,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 1.1 sprawdzono w FreeCAD 26.3 pod Linuksem na rysunku kołnierza. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 1.2 sprawdzono w FreeCAD 26.3 pod Linuksem na siedmiu częściach. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -99,7 +99,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 1.1 was checked in FreeCAD 26.3 on Linux with a flange drawing. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 1.2 was checked in FreeCAD 26.3 on Linux with seven parts. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -131,7 +131,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 1.1 проверена в FreeCAD 26.3 под Linux на чертеже фланца. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 1.2 проверена в FreeCAD 26.3 под Linux на семи деталях. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [

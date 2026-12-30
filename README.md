@@ -23,7 +23,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik</a></strong> 0.6 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong> 1.1 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny</a></strong> 1.2 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni</a></strong> 1.3 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
 </tr>
 </table>
