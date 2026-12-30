@@ -46,7 +46,7 @@ Minimum FreeCAD: 1.0.0. Tested on 26.3 (Linux).
 Dependencies: none required
 
 Knurling, textures and 3D reliefs on model faces. Select faces and a pattern, and the add-on creates a printable relief. The source solid stays unchanged. It works offline. Formerly Surface Studio.
-Interface in English and Polish.
+Interface in English, Polish and Russian; partly in 13 other languages.
 
 Type: workbench, freecad/SurfaceStudio layout. sys.path is changed only to load the add-on's own engine and its worker process.
 No network access, no telemetry, no account.
@@ -65,7 +65,7 @@ Minimum FreeCAD: 1.0.0. Tested on 26.3 (Linux).
 Dependencies: numpy (on the allow-list)
 
 From a 3D model to an editable engineering drawing. Select a solid and a style, and the add-on proposes views, sections and dimensions. You can then refine the drawing in TechDraw. It works offline. Formerly TechDraw Studio.
-Interface in English and Polish.
+Interface in English, Polish and Russian.
 
 Type: workbench in a subdirectory (legacy layout). Third-party fonts are under OFL-1.1 and declared in package.xml.
 No network access in FreeCAD, no telemetry, no account. Three asset-preparation functions can download fonts; they are used only when a release is prepared.
