@@ -2,19 +2,19 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "1.4",
+ "wersja": "1.5",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.5.zip",
  "dodatek": {
   "folder": "freecad/SurfaceStudio",
   "klasa": "SurfaceStudioWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
   "data": "2026-12-30",
-  "jezyk": "Interface in English and Polish.",
+  "jezyk": "Interface in English, Polish and Russian; partly in 13 other languages.",
   "licencje": [
    [
     "MIT",
@@ -159,7 +159,7 @@
   "kroki": [
    "Откройте модель и выделите одну или несколько граней.",
    "Выберите узор, например накатку **RGE**, и задайте шаг и высоту.",
-   "Посмотрите узор на модели, затем примените его к выбранным граням.",
+   "Нажмите **Предпросмотр на модели**, затем **Нанести узор на выбранные грани**.",
    "Экспортируйте только рельеф в STL или 3MF и проверьте его в слайсере."
   ]
  }

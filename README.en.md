@@ -24,7 +24,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.en.md">Rysunek Techniczny</a></strong> 1.4 · for testing<br>From a 3D model to an editable engineering drawing.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md">Wzory Powierzchni</a></strong> 1.4 · for testing<br>Knurling, textures and 3D reliefs on model faces.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.en.md">Wzory Powierzchni</a></strong> 1.5 · for testing<br>Knurling, textures and 3D reliefs on model faces.</td>
 </tr>
 </table>
 
