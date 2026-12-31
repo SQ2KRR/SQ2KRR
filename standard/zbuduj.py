@@ -66,6 +66,12 @@ def wczytaj_projekty():
     return sorted(projekty, key=lambda p: (porzadek.index(p['dziedzina']), p['kolejnosc']))
 
 
+def nazwa_na_stronie(projekt, jezyk):
+    """Polska nazwa zostaje, a w innych językach dostaje w nawiasie wyjaśnienie."""
+    dopisek = projekt[jezyk].get('dopisek')
+    return f"{projekt['nazwa']} ({dopisek})" if dopisek else projekt['nazwa']
+
+
 def przelacznik(jezyk):
     return ' · '.join(f'**{nazwa}**' if kod == jezyk else f'[{nazwa}]({PLIKI[kod]})' for kod, nazwa in NAZWY_JEZYKOW.items())
 
@@ -118,7 +124,7 @@ def manifest(projekt, w_podfolderze):
 <!-- Ten plik tworzy SQ2KRR/standard/zbuduj.py. Zmieniaj dane w SQ2KRR/standard/projekty/{projekt['repo']}.json. -->
 <package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
   <name>{nazwa}</name>
-  <description>{escape(projekt['en']['haslo'])} {escape(projekt['en']['opis'])} {escape(d['jezyk'])}</description>
+  <description>{escape(projekt['en']['dopisek'])}. {escape(projekt['en']['haslo'])} {escape(projekt['en']['opis'])} {escape(d['jezyk'])}</description>
   <version>{projekt['wersja']}.0</version>
   <date>{d['data']}</date>
   <maintainer email="{KONTAKT}">{OPIEKUN}</maintainer>
@@ -158,7 +164,7 @@ def strona_projektu(projekt, jezyk):
     return f"""<!-- Ten plik tworzy SQ2KRR/standard/zbuduj.py. Zmieniaj dane w SQ2KRR/standard/projekty/{projekt['repo']}.json. -->
 <p align="center"><img src="grafiki/naglowek.webp" width="100%" alt="{projekt['nazwa']}"></p>
 
-# {projekt['nazwa']} {projekt['wersja']}
+# {nazwa_na_stronie(projekt, jezyk)} {projekt['wersja']}
 
 {przelacznik(jezyk)}
 
@@ -209,7 +215,7 @@ def karta(projekt, jezyk):
     if jezyk != 'pl':
         adres += f'/blob/main/{PLIKI[jezyk]}'
     return (f'<td width="50%" valign="top"><a href="{adres}"><img src="grafiki/karty/{projekt["repo"]}.webp" alt="{projekt["nazwa"]}"></a><br>'
-            f'<strong><a href="{adres}">{projekt["nazwa"]}</a></strong> {projekt["wersja"]} · {STANY[projekt["stan"]][jezyk]}<br>'
+            f'<strong><a href="{adres}">{nazwa_na_stronie(projekt, jezyk)}</a></strong> {projekt["wersja"]} · {STANY[projekt["stan"]][jezyk]}<br>'
             f'{projekt[jezyk]["haslo"]}</td>')
 
 

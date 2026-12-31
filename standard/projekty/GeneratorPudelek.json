@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "3.5",
+ "wersja": "3.6",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.5.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.6.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -129,6 +129,7 @@
   ]
  },
  "en": {
+  "dopisek": "Enclosure Generator",
   "haslo": "3D-printable electronics enclosures, designed around your boards.",
   "opis": "Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.",
   "mozliwosci": [
@@ -146,7 +147,7 @@
   "instalacja": [
    "Download and extract the package, then close FreeCAD.",
    "Linux: run `bash zainstaluj_linux.sh`. Windows: run `zainstaluj_windows.bat`.",
-   "Start FreeCAD and select the **Generator Pudełek** workbench."
+   "Start FreeCAD and select the **Generator Pudełek (Enclosure Generator)** workbench."
   ],
   "ograniczenia": [
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
@@ -161,6 +162,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Генератор корпусов",
   "haslo": "Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.",
   "opis": "Выберите компоненты, и дополнение построит корпус с креплениями, отверстиями и уплотнениями. Работает без интернета. Прежнее название — Enclosure Studio.",
   "mozliwosci": [
@@ -178,7 +180,7 @@
   "instalacja": [
    "Скачайте и распакуйте архив, затем закройте FreeCAD.",
    "Linux: запустите `bash zainstaluj_linux.sh`. Windows: запустите `zainstaluj_windows.bat`.",
-   "Запустите FreeCAD и выберите верстак **Generator Pudełek**."
+   "Запустите FreeCAD и выберите верстак **Generator Pudełek (Генератор корпусов)**."
   ],
   "ograniczenia": [
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",

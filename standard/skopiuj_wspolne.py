@@ -6,6 +6,7 @@
 
 Kopie, a nie wspólna biblioteka: każdy dodatek ma działać po zainstalowaniu bez pozostałych.
 """
+import json
 import sys
 from pathlib import Path
 
@@ -25,6 +26,12 @@ DODATKI = {
 }
 
 
+def dopiski(dodatek):
+    """Obce dopiski do nazwy leżą w danych projektu, bo te same są na stronie i w programie."""
+    projekt = json.loads((STANDARD / "projekty" / f"{dodatek}.json").read_text(encoding="utf-8"))
+    return projekt["en"]["dopisek"], projekt["ru"]["dopisek"]
+
+
 def kopie():
     """[(plik docelowy, treść)] dla wszystkich dodatków."""
     jezyk, wyglad = ((STANDARD / f"{n}_wzor.py").read_text(encoding="utf-8") for n in ("jezyk", "wyglad"))
@@ -32,7 +39,8 @@ def kopie():
         folder = PROJEKTY / folder
         kropka = "." if (folder / "__init__.py").exists() else ""
         wczytanie = f"from {kropka}{plik_jezyka} import jezyk, przycisk_jezyka"
-        yield folder / f"{plik_jezyka}.py", jezyk.replace("@DODATEK@", dodatek)
+        en, ru = dopiski(dodatek)
+        yield folder / f"{plik_jezyka}.py", jezyk.replace("@DODATEK@", dodatek).replace("@DOPISEK_EN@", en).replace("@DOPISEK_RU@", ru)
         yield folder / f"{plik_wygladu}.py", wyglad.replace("@DODATEK@", dodatek).replace("@IMPORT_JEZYKA@", wczytanie)
 
 

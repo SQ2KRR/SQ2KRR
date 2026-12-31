@@ -2,12 +2,12 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "1.1",
+ "wersja": "1.2",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 26.3",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-1.1.zip",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-1.2.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ThreadStudioWorkbench",
@@ -94,6 +94,7 @@
   ]
  },
  "en": {
+  "dopisek": "Threads",
   "haslo": "Parametric threads in FreeCAD, including threads for 3D printing.",
   "opis": "Choose a thread from the catalogue and the add-on creates it as a new body or on a selected cylinder. It works offline. Formerly Thread Studio.",
   "mozliwosci": [
@@ -111,7 +112,7 @@
   "instalacja": [
    "Remove the old `ThreadStudio` folder from `Mod` if it is there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Extract the package into `Mod`. You should get `Mod/Gwintownik/InitGui.py`.",
-   "Restart FreeCAD and select the **Gwintownik** workbench."
+   "Restart FreeCAD and select the **Gwintownik (Threads)** workbench."
   ],
   "ograniczenia": [
    "This is a development version. No thread family has a confirmed fit or full compliance with a standard.",
@@ -126,6 +127,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Резьбы",
   "haslo": "Параметрические резьбы в FreeCAD, в том числе для 3D-печати.",
   "opis": "Выберите резьбу из каталога, и дополнение создаст её как новое тело или на указанном цилиндре. Работает без интернета. Прежнее название — Thread Studio.",
   "mozliwosci": [
@@ -143,7 +145,7 @@
   "instalacja": [
    "Удалите из каталога `Mod` старую папку `ThreadStudio`, если она есть. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Распакуйте архив в `Mod`. Должен появиться `Mod/Gwintownik/InitGui.py`.",
-   "Перезапустите FreeCAD и выберите верстак **Gwintownik**."
+   "Перезапустите FreeCAD и выберите верстак **Gwintownik (Резьбы)**."
   ],
   "ograniczenia": [
    "Это версия в разработке. Ни у одного семейства резьб не подтверждены посадка и полное соответствие стандарту.",

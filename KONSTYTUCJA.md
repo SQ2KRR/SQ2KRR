@@ -15,6 +15,7 @@ Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad n
 2. Nowe dodatki do FreeCAD mają polską nazwę, która mówi, co dodatek robi.
 3. Po zmianie nazwy stara pojawia się raz w opisie: „Dawniej …”.
 4. Wewnętrznych nazw folderów i klas nie zmienia się, jeśli przestałyby się przez to otwierać zapisane projekty.
+5. Polskiej nazwy dodatku nie tłumaczymy. W innym języku dostaje w nawiasie dopisek, co dodatek robi: „Gwintownik (Threads)”. Dopisek jest na liście środowisk, w menu i na stronie, a leży w polu `dopisek` w `standard/projekty/<repozytorium>.json`.
 
 ## 3. Wersje
 

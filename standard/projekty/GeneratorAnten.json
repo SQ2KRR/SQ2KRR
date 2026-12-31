@@ -2,12 +2,12 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "8.1",
+ "wersja": "8.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-8.1.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-8.2.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
@@ -122,6 +122,7 @@
   ]
  },
  "en": {
+  "dopisek": "Antenna Generator",
   "haslo": "Antenna design: dimensions, simulation and 3D-printable parts.",
   "opis": "Enter a frequency and antenna type. The add-on works out the dimensions and performance, then builds a model with its mounts. It works offline. Formerly Antenna Studio and QFH Studio.",
   "mozliwosci": [
@@ -139,7 +140,7 @@
   "instalacja": [
    "Download the package and extract `QFHStudio/Instaluj.FCMacro` from it.",
    "Run the macro in FreeCAD and select the downloaded ZIP file.",
-   "Restart FreeCAD and select the **Generator Anten** workbench."
+   "Restart FreeCAD and select the **Generator Anten (Antenna Generator)** workbench."
   ],
   "ograniczenia": [
    "RF results come from a computational model. A finished antenna must be measured.",
@@ -154,6 +155,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Генератор антенн",
   "haslo": "Проектирование антенн: размеры, моделирование и детали для 3D-печати.",
   "opis": "Укажите частоту и тип антенны. Дополнение подберёт размеры, рассчитает параметры и построит модель с креплениями. Работает без интернета. Прежние названия — Antenna Studio и QFH Studio.",
   "mozliwosci": [
@@ -171,7 +173,7 @@
   "instalacja": [
    "Скачайте архив и извлеките из него `QFHStudio/Instaluj.FCMacro`.",
    "Запустите макрос в FreeCAD и укажите скачанный ZIP-файл.",
-   "Перезапустите FreeCAD и выберите верстак **Generator Anten**."
+   "Перезапустите FreeCAD и выберите верстак **Generator Anten (Генератор антенн)**."
   ],
   "ograniczenia": [
    "Радиочастотные параметры получены расчётом. Готовую антенну нужно измерить.",

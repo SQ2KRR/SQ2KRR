@@ -2,12 +2,12 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.7",
+ "wersja": "1.8",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.7.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.8.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
@@ -127,6 +127,7 @@
   ]
  },
  "en": {
+  "dopisek": "Technical Drawing",
   "haslo": "From a 3D model to an editable engineering drawing.",
   "opis": "Select a solid and a style, and the add-on proposes views, sections and dimensions. You can then refine the drawing in TechDraw. It works offline. Formerly TechDraw Studio.",
   "mozliwosci": [
@@ -144,7 +145,7 @@
   "instalacja": [
    "Close FreeCAD and move any previous version out of the `Mod` folder.",
    "Extract the `RysunekTechniczny` folder into `Mod`. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
-   "Start FreeCAD and select the **Rysunek Techniczny** workbench."
+   "Start FreeCAD and select the **Rysunek Techniczny (Technical Drawing)** workbench."
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
@@ -159,6 +160,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Технический чертёж",
   "haslo": "От 3D-модели к редактируемому чертежу.",
   "opis": "Выделите тело и выберите стиль, а дополнение предложит виды, разрезы и размеры. Затем чертёж можно доработать в TechDraw. Работает без интернета. Прежнее название — TechDraw Studio.",
   "mozliwosci": [
@@ -176,7 +178,7 @@
   "instalacja": [
    "Закройте FreeCAD и переместите прежнюю версию за пределы каталога `Mod`.",
    "Распакуйте папку `RysunekTechniczny` в `Mod`. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
-   "Запустите FreeCAD и выберите верстак **Rysunek Techniczny**."
+   "Запустите FreeCAD и выберите верстак **Rysunek Techniczny (Технический чертёж)**."
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",

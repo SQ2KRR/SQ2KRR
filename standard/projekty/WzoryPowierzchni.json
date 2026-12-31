@@ -2,12 +2,12 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "1.7",
+ "wersja": "1.8",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.7.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.8.zip",
  "dodatek": {
   "folder": "freecad/SurfaceStudio",
   "klasa": "SurfaceStudioWorkbench",
@@ -100,6 +100,7 @@
   ]
  },
  "en": {
+  "dopisek": "Surface Patterns",
   "haslo": "Knurling, textures and 3D reliefs on model faces.",
   "opis": "Select faces and a pattern, and the add-on creates a printable relief. The source solid stays unchanged. It works offline. Formerly Surface Studio.",
   "mozliwosci": [
@@ -117,7 +118,7 @@
   "instalacja": [
    "Remove the previous `SurfaceStudio` folder from `Mod`. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Extract the package into `Mod`. The folder is still called `SurfaceStudio` so that earlier projects open.",
-   "Restart FreeCAD and select the **Wzory Powierzchni** workbench."
+   "Restart FreeCAD and select the **Wzory Powierzchni (Surface Patterns)** workbench."
   ],
   "ograniczenia": [
    "The result is a mesh, not a solid. Export only the relief for printing.",
@@ -132,6 +133,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Узоры поверхности",
   "haslo": "Накатка, текстуры и 3D-рельефы на гранях моделей.",
   "opis": "Укажите грани и узор, и дополнение создаст рельеф, готовый к печати. Исходное тело не меняется. Работает без интернета. Прежнее название — Surface Studio.",
   "mozliwosci": [
@@ -149,7 +151,7 @@
   "instalacja": [
    "Удалите из каталога `Mod` прежнюю папку `SurfaceStudio`. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Распакуйте архив в `Mod`. Папка по-прежнему называется `SurfaceStudio`, чтобы открывались прежние проекты.",
-   "Перезапустите FreeCAD и выберите верстак **Wzory Powierzchni**."
+   "Перезапустите FreeCAD и выберите верстак **Wzory Powierzchni (Узоры поверхности)**."
   ],
   "ograniczenia": [
    "Результат — сетка, а не твёрдое тело. Для печати экспортируйте только рельеф.",

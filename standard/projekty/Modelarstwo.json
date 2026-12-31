@@ -2,12 +2,12 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "5.3",
+ "wersja": "5.4",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-5.3.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-5.4.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
@@ -109,6 +109,7 @@
   ]
  },
  "en": {
+  "dopisek": "Scale Models",
   "haslo": "3D-printable vehicle and aircraft models, with parts and assembly instructions.",
   "opis": "Choose a model, size and printer to get printable parts, a shopping list and illustrated instructions. It works offline.",
   "mozliwosci": [
@@ -126,7 +127,7 @@
   "instalacja": [
    "Download and extract the package.",
    "Open `Instaluj.FCMacro` in FreeCAD and run it (Macro → Execute macro). The previous version is backed up.",
-   "Restart FreeCAD and select the **Modelarstwo** workbench."
+   "Restart FreeCAD and select the **Modelarstwo (Scale Models)** workbench."
   ],
   "ograniczenia": [
    "**No model has been printed, flown or run on track yet.**",
@@ -142,6 +143,7 @@
   ]
  },
  "ru": {
+  "dopisek": "Масштабные модели",
   "haslo": "Модели транспорта и самолётов для 3D-печати, с деталями и инструкцией по сборке.",
   "opis": "Выберите модель, размер и принтер и получите детали для печати, список покупок и инструкцию с рисунками. Работает без интернета.",
   "mozliwosci": [
@@ -159,7 +161,7 @@
   "instalacja": [
    "Скачайте и распакуйте архив.",
    "Откройте `Instaluj.FCMacro` в FreeCAD и запустите его (Макрос → Выполнить). Прежняя версия сохранится в копии.",
-   "Перезапустите FreeCAD и выберите верстак **Modelarstwo**."
+   "Перезапустите FreeCAD и выберите верстак **Modelarstwo (Масштабные модели)**."
   ],
   "ograniczenia": [
    "**Ни одна модель ещё не напечатана, не облётана и не поставлена на рельсы.**",
