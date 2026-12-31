@@ -48,7 +48,7 @@
 
 ## TRAWIATOR RTK
 
-TRAWIATOR RTK — практический пример совместной работы трёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy) и корпус приёмника (Generator Pudełek). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.
+TRAWIATOR RTK — практический пример совместной работы четырёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy), корпус приёмника (Generator Pudełek) и текстуры на боковых стенках и вокруг надписи TRAWIATOR RTK (Wzory Powierzchni). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.
 
 <p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид"></p>
 

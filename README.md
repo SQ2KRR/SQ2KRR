@@ -48,7 +48,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 
 ## TRAWIATOR RTK
 
-TRAWIATOR RTK – praktyczny przykład współpracy trzech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy) i obudowa odbiornika (Generator Pudełek). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.
+TRAWIATOR RTK – praktyczny przykład współpracy czterech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy), obudowa odbiornika (Generator Pudełek) oraz faktury na ściankach bocznych i wokół napisu TRAWIATOR RTK (Wzory Powierzchni). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.
 
 <p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny"></p>
 

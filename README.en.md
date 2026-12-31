@@ -48,7 +48,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 
 ## TRAWIATOR RTK
 
-TRAWIATOR RTK brings three FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy) and a receiver enclosure (Generator Pudełek). The base station and rover are prototypes; sealing remains to be tested.
+TRAWIATOR RTK brings four FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy), a receiver enclosure (Generator Pudełek), and textures on the side walls and around the TRAWIATOR RTK lettering (Wzory Powierzchni). The base station and rover are prototypes; sealing remains to be tested.
 
 <p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="RTK rover with QFH antenna, tripod and enclosure – presentation view"></p>
 

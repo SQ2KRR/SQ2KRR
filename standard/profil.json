@@ -12,7 +12,7 @@
   "ai": "Przy tworzeniu kodu, ilustracji i obróbce wybranych zdjęć korzystam z narzędzi AI. Wyniki prób i pomiarów opisuję osobno w projektach.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "TRAWIATOR RTK – praktyczny przykład współpracy trzech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy) i obudowa odbiornika (Generator Pudełek). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.",
+   "opis": "TRAWIATOR RTK – praktyczny przykład współpracy czterech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy), obudowa odbiornika (Generator Pudełek) oraz faktury na ściankach bocznych i wokół napisu TRAWIATOR RTK (Wzory Powierzchni). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.",
    "odnosnik": "Galeria montażu",
    "podpis": "Stacja bazowa RTK rozłożona na części, prototyp",
    "podpis_ea": "Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny"
@@ -31,7 +31,7 @@
   "ai": "I use AI tools for coding, illustrations and editing selected photos. Test and measurement results are described separately in each project.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "TRAWIATOR RTK brings three FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy) and a receiver enclosure (Generator Pudełek). The base station and rover are prototypes; sealing remains to be tested.",
+   "opis": "TRAWIATOR RTK brings four FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy), a receiver enclosure (Generator Pudełek), and textures on the side walls and around the TRAWIATOR RTK lettering (Wzory Powierzchni). The base station and rover are prototypes; sealing remains to be tested.",
    "odnosnik": "Build gallery (Polish)",
    "podpis": "RTK base station taken apart, prototype",
    "podpis_ea": "RTK rover with QFH antenna, tripod and enclosure – presentation view"
@@ -50,7 +50,7 @@
   "ai": "При создании кода, иллюстраций и обработке отдельных фотографий я использую инструменты ИИ. Результаты испытаний и измерений описаны отдельно в каждом проекте.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "TRAWIATOR RTK — практический пример совместной работы трёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy) и корпус приёмника (Generator Pudełek). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.",
+   "opis": "TRAWIATOR RTK — практический пример совместной работы четырёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy), корпус приёмника (Generator Pudełek) и текстуры на боковых стенках и вокруг надписи TRAWIATOR RTK (Wzory Powierzchni). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.",
    "odnosnik": "Галерея сборки (на польском)",
    "podpis": "Базовая станция RTK в разобранном виде, прототип",
    "podpis_ea": "Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид"
