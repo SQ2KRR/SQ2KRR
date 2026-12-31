@@ -76,7 +76,7 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 
 ## 7. Grafika
 
-1. Baner ma 1600 × 480 pikseli, ciemne tło `#15181b`, krój IBM Plex Sans, nazwę po lewej i zdjęcie po prawej.
+1. Baner ma 1600 × 480 pikseli, ciemne tło `#15181b`, krój IBM Plex Sans, nazwę po lewej i zdjęcie po prawej. Pod polską nazwą dodatku jest angielski dopisek.
 2. Kolor oznacza dziedzinę: pomarańczowy `#f2953f` – FreeCAD, niebieski `#4bb8e6` – elektronika, zielony `#7fcb6d` – radio.
 3. Na banerze nie ma numeru wersji, bo szybko się dezaktualizuje.
 4. Najpierw prawdziwe zdjęcia i zrzuty, dopiero potem wizualizacje.

@@ -3,6 +3,7 @@
 import io
 
 SZEROKOSC, WYSOKOSC = 1600, 480
+ZNAK = '<div class="znak">SQ2KRR</div>'
 STYL = """
 @font-face{font-family:Plex;font-weight:600;src:url(CZCIONKI/IBMPlexSans-SemiBold.ttf)}
 @font-face{font-family:Plex;font-weight:500;src:url(CZCIONKI/IBMPlexSans-Medium.ttf)}
@@ -12,6 +13,7 @@ body{width:1600px;height:480px;background:#15181b;font-family:Plex;color:#f5f3ee
 .dziedzina{color:KOLOR;font-size:34px;font-weight:500;margin-bottom:14px}
 h1{font-size:88px;line-height:1.04;font-weight:600;letter-spacing:-2px}
 .znak{color:#a5aaad;font-size:28px;font-weight:500;margin-top:30px}
+.dopisek{color:#d5d8da;font-size:46px;font-weight:500;margin-top:22px}
 .obraz{flex:1;height:480px;border-left:6px solid KOLOR;overflow:hidden}
 .obraz img{width:100%;height:100%;display:block}
 .jasny{background:#f3f1ec;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px 28px;padding:24px}
@@ -31,10 +33,16 @@ def panel(projekt, katalog):
     return f'<div class="obraz jasny">{kafelki}</div>'
 
 
+def stopka_projektu(projekt):
+    """Angielski dopisek pod polską nazwą. Jest większy niż znak, bo na karcie profilu baner ma ćwierć szerokości."""
+    dopisek = projekt['en'].get('dopisek')
+    return f'<div class="dopisek">{dopisek}</div>' if dopisek else ZNAK
+
+
 def strona(naglowek, tytul, stopka, obraz, kolor, czcionki):
     styl = STYL.replace('CZCIONKI', czcionki).replace('KOLOR', kolor)
     return (f'<meta charset="utf-8"><style>{styl}</style><div class="opis"><div class="dziedzina">{naglowek}</div>'
-            f'<h1>{tytul}</h1><div class="znak">{stopka}</div></div>{obraz}')
+            f'<h1>{tytul}</h1>{stopka}</div>{obraz}')
 
 
 def panel_profilu(projekty, profil):
@@ -66,8 +74,8 @@ def zbuduj_banery(projekty, profil, katalog, kolory, napisy):
         okno = przegladarka.new_page(viewport={'width': SZEROKOSC, 'height': WYSOKOSC})
         for projekt in projekty:
             dziedzina = projekt['dziedzina']
-            html = strona(napisy[dziedzina], projekt['nazwa'], 'SQ2KRR', panel(projekt, katalog), kolory[dziedzina], czcionki)
+            html = strona(napisy[dziedzina], projekt['nazwa'], stopka_projektu(projekt), panel(projekt, katalog), kolory[dziedzina], czcionki)
             zapisz(okno, html, robocza, katalog / projekt['repo'] / 'grafiki/naglowek.webp', profil / 'grafiki/karty' / f"{projekt['repo']}.webp")
-        html = strona('FreeCAD · ESP32 · Radio', 'SQ2KRR', 'Pracownia techniczna', panel_profilu(projekty, profil), '#f2953f', czcionki)
+        html = strona('FreeCAD · ESP32 · Radio', 'SQ2KRR', '<div class="znak">Pracownia techniczna</div>', panel_profilu(projekty, profil), '#f2953f', czcionki)
         zapisz(okno, html, robocza, profil / 'grafiki/naglowek.webp')
         przegladarka.close()
