@@ -2,12 +2,12 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "7.4",
+ "wersja": "8.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-8.0.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
@@ -93,10 +93,10 @@
   "haslo": "Projektowanie anten: wymiary, symulacja i części do druku 3D.",
   "opis": "Podajesz częstotliwość i typ anteny, a dodatek dobiera wymiary, liczy parametry i buduje model z mocowaniami. Działa bez internetu. Dawniej Antenna Studio i QFH Studio.",
   "mozliwosci": [
-   "Yagi-Uda, Moxon, Delta Loop, biquad, LPDA, dipol, GP, QFH, helisy i anteny Wi-Fi",
+   "Dipol, dipol pętlowy, pętla, GP, 5/8 λ, J-pole, QFH, Delta Loop, QQ, Yagi, Moxon, LPDA, biquad, helisy i Wi-Fi",
    "Wzory ze źródłami, dobór wymiarów i symulacja parametrów",
    "Uchwyty na nośnik i maszt, złącza, puszki i osłony",
-   "Rysunki złożeniowe i wykaz części",
+   "Rysunki złożeniowe i arkusz „Drukuj i kup”",
    "Eksport STL, 3MF, STEP, PDF, SVG i CSV"
   ],
   "podpisy": [
@@ -125,10 +125,10 @@
   "haslo": "Antenna design: dimensions, simulation and 3D-printable parts.",
   "opis": "Enter a frequency and antenna type. The add-on works out the dimensions and performance, then builds a model with its mounts. It works offline. Formerly Antenna Studio and QFH Studio.",
   "mozliwosci": [
-   "Yagi-Uda, Moxon, Delta Loop, biquad, LPDA, dipole, GP, QFH, helical and Wi-Fi antennas",
+   "Dipole, folded dipole, loop, GP, 5/8 λ, J-pole, QFH, Delta Loop, quad, Yagi, Moxon, LPDA, biquad, helical and Wi-Fi",
    "Formulas with sources, sizing and performance simulation",
    "Boom and mast mounts, connectors, junction boxes and covers",
-   "Assembly drawings and parts lists",
+   "Assembly drawings and a “Print and buy” sheet",
    "STL, 3MF, STEP, PDF, SVG and CSV export"
   ],
   "podpisy": [
@@ -157,10 +157,10 @@
   "haslo": "Проектирование антенн: размеры, моделирование и детали для 3D-печати.",
   "opis": "Укажите частоту и тип антенны. Дополнение подберёт размеры, рассчитает параметры и построит модель с креплениями. Работает без интернета. Прежние названия — Antenna Studio и QFH Studio.",
   "mozliwosci": [
-   "Уда — Яги, Moxon, Delta Loop, биквадрат, LPDA, диполь, GP, QFH, спиральные и Wi-Fi антенны",
+   "Диполь, петлевой вибратор, рамка, GP, 5/8 λ, J-pole, QFH, Delta Loop, квадрат, Уда — Яги, Moxon, LPDA, биквадрат, спиральные и Wi-Fi",
    "Формулы с источниками, подбор размеров и моделирование параметров",
    "Крепления к траверсе и мачте, разъёмы, коробки и кожухи",
-   "Сборочные чертежи и перечень деталей",
+   "Сборочные чертежи и лист «Печать и покупка»",
    "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV"
   ],
   "podpisy": [
