@@ -130,7 +130,8 @@
    "Wybierz styl, na przykład **ISO**, i skalę. **Wypełnij** dopasuje rysunek do arkusza.",
    "Naciśnij **Opracuj rysunek** i przeczytaj raport.",
    "Popraw wymiary i tabliczkę w TechDraw, a potem zapisz PDF, SVG lub PNG."
-  ]
+  ],
+  "podpis_planszy": "Statyw do anteny — plansza prezentacyjna, studium konstrukcyjne z modelu 3D"
  },
  "en": {
   "dopisek": "Technical Drawing",
@@ -163,7 +164,8 @@
    "Choose a style, for example **ISO**, and a scale. **Fill** fits the drawing to the sheet.",
    "Press **Generate drawing** and read the report.",
    "Adjust the dimensions and title block in TechDraw, then save as PDF, SVG or PNG."
-  ]
+  ],
+  "podpis_planszy": "Antenna tripod — presentation drawing, design study from a 3D model"
  },
  "ru": {
   "dopisek": "Технический чертёж",
@@ -196,6 +198,8 @@
    "Выберите стиль, например **ISO**, и масштаб. **Заполнить** подгоняет чертёж под лист.",
    "Нажмите **Создать чертёж** и прочитайте отчёт.",
    "Исправьте размеры и основную надпись в TechDraw, затем сохраните PDF, SVG или PNG."
-  ]
- }
+  ],
+  "podpis_planszy": "Штатив для антенны — презентационный лист, исследование конструкции по 3D-модели"
+ },
+ "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp"
 }

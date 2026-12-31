@@ -92,7 +92,8 @@
    "W kroku „2. Wymiary i opcje” zmieniaj wymiary i patrz na podgląd. Przycisk **Zaawansowany** odsłania wszystkie opcje, a pole szukania znajduje każdą z nich.",
    "Naciśnij **Utwórz w dokumencie**, a potem **Do druku (3MF)** i wybierz grupy części.",
    "Przygotuj śruby: wariant mini 6 × M3×25, heavy duty 6 × M4×35, a do nich nakrętki i podkładki. Wciśnij nakrętki w pokrętła, skręć nogi z podstawą i wsuń podeszwy z boku, do oporu."
-  ]
+  ],
+  "podpis_planszy": "Statyw do anteny — widoki konstrukcji na planszy Rysunku Technicznego"
  },
  "en": {
   "dopisek": "Tripods and Mounts",
@@ -126,7 +127,8 @@
    "In step “2. Dimensions and options” change the dimensions and watch the preview. **Advanced** shows every option, and the search field finds any of them.",
    "Press **Create in document**, then **To print (3MF)** and select the part groups.",
    "Get the screws: 6 × M3×25 for the mini variant or 6 × M4×35 for heavy duty, with nuts and washers. Press the nuts into the knobs, screw the legs to the base and slide the soles in from the side until they stop."
-  ]
+  ],
+  "podpis_planszy": "Antenna tripod — design views on a Rysunek Techniczny presentation drawing"
  },
  "ru": {
   "dopisek": "Штативы и держатели",
@@ -160,6 +162,8 @@
    "В шаге «2. Размеры и параметры» меняйте размеры и смотрите на просмотр. **Расширенный** показывает все параметры, а поле поиска находит любой из них.",
    "Нажмите **Создать в документе**, затем **К печати (3MF)** и выберите группы деталей.",
    "Подготовьте винты: 6 × M3×25 для варианта мини или 6 × M4×35 для heavy duty, а также гайки и шайбы. Вдавите гайки в ручки, привинтите ножки к основанию и вставьте подошвы сбоку до упора."
-  ]
- }
+  ],
+  "podpis_planszy": "Штатив для антенны — виды конструкции на презентационном листе Rysunek Techniczny"
+ },
+ "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp"
 }
