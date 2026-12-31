@@ -12,7 +12,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.en.md">Generator Pudełek (Enclosure Generator)</a></strong> 3.6 · for testing<br>3D-printable electronics enclosures, designed around your boards.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md">Generator Anten (Antenna Generator)</a></strong> 8.2 · for testing<br>Antenna design: dimensions, simulation and 3D-printable parts.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.en.md">Generator Anten (Antenna Generator)</a></strong> 9.0 · for testing<br>Antenna design: dimensions, simulation and 3D-printable parts.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md">Uszczelki (Seals and Gaskets)</a></strong> 3.6 · for testing<br>3D-printable TPU seals and suction cups, matched to your measurements.</td>
