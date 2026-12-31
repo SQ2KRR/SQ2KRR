@@ -15,7 +15,8 @@
    "opis": "TRAWIATOR RTK – praktyczny przykład współpracy pięciu dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy), obudowa odbiornika (Generator Pudełek) oraz faktury na ściankach bocznych i wokół napisu TRAWIATOR RTK (Wzory Powierzchni). Duże uszczelki płaskie oraz uszczelki wargowe pod osłonami anten (Uszczelki) umożliwiły dokładne, ciasne spasowanie elementów. Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.",
    "odnosnik": "Galeria montażu",
    "podpis": "Stacja bazowa RTK rozłożona na części, prototyp",
-   "podpis_ea": "Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny"
+   "podpis_ea": "Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny",
+   "podpis_plakatu": "Plakat TRAWIATOR RTK – Wrócę tu po trawę"
   }
  },
  "en": {
@@ -34,7 +35,8 @@
    "opis": "TRAWIATOR RTK brings five FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy), a receiver enclosure (Generator Pudełek), and textures on the side walls and around the TRAWIATOR RTK lettering (Wzory Powierzchni). Large flat gaskets and lip seals beneath the antenna radomes (Uszczelki) enabled a precise, snug fit during assembly. The base station and rover are prototypes; sealing remains to be tested.",
    "odnosnik": "Build gallery (Polish)",
    "podpis": "RTK base station taken apart, prototype",
-   "podpis_ea": "RTK rover with QFH antenna, tripod and enclosure – presentation view"
+   "podpis_ea": "RTK rover with QFH antenna, tripod and enclosure – presentation view",
+   "podpis_plakatu": "TRAWIATOR RTK poster – I'll be back for the grass"
   }
  },
  "ru": {
@@ -53,7 +55,8 @@
    "opis": "TRAWIATOR RTK — практический пример совместной работы пяти дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy), корпус приёмника (Generator Pudełek) и текстуры на боковых стенках и вокруг надписи TRAWIATOR RTK (Wzory Powierzchni). Большие плоские прокладки и манжетные уплотнения под кожухами антенн (Uszczelki) обеспечили точную, плотную посадку деталей при сборке. Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.",
    "odnosnik": "Галерея сборки (на польском)",
    "podpis": "Базовая станция RTK в разобранном виде, прототип",
-   "podpis_ea": "Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид"
+   "podpis_ea": "Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид",
+   "podpis_plakatu": "Плакат TRAWIATOR RTK — Я вернусь за травой"
   }
  }
 }

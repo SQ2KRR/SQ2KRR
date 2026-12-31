@@ -229,7 +229,9 @@ def tabela_kart(projekty, jezyk):
 
 def projekt_wspolny(tresc):
     galeria_bs = f'{KONTO}/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md'
-    return (f"## {tresc['tytul']}\n\n{tresc['opis']}\n\n"
+    return (f"## {tresc['tytul']}\n\n"
+            f'<p align="center"><img src="grafiki/trawiator_wroce_po_trawe.webp" width="100%" alt="{tresc["podpis_plakatu"]}"></p>\n\n'
+            f"{tresc['opis']}\n\n"
             f'<p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="{tresc["podpis_ea"]}"></p>\n\n'
             f'<p align="center"><a href="{galeria_bs}"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="{tresc["podpis"]}"></a></p>\n\n'
             f"[{tresc['odnosnik']}]({galeria_bs})")
