@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "3.6",
+ "wersja": "4.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.6.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-4.0.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -101,8 +101,8 @@
   "opis": "Wybierasz podzespoły, a dodatek buduje obudowę z mocowaniami, otworami i uszczelkami. Działa bez internetu. Dawniej Enclosure Studio.",
   "mozliwosci": [
    "Pudełka oraz obudowy rurowe z szufladą i dekielkami",
-   "Ręczny i automatyczny układ podzespołów, biblioteka elementów i własne płytki",
-   "Mocowania, złącza, otwory, uszczelki TPU, napisy i wzory powierzchni",
+   "Biblioteka 198 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
+   "Mocowania, złącza, uszczelki TPU, napisy, wzory powierzchni i żebra jak w radiatorze",
    "Komory na ogniwa 18650, 26650 i AA/NiMH",
    "Współpraca z Generatorem Anten"
   ],
@@ -118,7 +118,7 @@
   ],
   "ograniczenia": [
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
-   "Wersji 3.1 nie przetestowano w pełnym oknie FreeCAD 1.1. Nowe dekielki i komory baterii wymagają próby wydruku."
+   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 4.0 nie drukowano; nowe dekielki i komory baterii też wymagają próby."
   ],
   "kroki": [
    "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
@@ -134,8 +134,8 @@
   "opis": "Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.",
   "mozliwosci": [
    "Boxes, and tubular enclosures with a sliding tray and end caps",
-   "Manual and automatic component layout, a parts library and custom boards",
-   "Mounts, connectors, openings, TPU seals, lettering and surface patterns",
+   "A library of 198 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
+   "Mounts, connectors, TPU seals, lettering, surface patterns and heat-sink style fins",
    "Compartments for 18650, 26650 and AA/NiMH cells",
    "Works with Generator Anten"
   ],
@@ -151,7 +151,7 @@
   ],
   "ograniczenia": [
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
-   "Version 3.1 has not been fully tested in the FreeCAD 1.1 interface. The new caps and battery compartments still need test prints."
+   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 4.0 has not been test-printed; the new caps and battery compartments also need test prints."
   ],
   "kroki": [
    "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
@@ -167,8 +167,8 @@
   "opis": "Выберите компоненты, и дополнение построит корпус с креплениями, отверстиями и уплотнениями. Работает без интернета. Прежнее название — Enclosure Studio.",
   "mozliwosci": [
    "Коробки и трубчатые корпуса с выдвижным шасси и крышками",
-   "Ручная и автоматическая компоновка, библиотека компонентов и собственные платы",
-   "Крепления, разъёмы, отверстия, уплотнения из TPU, надписи и рельефы",
+   "Библиотека из 198 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
+   "Крепления, разъёмы, уплотнения из TPU, надписи, рельефы и рёбра как у радиатора",
    "Отсеки для элементов 18650, 26650 и AA/NiMH",
    "Работает вместе с Generator Anten"
   ],
@@ -184,7 +184,7 @@
   ],
   "ograniczenia": [
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
-   "Версия 3.1 не проверена полностью в интерфейсе FreeCAD 1.1. Новые крышки и батарейные отсеки требуют пробной печати."
+   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 4.0 ещё не печатали; новые крышки и батарейные отсеки тоже требуют пробной печати."
   ],
   "kroki": [
    "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
