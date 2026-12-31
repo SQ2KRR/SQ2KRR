@@ -2,12 +2,12 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.8",
+ "wersja": "2.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.8.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-2.0.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
@@ -82,6 +82,12 @@
    "Галерея: 18 примеров"
   ],
   [
+   "docs/PLAN_WYMIAROWANIA.md",
+   "Plan poprawek wymiarowania",
+   "Dimensioning improvement plan (Polish)",
+   "План улучшения размеров (на польском)"
+  ],
+  [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog",
@@ -98,8 +104,8 @@
   "haslo": "Od modelu 3D do edytowalnego rysunku technicznego.",
   "opis": "Zaznaczasz bryłę, wybierasz styl, a dodatek proponuje rzuty, przekroje i wymiary. Rysunek dalej poprawiasz w TechDraw. Działa bez internetu. Dawniej TechDraw Studio.",
   "mozliwosci": [
-   "Automatyczne rzuty, przekroje, izometria i wymiary",
-   "Opisy otworów, gwintów i moletowania",
+   "Automatyczne rzuty, przekroje, izometria i wymiary; rzutowanie europejskie albo amerykańskie",
+   "Opisy otworów, gwintów, rowków wpustowych i moletowania",
    "Osiem stylów: ISO, warsztatowy, Lwów 1931, GOST, Leonardo, Edison, Tesla i plakat",
    "Tabliczki rysunkowe i stała numeracja",
    "Eksport SVG, PDF i PNG 300 dpi"
@@ -116,7 +122,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 1.7 sprawdzono w FreeCAD 26.3 pod Linuksem, po polsku, angielsku i rosyjsku. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 2.0 sprawdzono w FreeCAD 26.3 pod Linuksem, na dziesięciu częściach wzorcowych w obu rzutowaniach. Klasę tolerancji gwintu podajesz sam. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -131,8 +137,8 @@
   "haslo": "From a 3D model to an editable engineering drawing.",
   "opis": "Select a solid and a style, and the add-on proposes views, sections and dimensions. You can then refine the drawing in TechDraw. It works offline. Formerly TechDraw Studio.",
   "mozliwosci": [
-   "Automatic views, sections, isometric view and dimensions",
-   "Callouts for holes, threads and knurling",
+   "Automatic views, sections, isometric view and dimensions; first-angle or third-angle projection",
+   "Callouts for holes, threads, keyways and knurling",
    "Eight styles: ISO, workshop, Lwów 1931, GOST, Leonardo, Edison, Tesla and poster",
    "Title blocks and persistent drawing numbers",
    "SVG, PDF and 300 dpi PNG export"
@@ -149,7 +155,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 1.7 was checked in FreeCAD 26.3 on Linux, in English, Polish and Russian. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 2.0 was checked in FreeCAD 26.3 on Linux, on ten reference parts in both projections. You add the thread tolerance class yourself. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -164,8 +170,8 @@
   "haslo": "От 3D-модели к редактируемому чертежу.",
   "opis": "Выделите тело и выберите стиль, а дополнение предложит виды, разрезы и размеры. Затем чертёж можно доработать в TechDraw. Работает без интернета. Прежнее название — TechDraw Studio.",
   "mozliwosci": [
-   "Автоматические виды, разрезы, изометрия и размеры",
-   "Обозначения отверстий, резьб и накатки",
+   "Автоматические виды, разрезы, изометрия и размеры; европейская или американская проекция",
+   "Обозначения отверстий, резьб, шпоночных пазов и накатки",
    "Восемь стилей: ISO, цеховой, Львов 1931, ГОСТ, Леонардо, Эдисон, Тесла и плакат",
    "Основные надписи и постоянная нумерация",
    "Экспорт в SVG, PDF и PNG 300 dpi"
@@ -182,7 +188,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 1.7 проверена в FreeCAD 26.3 под Linux на русском, английском и польском языках. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 2.0 проверена в FreeCAD 26.3 под Linux на десяти эталонных деталях в обеих проекциях. Класс точности резьбы укажите сами. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [
