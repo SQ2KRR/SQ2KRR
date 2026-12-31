@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "5.0",
+ "wersja": "6.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-5.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-6.0.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -72,6 +72,12 @@
    "Корпус с ящиками (на польском)"
   ],
   [
+   "GeneratorPudelek/dokumentacja/RADIOSTACJA.md",
+   "Radiostacja i gałki",
+   "Radio enclosure and knobs (Polish)",
+   "Радиостанция и ручки (на польском)"
+  ],
+  [
    "GeneratorPudelek/dokumentacja/OGRANICZENIA.md",
    "Ograniczenia",
    "Limitations (Polish)",
@@ -107,7 +113,9 @@
   "opis": "Wybierasz podzespoły, a dodatek buduje obudowę z mocowaniami, otworami i uszczelkami. Działa bez internetu. Dawniej Enclosure Studio.",
   "mozliwosci": [
    "Pudełka, rury z dekielkami i obudowy z szufladami w środku: do 10 pięter płytek za jedną pokrywą",
-   "Biblioteka 198 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
+   "Obudowa radiostacji do własnego TRX-a: panel z ekranem i gałkami, gniazda anten, głośnik, rączki i pałąk do noszenia",
+   "Generator gałek do enkoderów i potencjometrów, 12 wzorów",
+   "Biblioteka 215 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
    "Mocowania, złącza, uszczelki TPU, napisy, wzory powierzchni i żebra jak w radiatorze",
    "Komory na ogniwa 18650, 26650 i AA/NiMH",
    "Współpraca z Generatorem Anten"
@@ -124,7 +132,7 @@
   ],
   "ograniczenia": [
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
-   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 5.0 nie drukowano; szuflady, dekielki i komory baterii też wymagają próby."
+   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 6.0 nie drukowano. Pałąk radiostacji obciąż na próbę, zanim zaczniesz ją za niego nosić."
   ],
   "kroki": [
    "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
@@ -140,7 +148,9 @@
   "opis": "Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.",
   "mozliwosci": [
    "Boxes, tubes with end caps, and enclosures with drawers inside: up to 10 floors of boards behind one lid",
-   "A library of 198 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
+   "A radio enclosure for your own TRX: a panel with display and knobs, antenna sockets, speaker, handles and a carrying bail",
+   "A knob generator for encoders and potentiometers, 12 designs",
+   "A library of 215 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
    "Mounts, connectors, TPU seals, lettering, surface patterns and heat-sink style fins",
    "Compartments for 18650, 26650 and AA/NiMH cells",
    "Works with Generator Anten"
@@ -157,7 +167,7 @@
   ],
   "ograniczenia": [
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
-   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 5.0 has not been test-printed; the drawers, caps and battery compartments also need test prints."
+   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 6.0 has not been test-printed. Load-test the carrying bail of the radio before you carry the radio by it."
   ],
   "kroki": [
    "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
@@ -173,7 +183,9 @@
   "opis": "Выберите компоненты, и дополнение построит корпус с креплениями, отверстиями и уплотнениями. Работает без интернета. Прежнее название — Enclosure Studio.",
   "mozliwosci": [
    "Коробки, трубы с крышками и корпуса с ящиками внутри: до 10 этажей плат за одной крышкой",
-   "Библиотека из 198 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
+   "Корпус радиостанции для собственного трансивера: панель с экраном и ручками, антенные гнёзда, динамик, рукоятки и дуга для переноски",
+   "Генератор ручек для энкодеров и потенциометров, 12 образцов",
+   "Библиотека из 215 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
    "Крепления, разъёмы, уплотнения из TPU, надписи, рельефы и рёбра как у радиатора",
    "Отсеки для элементов 18650, 26650 и AA/NiMH",
    "Работает вместе с Generator Anten"
@@ -190,7 +202,7 @@
   ],
   "ograniczenia": [
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
-   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 5.0 ещё не печатали; ящики, крышки и батарейные отсеки тоже требуют пробной печати."
+   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 6.0 ещё не печатали. Испытайте дугу радиостанции нагрузкой, прежде чем носить её за дугу."
   ],
   "kroki": [
    "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
