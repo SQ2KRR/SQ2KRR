@@ -2,12 +2,12 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "3.4",
+ "wersja": "5.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-3.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-5.2.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
@@ -40,15 +40,21 @@
  },
  "obrazy": [
   "modelarstwo/zasoby/podglad/parowoz_ol49.png",
-  "modelarstwo/zasoby/podglad/syrena_105.png",
+  "modelarstwo/zasoby/podglad/motocykl_sokol_600.png",
   "modelarstwo/zasoby/podglad/samolot_gornoplat_lot.png"
  ],
  "dokumenty": [
   [
-   "wydania/3.1/README.md",
-   "Paczki i sumy kontrolne",
-   "Packages and checksums (Polish)",
-   "Архивы и контрольные суммы (на польском)"
+   "wydania/README.md",
+   "Paczki, pliki do druku i sumy kontrolne",
+   "Packages, print files and checksums (Polish)",
+   "Архивы, файлы для печати и контрольные суммы (на польском)"
+  ],
+  [
+   "dokumentacja/dokumentacja_wymiary_modeli_wiernych-5.2.md",
+   "Wymiary oryginałów i ich źródła",
+   "Original dimensions and their sources (Polish)",
+   "Размеры оригиналов и их источники (на польском)"
   ],
   [
    "STAN_PROJEKTU.md",
@@ -73,7 +79,7 @@
   "haslo": "Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.",
   "opis": "Wybierasz model, wielkość i drukarkę, a dostajesz części do wydrukowania, listę zakupów i instrukcję z rysunkami. Działa bez internetu.",
   "mozliwosci": [
-   "Siedem modeli konkretnych konstrukcji: SM42, EU07, Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 i WFM M06",
+   "Siedem zestawów do sklejania według wymiarów oryginału: SM42, EU07, Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 i WFM M06",
    "Modele ogólne: siedem samolotów i cztery samochody, a do tego szkice w trybie zaawansowanym",
    "Prototypy latające RC z doborem napędu, wyważeniem i oceną trudności lotu",
    "Podział na części dopasowany do stołu drukarki oraz próbnik luzu",
@@ -81,7 +87,7 @@
   ],
   "podpisy": [
    "Parowóz Ol49",
-   "Syrena 105",
+   "Sokół 600",
    "Górnopłat RC, prototyp"
   ],
   "instalacja": [
@@ -92,7 +98,8 @@
   "ograniczenia": [
    "**Żadnego modelu jeszcze nie wydrukowano, nie oblatano ani nie postawiono na torach.**",
    "Modele latające policzono metodami wstępnego projektu. Nie zbadano drgań skrzydeł ani wytrzymałości skorupy.",
-   "Lokomotywy nie mają napędu, a Ol49 jest tylko modelem wystawowym."
+   "Lokomotywy nie mają napędu, a Ol49 jest tylko modelem wystawowym.",
+   "Kształty zestawów zdjęto ze zdjęć i rysunków. Część szerokości i niewidocznych stron jest przyjęta; mówi o tym opis każdego modelu."
   ],
   "kroki": [
    "Wydrukuj **Próbnik luzu** z menu Modelarstwo. Znajdź pierwszy otwór, w który pręt wchodzi ręką, i wpisz jego luz w trybie zaawansowanym.",
@@ -105,7 +112,7 @@
   "haslo": "3D-printable vehicle and aircraft models, with parts and assembly instructions.",
   "opis": "Choose a model, size and printer to get printable parts, a shopping list and illustrated instructions. It works offline.",
   "mozliwosci": [
-   "Seven models of specific designs: SM42, EU07 and Ol49 locomotives, Syrena 105, Polski Fiat 126p, Sokół 600 and WFM M06",
+   "Seven glue-together kits based on original dimensions: SM42, EU07 and Ol49 locomotives, Syrena 105, Polski Fiat 126p, Sokół 600 and WFM M06",
    "Generic models: seven aircraft and four road vehicles, plus sketches in advanced mode",
    "Flying RC prototypes with motor selection, balancing and a flight difficulty rating",
    "Parts split to fit your print bed, and a clearance test piece",
@@ -113,7 +120,7 @@
   ],
   "podpisy": [
    "Ol49 steam locomotive",
-   "Syrena 105",
+   "Sokół 600",
    "High-wing RC aircraft, prototype"
   ],
   "instalacja": [
@@ -124,7 +131,8 @@
   "ograniczenia": [
    "**No model has been printed, flown or run on track yet.**",
    "The flying models use preliminary design calculations. Wing flutter and shell strength have not been analysed.",
-   "The locomotives are unpowered, and the Ol49 is for display only."
+   "The locomotives are unpowered, and the Ol49 is for display only.",
+   "The kits were measured from photos and drawings. Some widths and hidden sides are assumed, as each model’s description says."
   ],
   "kroki": [
    "Print the **Clearance gauge** from the Modelarstwo menu. Find the first hole that takes the rod by hand and enter its clearance in advanced mode.",
@@ -137,7 +145,7 @@
   "haslo": "Модели транспорта и самолётов для 3D-печати, с деталями и инструкцией по сборке.",
   "opis": "Выберите модель, размер и принтер и получите детали для печати, список покупок и инструкцию с рисунками. Работает без интернета.",
   "mozliwosci": [
-   "Семь моделей конкретных машин: локомотивы SM42, EU07 и Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 и WFM M06",
+   "Семь сборных моделей по размерам оригиналов: локомотивы SM42, EU07 и Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 и WFM M06",
    "Обобщённые модели: семь самолётов и четыре автомобиля, а также эскизы в расширенном режиме",
    "Летающие RC-прототипы с подбором мотора, балансировкой и оценкой сложности полёта",
    "Разделение на детали под размер стола принтера и образец для проверки зазора",
@@ -145,7 +153,7 @@
   ],
   "podpisy": [
    "Паровоз Ol49",
-   "Syrena 105",
+   "Sokół 600",
    "RC-высокоплан, прототип"
   ],
   "instalacja": [
@@ -156,7 +164,8 @@
   "ograniczenia": [
    "**Ни одна модель ещё не напечатана, не облётана и не поставлена на рельсы.**",
    "Летающие модели рассчитаны методами эскизного проектирования. Флаттер крыла и прочность оболочки не исследованы.",
-   "Локомотивы без привода, а Ol49 — только стендовая модель."
+   "Локомотивы без привода, а Ol49 — только стендовая модель.",
+   "Формы сборных моделей сняты с фотографий и чертежей. Часть ширин и невидимых сторон принята условно, об этом сказано в описании каждой модели."
   ],
   "kroki": [
    "Напечатайте **Калибр зазора** из меню Modelarstwo. Найдите первое отверстие, в которое стержень входит рукой, и введите его зазор в расширенном режиме.",

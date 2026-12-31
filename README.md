@@ -16,7 +16,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki</a></strong> 3.4 · do prób<br>Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong> 3.4 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo</a></strong> 5.2 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy</a></strong> 3.0 · do prób<br>Składane statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.</td>

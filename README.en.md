@@ -16,7 +16,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.en.md">Uszczelki</a></strong> 3.4 · for testing<br>3D-printable TPU seals and suction cups, matched to your measurements.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 3.4 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.en.md">Modelarstwo</a></strong> 5.2 · for testing<br>3D-printable vehicle and aircraft models, with parts and assembly instructions.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.en.md">Statywy</a></strong> 3.0 · for testing<br>Folding tripods, phone holders, booms and microphone housings for 3D printing.</td>
