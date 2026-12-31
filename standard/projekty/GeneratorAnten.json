@@ -2,12 +2,12 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "9.0",
+ "wersja": "9.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-9.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-9.1.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
@@ -97,6 +97,7 @@
    "Wzory ze źródłami, dobór wymiarów i symulacja parametrów",
    "Uchwyty na nośnik i maszt, złącza, puszki i osłony",
    "Trzy stopnie wytrzymałości i trzy style wzmocnienia części, mocne izolatory do anten z drutu",
+   "Terenowa puszka z uszczelką TPU do dipola i Delta Loop na linkach",
    "Rysunki złożeniowe i arkusz „Drukuj i kup”",
    "Eksport STL, 3MF, STEP, PDF, SVG i CSV"
   ],
@@ -132,6 +133,7 @@
    "Formulas with sources, sizing and performance simulation",
    "Boom and mast mounts, connectors, junction boxes and covers",
    "Three strength levels and three reinforcement styles for the parts, strong insulators for wire antennas",
+   "Rugged feed box with a TPU gasket for wire dipoles and Delta Loops",
    "Assembly drawings and a “Print and buy” sheet",
    "STL, 3MF, STEP, PDF, SVG and CSV export"
   ],
@@ -167,6 +169,7 @@
    "Формулы с источниками, подбор размеров и моделирование параметров",
    "Крепления к траверсе и мачте, разъёмы, коробки и кожухи",
    "Три уровня прочности и три способа усиления деталей, прочные изоляторы для проволочных антенн",
+   "Полевая коробка питания с прокладкой из TPU для проволочного диполя и Delta Loop",
    "Сборочные чертежи и лист «Печать и покупка»",
    "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV"
   ],
