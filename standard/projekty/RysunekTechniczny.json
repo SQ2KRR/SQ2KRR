@@ -2,12 +2,12 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "2.1",
+ "wersja": "2.2",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-2.1.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-2.2.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
@@ -53,6 +53,7 @@
    "drawing",
    "dimensions",
    "ISO",
+   "ASME",
    "poster",
    "rysunek techniczny"
   ]
@@ -66,7 +67,7 @@
  "obrazy": [
   "docs/gallery-v1/knob-workshop-final.jpg",
   "docs/gallery-v1/knob-leonardo-calligraphy.jpg",
-  "docs/gallery-v1/excavator-poster-blue.jpg"
+  "docs/gallery-v2/style-plakatu.jpg"
  ],
  "dokumenty": [
   [
@@ -77,9 +78,9 @@
   ],
   [
    "docs/GALLERY.md",
-   "Galeria 18 przykładów",
-   "Gallery of 18 examples",
-   "Галерея: 18 примеров"
+   "Galeria 20 przykładów",
+   "Gallery of 20 examples",
+   "Галерея: 20 примеров"
   ],
   [
    "docs/PLAN_WYMIAROWANIA.md",
@@ -104,17 +105,17 @@
   "haslo": "Od modelu 3D do edytowalnego rysunku technicznego.",
   "opis": "Zaznaczasz bryłę, wybierasz styl, a dodatek proponuje rzuty, przekroje i wymiary. Rysunek dalej poprawiasz w TechDraw. Działa bez internetu. Dawniej TechDraw Studio.",
   "mozliwosci": [
-   "Automatyczne rzuty, przekroje, izometria i wymiary; rzutowanie europejskie albo amerykańskie",
-   "Milimetry na A4 i A3 albo cale na ANSI A i ANSI B",
-   "Opisy otworów, gwintów, rowków wpustowych i moletowania",
-   "Osiem stylów: ISO, warsztatowy, Lwów 1931, GOST, Leonardo, Edison, Tesla i plakat",
+   "Automatyczne rzuty, przekroje, izometria i wymiary",
+   "Rysunek dla Europy (ISO, milimetry, A4 i A3) albo dla USA (ASME Y14.5, cale, ANSI A i ANSI B) jednym kliknięciem",
+   "Opisy otworów, gwintów metrycznych i calowych, rowków wpustowych i moletu; duże modele z moletem upraszczają się same",
+   "Osiem stylów: ISO, warsztatowy, Lwów 1931, GOST, Leonardo, Edison, Tesla i plakat z 15 gotowymi wyglądami",
    "Tabliczki rysunkowe i stała numeracja",
    "Eksport SVG, PDF i PNG 300 dpi"
   ],
   "podpisy": [
    "Styl warsztatowy",
    "Styl Leonardo",
-   "Plakat techniczny"
+   "Style plakatu"
   ],
   "instalacja": [
    "Zamknij FreeCAD i przenieś poprzednią wersję poza katalog `Mod`.",
@@ -123,7 +124,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 2.1 sprawdzono w FreeCAD 26.3 pod Linuksem, na dziewiętnastu częściach wzorcowych w obu rzutowaniach. Klasę tolerancji gwintu podajesz sam. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 2.2 sprawdzono w FreeCAD 26.3 pod Linuksem, na dziewiętnastu częściach wzorcowych w obu rzutowaniach. Klasę tolerancji gwintu podajesz sam. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -139,17 +140,17 @@
   "haslo": "From a 3D model to an editable engineering drawing.",
   "opis": "Select a solid and a style, and the add-on proposes views, sections and dimensions. You can then refine the drawing in TechDraw. It works offline. Formerly TechDraw Studio.",
   "mozliwosci": [
-   "Automatic views, sections, isometric view and dimensions; first-angle or third-angle projection",
-   "Millimetres on A4 and A3, or inches on ANSI A and ANSI B",
-   "Callouts for holes, threads, keyways and knurling",
-   "Eight styles: ISO, workshop, Lwów 1931, GOST, Leonardo, Edison, Tesla and poster",
+   "Automatic views, sections, isometric view and dimensions",
+   "One click for a European drawing (ISO, millimetres, A4 and A3) or a US drawing (ASME Y14.5, inches, ANSI A and ANSI B)",
+   "Callouts for holes, metric and inch threads, keyways and knurls; large knurled models are simplified automatically",
+   "Eight styles: ISO, workshop, Lwów 1931, GOST, Leonardo, Edison, Tesla and a poster with 15 ready-made looks",
    "Title blocks and persistent drawing numbers",
    "SVG, PDF and 300 dpi PNG export"
   ],
   "podpisy": [
    "Workshop style",
    "Leonardo style",
-   "Technical poster"
+   "Poster styles"
   ],
   "instalacja": [
    "Close FreeCAD and move any previous version out of the `Mod` folder.",
@@ -158,7 +159,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 2.1 was checked in FreeCAD 26.3 on Linux, on nineteen reference parts in both projections. You add the thread tolerance class yourself. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 2.2 was checked in FreeCAD 26.3 on Linux, on nineteen reference parts in both projections. You add the thread tolerance class yourself. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -174,17 +175,17 @@
   "haslo": "От 3D-модели к редактируемому чертежу.",
   "opis": "Выделите тело и выберите стиль, а дополнение предложит виды, разрезы и размеры. Затем чертёж можно доработать в TechDraw. Работает без интернета. Прежнее название — TechDraw Studio.",
   "mozliwosci": [
-   "Автоматические виды, разрезы, изометрия и размеры; европейская или американская проекция",
-   "Миллиметры на A4 и A3 или дюймы на ANSI A и ANSI B",
-   "Обозначения отверстий, резьб, шпоночных пазов и накатки",
-   "Восемь стилей: ISO, цеховой, Львов 1931, ГОСТ, Леонардо, Эдисон, Тесла и плакат",
+   "Автоматические виды, разрезы, изометрия и размеры",
+   "Одним нажатием чертёж для Европы (ISO, миллиметры, A4 и A3) или для США (ASME Y14.5, дюймы, ANSI A и ANSI B)",
+   "Обозначения отверстий, метрических и дюймовых резьб, шпоночных пазов и накатки; большие модели с накаткой упрощаются сами",
+   "Восемь стилей: ISO, цеховой, Львов 1931, ГОСТ, Леонардо, Эдисон, Тесла и плакат с 15 готовыми видами",
    "Основные надписи и постоянная нумерация",
    "Экспорт в SVG, PDF и PNG 300 dpi"
   ],
   "podpisy": [
    "Цеховой стиль",
    "Стиль Леонардо",
-   "Технический плакат"
+   "Стили плаката"
   ],
   "instalacja": [
    "Закройте FreeCAD и переместите прежнюю версию за пределы каталога `Mod`.",
@@ -193,7 +194,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 2.1 проверена в FreeCAD 26.3 под Linux на девятнадцати эталонных деталях в обеих проекциях. Класс точности резьбы укажите сами. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 2.2 проверена в FreeCAD 26.3 под Linux на девятнадцати эталонных деталях в обеих проекциях. Класс точности резьбы укажите сами. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [
