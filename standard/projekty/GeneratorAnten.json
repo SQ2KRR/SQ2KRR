@@ -2,18 +2,18 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "7.3",
+ "wersja": "7.4",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.3.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-7.4.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
   "ikona": "ikony/qfh.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "pakiety": [
    "numpy"
   ],

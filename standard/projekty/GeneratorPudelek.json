@@ -2,18 +2,18 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "3.3",
+ "wersja": "3.4",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.3.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-3.4.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
   "ikona": "zasoby/ikony/obudowa.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "pakiety": [
    "numpy"
   ],

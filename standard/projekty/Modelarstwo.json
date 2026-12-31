@@ -2,18 +2,18 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "3.3",
+ "wersja": "3.4",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-3.3.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-3.4.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
   "ikona": "modelarstwo/zasoby/modelarstwo.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
