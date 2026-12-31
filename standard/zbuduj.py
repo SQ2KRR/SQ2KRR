@@ -67,8 +67,8 @@ def wczytaj_projekty():
 
 
 def nazwa_na_stronie(projekt, jezyk):
-    """Polska nazwa zostaje, a w innych językach dostaje w nawiasie wyjaśnienie."""
-    dopisek = projekt[jezyk].get('dopisek')
+    """Polska nazwa z wyjaśnieniem w nawiasie. Na polskiej stronie jest angielskie, bo ona otwiera się każdemu jako pierwsza."""
+    dopisek = projekt[jezyk].get('dopisek') or projekt['en'].get('dopisek')
     return f"{projekt['nazwa']} ({dopisek})" if dopisek else projekt['nazwa']
 
 
