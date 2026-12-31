@@ -2,12 +2,12 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "9.1",
+ "wersja": "12.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-9.1.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-12.0.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
@@ -59,6 +59,12 @@
    "Как собрать базовую станцию RTK (на польском)"
   ],
   [
+   "QFHStudio/docs/RTK_TEREN.md",
+   "QFH RTK i Teren: składanie",
+   "RTK and Teren QFH: assembly (Polish)",
+   "QFH RTK и Teren: сборка (на польском)"
+  ],
+  [
    "QFHStudio/docs/INSTRUKCJA.pdf",
    "Instrukcja PDF",
    "User guide, PDF (Polish)",
@@ -98,6 +104,7 @@
    "Uchwyty na nośnik i maszt, złącza, puszki i osłony",
    "Trzy stopnie wytrzymałości i trzy style wzmocnienia części, mocne izolatory do anten z drutu",
    "Terenowa puszka z uszczelką TPU do dipola i Delta Loop na linkach",
+   "QFH RTK z wymiarów z suwmiarki: cztery połączenia szkieletu z talerzem, komora z uszczelką TPU, projekt w pliku JSON",
    "Rysunki złożeniowe i arkusz „Drukuj i kup”",
    "Eksport STL, 3MF, STEP, PDF, SVG i CSV"
   ],
@@ -115,6 +122,7 @@
    "Wyniki RF pochodzą z modelu obliczeniowego. Parametry gotowej anteny trzeba zmierzyć.",
    "Wytrzymałość części i izolatorów jest obliczona. Przed zawieszeniem anteny obciąż je na ziemi.",
    "Prototyp QFH uzyskał RTK FIX, ale jego zysku i charakterystyki nie zmierzono.",
+   "Modele QFH RTK i Teren z wydania 12.0 sprawdzono tylko w CAD. Nikt ich jeszcze nie wydrukował ani nie zmierzył.",
    "Folder `QFHStudio` zachowuje starą nazwę, żeby otwierały się wcześniejsze projekty."
   ],
   "kroki": [
@@ -134,6 +142,7 @@
    "Boom and mast mounts, connectors, junction boxes and covers",
    "Three strength levels and three reinforcement styles for the parts, strong insulators for wire antennas",
    "Rugged feed box with a TPU gasket for wire dipoles and Delta Loops",
+   "RTK QFH from caliper dimensions: four frame-to-plate joints, a chamber with a TPU gasket, the design saved as a JSON file",
    "Assembly drawings and a “Print and buy” sheet",
    "STL, 3MF, STEP, PDF, SVG and CSV export"
   ],
@@ -151,6 +160,7 @@
    "RF results come from a computational model. A finished antenna must be measured.",
    "The strength of the parts and insulators is calculated. Load them on the ground before hanging the antenna.",
    "The QFH prototype reached RTK FIX, but its gain and radiation pattern have not been measured.",
+   "The RTK and Teren QFH models of release 12.0 have been checked in CAD only. Nobody has printed or measured them yet.",
    "The `QFHStudio` folder keeps its old name so that earlier projects still open."
   ],
   "kroki": [
@@ -170,6 +180,7 @@
    "Крепления к траверсе и мачте, разъёмы, коробки и кожухи",
    "Три уровня прочности и три способа усиления деталей, прочные изоляторы для проволочных антенн",
    "Полевая коробка питания с прокладкой из TPU для проволочного диполя и Delta Loop",
+   "QFH RTK по размерам со штангенциркуля: четыре соединения каркаса с тарелкой, камера с уплотнением TPU, проект в файле JSON",
    "Сборочные чертежи и лист «Печать и покупка»",
    "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV"
   ],
@@ -187,6 +198,7 @@
    "Радиочастотные параметры получены расчётом. Готовую антенну нужно измерить.",
    "Прочность деталей и изоляторов рассчитана. Перед подвесом антенны нагрузите их на земле.",
    "Прототип QFH получил RTK FIX, но его усиление и диаграмма направленности не измерены.",
+   "Модели QFH RTK и Teren выпуска 12.0 проверены только в CAD. Их ещё никто не печатал и не измерял.",
    "Папка `QFHStudio` сохраняет старое имя, чтобы открывались прежние проекты."
   ],
   "kroki": [
