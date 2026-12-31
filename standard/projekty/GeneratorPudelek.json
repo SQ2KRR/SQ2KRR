@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "4.0",
+ "wersja": "5.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-4.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-5.0.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -66,6 +66,12 @@
    "Инструкция (на польском)"
   ],
   [
+   "GeneratorPudelek/dokumentacja/SZUFLADY.md",
+   "Obudowa z szufladami",
+   "Enclosure with drawers (Polish)",
+   "Корпус с ящиками (на польском)"
+  ],
+  [
    "GeneratorPudelek/dokumentacja/OGRANICZENIA.md",
    "Ograniczenia",
    "Limitations (Polish)",
@@ -100,7 +106,7 @@
   "haslo": "Obudowy elektroniki do druku 3D, zaprojektowane wokół Twoich płytek.",
   "opis": "Wybierasz podzespoły, a dodatek buduje obudowę z mocowaniami, otworami i uszczelkami. Działa bez internetu. Dawniej Enclosure Studio.",
   "mozliwosci": [
-   "Pudełka oraz obudowy rurowe z szufladą i dekielkami",
+   "Pudełka, rury z dekielkami i obudowy z szufladami w środku: do 10 pięter płytek za jedną pokrywą",
    "Biblioteka 198 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
    "Mocowania, złącza, uszczelki TPU, napisy, wzory powierzchni i żebra jak w radiatorze",
    "Komory na ogniwa 18650, 26650 i AA/NiMH",
@@ -118,7 +124,7 @@
   ],
   "ograniczenia": [
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
-   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 4.0 nie drukowano; nowe dekielki i komory baterii też wymagają próby."
+   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 5.0 nie drukowano; szuflady, dekielki i komory baterii też wymagają próby."
   ],
   "kroki": [
    "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
@@ -133,7 +139,7 @@
   "haslo": "3D-printable electronics enclosures, designed around your boards.",
   "opis": "Choose your components and the add-on builds an enclosure with mounts, openings and seals. It works offline. Formerly Enclosure Studio.",
   "mozliwosci": [
-   "Boxes, and tubular enclosures with a sliding tray and end caps",
+   "Boxes, tubes with end caps, and enclosures with drawers inside: up to 10 floors of boards behind one lid",
    "A library of 198 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
    "Mounts, connectors, TPU seals, lettering, surface patterns and heat-sink style fins",
    "Compartments for 18650, 26650 and AA/NiMH cells",
@@ -151,7 +157,7 @@
   ],
   "ograniczenia": [
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
-   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 4.0 has not been test-printed; the new caps and battery compartments also need test prints."
+   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 5.0 has not been test-printed; the drawers, caps and battery compartments also need test prints."
   ],
   "kroki": [
    "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
@@ -166,7 +172,7 @@
   "haslo": "Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.",
   "opis": "Выберите компоненты, и дополнение построит корпус с креплениями, отверстиями и уплотнениями. Работает без интернета. Прежнее название — Enclosure Studio.",
   "mozliwosci": [
-   "Коробки и трубчатые корпуса с выдвижным шасси и крышками",
+   "Коробки, трубы с крышками и корпуса с ящиками внутри: до 10 этажей плат за одной крышкой",
    "Библиотека из 198 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
    "Крепления, разъёмы, уплотнения из TPU, надписи, рельефы и рёбра как у радиатора",
    "Отсеки для элементов 18650, 26650 и AA/NiMH",
@@ -184,7 +190,7 @@
   ],
   "ograniczenia": [
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
-   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 4.0 ещё не печатали; новые крышки и батарейные отсеки тоже требуют пробной печати."
+   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 5.0 ещё не печатали; ящики, крышки и батарейные отсеки тоже требуют пробной печати."
   ],
   "kroki": [
    "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
