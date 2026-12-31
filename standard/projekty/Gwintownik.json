@@ -2,18 +2,18 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "0.9",
+ "wersja": "1.0",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 26.3",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-0.9.zip",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-1.0.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ThreadStudioWorkbench",
   "ikona": "thread.svg",
   "freecad": "26.3.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [

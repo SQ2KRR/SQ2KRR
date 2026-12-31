@@ -15,16 +15,16 @@
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md">Generator Anten</a></strong> 7.3 · для испытаний<br>Проектирование антенн: размеры, моделирование и детали для 3D-печати.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md">Uszczelki</a></strong> 3.3 · для испытаний<br>Уплотнения и присоски из TPU для 3D-печати, подобранные по вашим замерам.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.ru.md">Uszczelki</a></strong> 3.4 · для испытаний<br>Уплотнения и присоски из TPU для 3D-печати, подобранные по вашим замерам.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.ru.md"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo/blob/main/README.ru.md">Modelarstwo</a></strong> 3.3 · для испытаний<br>Модели транспорта и самолётов для 3D-печати, с деталями и инструкцией по сборке.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy/blob/main/README.ru.md">Statywy</a></strong> 3.0 · для испытаний<br>Складные штативы, держатели телефона, штанги и корпуса микрофонов под 3D-печать.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 0.9 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.ru.md">Gwintownik</a></strong> 1.0 · в разработке<br>Параметрические резьбы в FreeCAD, в том числе для 3D-печати.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny</a></strong> 1.5 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni</a></strong> 1.5 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny</a></strong> 1.6 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni</a></strong> 1.6 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
 </tr>
 </table>
 
