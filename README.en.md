@@ -48,7 +48,9 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 
 ## TRAWIATOR RTK
 
-A GNSS RTK base station with a printed enclosure and QFH antenna. It brings Generator Pudełek, Generator Anten and Uszczelki together in one project. Prototype, sealing not yet tested.
+TRAWIATOR RTK brings three FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy) and a receiver enclosure (Generator Pudełek). The base station and rover are prototypes; sealing remains to be tested.
+
+<p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="RTK rover with QFH antenna, tripod and enclosure – presentation view"></p>
 
 <p align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="RTK base station taken apart, prototype"></a></p>
 

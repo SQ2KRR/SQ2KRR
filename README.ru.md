@@ -48,7 +48,9 @@
 
 ## TRAWIATOR RTK
 
-Базовая станция GNSS RTK с напечатанным корпусом и антенной QFH. Она объединяет Generator Pudełek, Generator Anten и Uszczelki в одном проекте. Прототип, герметичность ещё не проверена.
+TRAWIATOR RTK — практический пример совместной работы трёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy) и корпус приёмника (Generator Pudełek). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.
+
+<p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид"></p>
 
 <p align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="Базовая станция RTK в разобранном виде, прототип"></a></p>
 

@@ -48,7 +48,9 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 
 ## TRAWIATOR RTK
 
-Stacja bazowa GNSS RTK z wydrukowaną obudową i anteną QFH. Łączy Generator Pudełek, Generator Anten i Uszczelki w jednym projekcie. Prototyp, przed próbami szczelności.
+TRAWIATOR RTK – praktyczny przykład współpracy trzech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy) i obudowa odbiornika (Generator Pudełek). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.
+
+<p align="center"><img src="grafiki/trawiator_ea_qfh_statyw.webp" width="100%" alt="Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny"></p>
 
 <p align="center"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md"><img src="grafiki/stacja_bazowa.webp" width="100%" alt="Stacja bazowa RTK rozłożona na części, prototyp"></a></p>
 

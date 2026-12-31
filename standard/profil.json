@@ -12,9 +12,10 @@
   "ai": "Przy tworzeniu kodu, ilustracji i obróbce wybranych zdjęć korzystam z narzędzi AI. Wyniki prób i pomiarów opisuję osobno w projektach.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "Stacja bazowa GNSS RTK z wydrukowaną obudową i anteną QFH. Łączy Generator Pudełek, Generator Anten i Uszczelki w jednym projekcie. Prototyp, przed próbami szczelności.",
+   "opis": "TRAWIATOR RTK – praktyczny przykład współpracy trzech dodatków do FreeCADa: antena QFH w osłonie (Generator Anten), składany statyw z podeszwami z TPU (Statywy) i obudowa odbiornika (Generator Pudełek). Stacja bazowa i odbiornik są prototypami; szczelność wymaga prób.",
    "odnosnik": "Galeria montażu",
-   "podpis": "Stacja bazowa RTK rozłożona na części, prototyp"
+   "podpis": "Stacja bazowa RTK rozłożona na części, prototyp",
+   "podpis_ea": "Odbiornik RTK z anteną QFH, statywem i obudową – widok prezentacyjny"
   }
  },
  "en": {
@@ -30,9 +31,10 @@
   "ai": "I use AI tools for coding, illustrations and editing selected photos. Test and measurement results are described separately in each project.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "A GNSS RTK base station with a printed enclosure and QFH antenna. It brings Generator Pudełek, Generator Anten and Uszczelki together in one project. Prototype, sealing not yet tested.",
+   "opis": "TRAWIATOR RTK brings three FreeCAD add-ons together in a practical project: a QFH antenna with radome (Generator Anten), a folding tripod with TPU feet (Statywy) and a receiver enclosure (Generator Pudełek). The base station and rover are prototypes; sealing remains to be tested.",
    "odnosnik": "Build gallery (Polish)",
-   "podpis": "RTK base station taken apart, prototype"
+   "podpis": "RTK base station taken apart, prototype",
+   "podpis_ea": "RTK rover with QFH antenna, tripod and enclosure – presentation view"
   }
  },
  "ru": {
@@ -48,9 +50,10 @@
   "ai": "При создании кода, иллюстраций и обработке отдельных фотографий я использую инструменты ИИ. Результаты испытаний и измерений описаны отдельно в каждом проекте.",
   "wspolny": {
    "tytul": "TRAWIATOR RTK",
-   "opis": "Базовая станция GNSS RTK с напечатанным корпусом и антенной QFH. Она объединяет Generator Pudełek, Generator Anten и Uszczelki в одном проекте. Прототип, герметичность ещё не проверена.",
+   "opis": "TRAWIATOR RTK — практический пример совместной работы трёх дополнений FreeCAD: антенна QFH в кожухе (Generator Anten), складной штатив с подошвами из TPU (Statywy) и корпус приёмника (Generator Pudełek). Базовая станция и приёмник — прототипы; герметичность ещё предстоит проверить.",
    "odnosnik": "Галерея сборки (на польском)",
-   "podpis": "Базовая станция RTK в разобранном виде, прототип"
+   "podpis": "Базовая станция RTK в разобранном виде, прототип",
+   "podpis_ea": "Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид"
   }
  }
 }
