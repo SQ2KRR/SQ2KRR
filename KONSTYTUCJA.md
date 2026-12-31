@@ -45,7 +45,7 @@ Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad n
 6. Wybór jest wspólny dla wszystkich dodatków SQ2KRR. Po zmianie program proponuje ponowne uruchomienie FreeCAD, bo dopiero wtedy cały interfejs, razem z menu i opisami właściwości, jest w nowym języku. Nie zostawiamy interfejsu w dwóch językach naraz.
 7. Tłumaczymy tylko to, co widać. Nazwy opcji i właściwości zapisane w projekcie zostają po polsku, żeby plik otwierał się tak samo w każdym języku.
 8. Każdy nowy tekst na ekranie dostaje od razu tłumaczenie angielskie i rosyjskie. Przed wydaniem uruchom `standard/brakujace_tlumaczenia.py <folder dodatku>`: ma nie zgłosić braków.
-9. Dodatki do FreeCAD korzystają ze wspólnego modułu `standard/jezyk_wzor.py`. Zmieniasz go tutaj i kopiujesz do dodatków poleceniem `python3 standard/skopiuj_jezyk.py`. Zdania leżą w `jezyki/en.json` i `jezyki/ru.json`.
+9. Dodatki do FreeCAD korzystają ze wspólnego modułu `standard/jezyk_wzor.py`. Zmieniasz go tutaj i kopiujesz do dodatków poleceniem `python3 standard/skopiuj_wspolne.py`. Zdania leżą w `jezyki/en.json` i `jezyki/ru.json`.
 
 ## 6. Strona projektu
 
@@ -86,6 +86,20 @@ Historia zmian jest w `CHANGELOG.md`, a szczegóły w `OPIS_SZCZEGOLOWY.md`, w f
 2. Obok funkcji zaawansowanych jest tryb prosty.
 3. Program działa bez internetu, konta i telemetrii, jeśli łączność nie jest jego zadaniem.
 4. Błąd mówi, co poprawić.
+
+### Okno dodatku do FreeCAD
+
+Każdy dodatek wygląda i zachowuje się tak samo. Dotyczy to nowych dodatków i każdego, który poprawiamy.
+
+1. **Pełna wysokość.** Panel otwiera się po prawej, na zakładce obok „Zadań”, na całą wysokość okna. Nigdy nie kuli się w rogu.
+2. **Panel słucha użytkownika.** Szerokość jest zapamiętana i wspólna dla dodatków. Panel odpięty albo przeniesiony zostaje na swoim miejscu. Po wyjściu ze szkicu panel wraca na wierzch.
+3. **Jeden nagłówek:** ikona, nazwa i krótki opis, a po prawej zawsze w tej kolejności „?” (podpowiedzi), „◐” (wygląd), flaga (język), „☰” (reszta poleceń).
+4. **Jeden wybór wyglądu:** Auto (jak FreeCAD), Jasny, Ciemny, Wysoki kontrast. Działa od razu, bez ponownego uruchamiania, we wszystkich dodatkach naraz.
+5. **Żadnych własnych kolorów pól, list i przycisków.** Biorą się ze wspólnego modułu. Dodatek ma tylko swój kolor akcentu i styl elementów, których nie ma nikt inny. Rysunki w panelu też pytają o kolory funkcję `barwy()`.
+6. **Jeden główny przycisk** w kolorze akcentu, zawsze widoczny na dole. Reszta przycisków jest spokojna.
+7. Wspólny moduł to `standard/wyglad_wzor.py`. Zmieniasz go tutaj i kopiujesz poleceniem `python3 standard/skopiuj_wspolne.py`. Kopii w dodatkach nie poprawia się ręcznie.
+8. Przed wydaniem obejrzyj panel w prawdziwym oknie FreeCAD, w motywie jasnym i ciemnym, razem z rozwiniętą listą i nieaktywnym polem.
+9. Długa praca pokazuje postęp i daje się przerwać. Limit wielkości modelu sprawdzamy na prawdziwym projekcie, a nie na pojedynczej kostce.
 
 ## 9. Zanim coś wydrukujesz
 

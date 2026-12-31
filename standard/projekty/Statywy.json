@@ -2,18 +2,18 @@
  "nazwa": "Statywy",
  "kolejnosc": 5,
  "dziedzina": "freecad",
- "wersja": "3.0",
+ "wersja": "3.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-3.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-3.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "StatywyWorkbench",
   "ikona": "ikony/statywy.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
@@ -77,7 +77,7 @@
    "Model CAD: uchwyt telefonu z przekładnią, wersja 1.7"
   ],
   "instalacja": [
-   "Pobierz `Statywy-3.0.zip` i rozpakuj go. W środku jest folder `Statywy`.",
+   "Pobierz `Statywy-3.1.zip` i rozpakuj go. W środku jest folder `Statywy`.",
    "Usuń cały stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
   ],
@@ -110,7 +110,7 @@
    "CAD model: geared phone holder, version 1.7"
   ],
   "instalacja": [
-   "Download `Statywy-3.0.zip` and extract it. It contains the `Statywy` folder.",
+   "Download `Statywy-3.1.zip` and extract it. It contains the `Statywy` folder.",
    "Delete the whole old `Statywy` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **Statywy** workbench."
   ],
@@ -143,7 +143,7 @@
    "CAD-модель: держатель телефона с передачей, версия 1.7"
   ],
   "instalacja": [
-   "Скачайте `Statywy-3.0.zip` и распакуйте его. Внутри находится папка `Statywy`.",
+   "Скачайте `Statywy-3.1.zip` и распакуйте его. Внутри находится папка `Statywy`.",
    "Удалите всю старую папку `Statywy` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **Statywy**."
   ],

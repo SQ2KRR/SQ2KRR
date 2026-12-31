@@ -2,18 +2,18 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "1.6",
+ "wersja": "1.7",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.6.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-1.7.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "pakiety": [
    "numpy"
   ],
@@ -116,7 +116,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 1.6 sprawdzono w FreeCAD 26.3 pod Linuksem, po polsku, angielsku i rosyjsku. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 1.7 sprawdzono w FreeCAD 26.3 pod Linuksem, po polsku, angielsku i rosyjsku. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -148,7 +148,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 1.6 was checked in FreeCAD 26.3 on Linux, in English, Polish and Russian. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 1.7 was checked in FreeCAD 26.3 on Linux, in English, Polish and Russian. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -180,7 +180,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 1.6 проверена в FreeCAD 26.3 под Linux на русском, английском и польском языках. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 1.7 проверена в FreeCAD 26.3 под Linux на русском, английском и польском языках. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [

@@ -2,18 +2,18 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "1.6",
+ "wersja": "1.7",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.6.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.7.zip",
  "dodatek": {
   "folder": "freecad/SurfaceStudio",
   "klasa": "SurfaceStudioWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "jezyk": "Interface in English, Polish and Russian; partly in 13 other languages.",
   "licencje": [
    [
