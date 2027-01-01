@@ -398,6 +398,10 @@ def _kamera(widok, kierunek, gabaryt, proporcje):
 
 def _schowaj_kostke(widok):
     """Kostka nawigacyjna trafiłaby na każdy rysunek. Chowamy ją tylko w tymczasowym widoku, bez zmiany ustawień FreeCAD."""
+    import FreeCAD
+    # W FreeCAD 1.1 getViewer() psuje licznik odwołań widoku i zamknięcie tymczasowego dokumentu zamyka cały program.
+    if int(FreeCAD.Version()[0]) < 26:
+        return
     try:
         widok.getViewer().setEnabledNaviCube(False)
     except AttributeError:
