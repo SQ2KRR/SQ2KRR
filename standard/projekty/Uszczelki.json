@@ -2,18 +2,18 @@
  "nazwa": "Uszczelki",
  "kolejnosc": 3,
  "dziedzina": "freecad",
- "wersja": "3.6",
+ "wersja": "3.7",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.6.zip",
+ "pobierz": "https://github.com/SQ2KRR/Uszczelki/raw/main/wydania/Uszczelki-3.7.zip",
  "dodatek": {
   "folder": "",
   "klasa": "UszczelkiWorkbench",
   "ikona": "ikony/uszczelki.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
@@ -28,6 +28,7 @@
    "TPU",
    "3D printing",
    "suction cup",
+   "cable gland",
    "uszczelka"
   ]
  },
@@ -85,7 +86,7 @@
   "opis": "Wpisujesz wymiary z suwmiarki, a dodatek dobiera uszczelkę, rowek i ustawienia druku. Działa bez internetu, po polsku, angielsku i rosyjsku.",
   "mozliwosci": [
    "Dobór z pomiarów: O-ringi, czapki, pokrywy, wałki, przewody, krawędzie blachy, rurki i przyssawki",
-   "26 przekrojów, uszczelki płaskie, przepusty, zaślepki, kapturki, korki, V-ringi, membrany i mieszki",
+   "26 przekrojów, uszczelki płaskie, przepusty, zaślepki, kapturki, V-ringi, membrany, mieszki i korki, także z gwintem w miejsce dławika",
    "Przyssawki z uchem, uchwytem na wężyk lub przyłączem podciśnienia; do chwytaka mocujesz je pierścieniem E albo segerem",
    "Mechanizm napinający przyssawkę z pokrętłem do regulacji skoku; pięć rączek i oś ze śruby, pręta albo gwoździa 3, 4 lub 5 mm",
    "Panel mówi, czy wydruk obejdzie się bez podpór; rowki i obliczenia zgniotu, wypełnienia oraz rozciągnięcia",
@@ -119,7 +120,7 @@
   "opis": "Enter your caliper readings and the add-on selects the seal, groove and print settings. It works offline, in English, Polish and Russian.",
   "mozliwosci": [
    "Selection from measurements: O-rings, caps, covers, shafts, cables, sheet edges, tubes and suction cups",
-   "26 cross-sections, flat gaskets, grommets, plugs, tube caps, V-rings, diaphragms and bellows",
+   "26 cross-sections, flat gaskets, grommets, tube caps, V-rings, diaphragms, bellows and plugs, including threaded ones that replace a cable gland",
    "Suction cups with a pull loop, a hose holder or a vacuum port; an E-ring or circlip secures them in a gripper plate",
    "Lever tensioning mechanism for suction cups with a stroke-adjusting knob, five handles and a 3, 4 or 5 mm pin made from a screw, rod or nail",
    "The panel tells you whether a print needs supports; grooves and calculations of squeeze, groove fill and stretch",
@@ -153,7 +154,7 @@
   "opis": "Введите размеры, снятые штангенциркулем, а дополнение подберёт уплотнение, канавку и настройки печати. Работает без интернета, на русском, польском и английском.",
   "mozliwosci": [
    "Подбор по замерам: кольца O-ring, колпаки, крышки, валы, кабели, кромки листа, трубки и присоски",
-   "26 сечений, плоские прокладки, проходные втулки, заглушки, колпачки, V-образные кольца, мембраны и сильфоны",
+   "26 сечений, плоские прокладки, проходные втулки, колпачки, V-образные кольца, мембраны, сильфоны и заглушки, в том числе с резьбой вместо кабельного ввода",
    "Присоски с ушком, держателем шланга или вакуумным штуцером; в пластине захвата их фиксирует кольцо E или стопорное кольцо",
    "Рычажный механизм натяжения присоски с регулировкой хода, пять ручек и ось 3, 4 или 5 мм из винта, прутка или гвоздя",
    "Панель сообщает, нужны ли поддержки; канавки и расчёт сжатия, заполнения канавки и растяжения",
