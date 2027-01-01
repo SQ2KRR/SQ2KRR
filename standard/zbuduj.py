@@ -89,9 +89,11 @@ def galeria(projekt, tresc):
     zdjecia = ''.join(f'<td width="33%" align="center"><img src="{obraz}" alt="{podpis}"><br><sub>{podpis}</sub></td>\n'
                       for obraz, podpis in zip(projekt['obrazy'], tresc['podpisy']))
     tabela = f'<table>\n<tr>\n{zdjecia}</tr>\n</table>'
+    plansze = list(zip(projekt.get('nowe_plansze', []), tresc.get('podpisy_nowych_plansz', [])))
     if projekt.get('plansza'):
-        podpis = tresc['podpis_planszy']
-        tabela += (f'\n\n<p align="center"><img src="{projekt["plansza"]}" width="100%" alt="{podpis}"><br>'
+        plansze.append((projekt['plansza'], tresc['podpis_planszy']))
+    for obraz, podpis in plansze:
+        tabela += (f'\n\n<p align="center"><img src="{obraz}" width="100%" alt="{podpis}"><br>'
                    f'<sub>{podpis}</sub></p>')
     return tabela
 
