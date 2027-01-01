@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md">Generator Pudełek (Генератор корпусов)</a></strong> 6.0 · для испытаний<br>Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md">Generator Pudełek (Генератор корпусов)</a></strong> 7.0 · для испытаний<br>Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md">Generator Anten (Генератор антенн)</a></strong> 12.0 · для испытаний<br>Проектирование антенн: размеры, моделирование и детали для 3D-печати.</td>
 </tr>
 <tr>
