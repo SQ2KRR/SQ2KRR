@@ -55,6 +55,8 @@
   "grafiki/prototyp/montaz/04_obudowa_pokrywa_uszczelka.webp"
  ],
  "nowe_plansze": [
+  "grafiki/zrzut_plaska_zlozona.webp",
+  "grafiki/zrzut_plaska_rozlozona.webp",
   "grafiki/plaskie_z_akumulatorem.webp",
   "grafiki/plaska_rozstrzelona.webp"
  ],
@@ -162,6 +164,8 @@
    "Robisz radiostację? Naciśnij w panelu **Gotowe radiostacje** i kliknij obrazek. Resztę zmienisz na planszy."
   ],
   "podpisy_nowych_plansz": [
+   "Zrzut z programu: obudowa Płaska z akumulatorem DeWalt DCB182 w tylnym narożu. W tym samym miejscu zmienisz go na Parkside X20V",
+   "Zrzut z programu: ta sama obudowa w widoku rozłożonym, z akumulatorem DeWalt DCB182, komorą, skrzynką na złącza i szufladami na płytki",
    "Płaska obudowa z akumulatorem DeWalt albo Parkside w tylnym narożu, równo ze ściankami. Od lewej: Płaska (Parkside PAP 20 B3), Płaska terenowa (Parkside PAP 204 A1) i Płaski zasilacz (DeWalt DCB182). To modele z programu, jeszcze niewydrukowane",
    "Widok rozstrzelony: u góry wersja na Parkside, na dole na DeWalt. 1 – akumulator, 2 – komora akumulatora, 3 – kaseta ze stykami, 4 – profil, 5 – skrzynka tylna, 6 – radiator, 7 – panel tylny, 8 – szuflady na płytki, 9 – panel przedni, 10 – pałąk. Zielone ramki i pierścienie to uszczelki TPU. Modele z programu"
   ],
@@ -209,6 +213,8 @@
    "Building a radio? Press **Ready-made radios** in the panel and click a picture. You can change the rest on the layout."
   ],
   "podpisy_nowych_plansz": [
+   "Screenshot: the flat enclosure with a DeWalt DCB182 battery in the rear corner. You can switch it to Parkside X20V in the same place",
+   "Screenshot: the same enclosure in the exploded view, with the DeWalt DCB182 battery, its bay, the connector housing and the board drawers",
    "Flat enclosure with a DeWalt or Parkside battery in the rear corner, flush with the walls. From the left: flat radio (Parkside PAP 20 B3), flat field radio (Parkside PAP 204 A1) and flat power supply (DeWalt DCB182). These are models from the program, not printed yet",
    "Exploded view: Parkside version at the top, DeWalt version at the bottom. 1 – battery, 2 – battery bay, 3 – contact cassette, 4 – profile, 5 – rear housing, 6 – heatsink, 7 – rear panel, 8 – board drawers, 9 – front panel, 10 – carrying bail. The green frames and rings are TPU gaskets. Models from the program"
   ],
@@ -256,6 +262,8 @@
    "Делаете радиостанцию? Нажмите на панели **Готовые радиостанции** и щёлкните картинку. Остальное измените на схеме."
   ],
   "podpisy_nowych_plansz": [
+   "Снимок из программы: плоский корпус с аккумулятором DeWalt DCB182 в заднем углу. Там же его можно заменить на Parkside X20V",
+   "Снимок из программы: тот же корпус в разнесённом виде, с аккумулятором DeWalt DCB182, его отсеком, коробом для разъёмов и ящиками для плат",
    "Плоский корпус с аккумулятором DeWalt или Parkside в заднем углу, вровень со стенками. Слева направо: плоская радиостанция (Parkside PAP 20 B3), плоская полевая (Parkside PAP 204 A1) и плоский блок питания (DeWalt DCB182). Это модели из программы, ещё не напечатанные",
    "Разнесённый вид: сверху версия для Parkside, снизу для DeWalt. 1 – аккумулятор, 2 – отсек аккумулятора, 3 – кассета с контактами, 4 – профиль, 5 – задний короб, 6 – радиатор, 7 – задняя панель, 8 – ящики для плат, 9 – передняя панель, 10 – скоба для переноски. Зелёные рамки и кольца – прокладки из TPU. Модели из программы"
   ],
