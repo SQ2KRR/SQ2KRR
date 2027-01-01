@@ -19,7 +19,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo (Scale Models)</a></strong> 6.0 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy (Tripods and Mounts)</a></strong> 4.0 · do prób<br>Składane statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy (Tripods and Mounts)</a></strong> 4.2 · do prób<br>Statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik (Threads)</a></strong> 2.0 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
 </tr>
 <tr>
