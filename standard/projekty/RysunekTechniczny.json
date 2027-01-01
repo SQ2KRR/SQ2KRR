@@ -2,18 +2,18 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "2.5",
+ "wersja": "3.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-2.5.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-3.0.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "pakiety": [
    "numpy"
   ],
@@ -110,7 +110,8 @@
    "Opisy otworów, gwintów metrycznych i calowych, rowków wpustowych i moletu; duże modele z moletem upraszczają się same",
    "Osiem stylów: ISO, warsztatowy, Lwów 1931, GOST, Leonardo, Edison, Tesla i plakat z 15 gotowymi wyglądami",
    "Tabliczki rysunkowe i stała numeracja",
-   "Eksport SVG, PDF i PNG 300 dpi"
+   "Eksport SVG, PDF i PNG 300 dpi",
+   "Tryb prosty i zaawansowany oraz opis każdego ustawienia pod ręką, także przy wyłączonych dymkach"
   ],
   "podpisy": [
    "Styl warsztatowy",
@@ -145,7 +146,8 @@
    "Callouts for holes, metric and inch threads, keyways and knurls; large knurled models are simplified automatically",
    "Eight styles: ISO, workshop, Lwów 1931, GOST, Leonardo, Edison, Tesla and a poster with 15 ready-made looks",
    "Title blocks and persistent drawing numbers",
-   "SVG, PDF and 300 dpi PNG export"
+   "SVG, PDF and 300 dpi PNG export",
+   "Simple and advanced mode, and a description of every setting at hand, even with tooltips turned off"
   ],
   "podpisy": [
    "Workshop style",
@@ -180,7 +182,8 @@
    "Обозначения отверстий, метрических и дюймовых резьб, шпоночных пазов и накатки; большие модели с накаткой упрощаются сами",
    "Восемь стилей: ISO, цеховой, Львов 1931, ГОСТ, Леонардо, Эдисон, Тесла и плакат с 15 готовыми видами",
    "Основные надписи и постоянная нумерация",
-   "Экспорт в SVG, PDF и PNG 300 dpi"
+   "Экспорт в SVG, PDF и PNG 300 dpi",
+   "Простой и расширенный режим и описание каждого параметра под рукой, даже при отключённых подсказках"
   ],
   "podpisy": [
    "Цеховой стиль",

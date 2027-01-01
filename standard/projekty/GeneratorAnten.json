@@ -2,18 +2,18 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "12.0",
+ "wersja": "13.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-12.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-13.0.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
   "ikona": "ikony/qfh.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "pakiety": [
    "numpy"
   ],
@@ -106,7 +106,8 @@
    "Terenowa puszka z uszczelką TPU do dipola i Delta Loop na linkach",
    "QFH RTK z wymiarów z suwmiarki: cztery połączenia szkieletu z talerzem, komora z uszczelką TPU, projekt w pliku JSON",
    "Rysunki złożeniowe i arkusz „Drukuj i kup”",
-   "Eksport STL, 3MF, STEP, PDF, SVG i CSV"
+   "Eksport STL, 3MF, STEP, PDF, SVG i CSV",
+   "Tryb prosty i zaawansowany, opis każdego ustawienia oraz dokumentacja modelu: rysunek złożeniowy z numerami części, widok rozstrzelony i przekrój, do PDF albo HTML"
   ],
   "podpisy": [
    "Wydrukowana antena QFH z odbiornikiem RTK",
@@ -144,7 +145,8 @@
    "Rugged feed box with a TPU gasket for wire dipoles and Delta Loops",
    "RTK QFH from caliper dimensions: four frame-to-plate joints, a chamber with a TPU gasket, the design saved as a JSON file",
    "Assembly drawings and a “Print and buy” sheet",
-   "STL, 3MF, STEP, PDF, SVG and CSV export"
+   "STL, 3MF, STEP, PDF, SVG and CSV export",
+   "Simple and advanced mode, a description of every setting, and model documentation: an assembly drawing with numbered parts, an exploded view and a section, saved as PDF or HTML"
   ],
   "podpisy": [
    "Printed QFH antenna with an RTK receiver",
@@ -182,7 +184,8 @@
    "Полевая коробка питания с прокладкой из TPU для проволочного диполя и Delta Loop",
    "QFH RTK по размерам со штангенциркуля: четыре соединения каркаса с тарелкой, камера с уплотнением TPU, проект в файле JSON",
    "Сборочные чертежи и лист «Печать и покупка»",
-   "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV"
+   "Экспорт в STL, 3MF, STEP, PDF, SVG и CSV",
+   "Простой и расширенный режим, описание каждого параметра и документация модели: сборочный чертёж с номерами деталей, разнесённый вид и разрез, в PDF или HTML"
   ],
   "podpisy": [
    "Напечатанная антенна QFH с приёмником RTK",

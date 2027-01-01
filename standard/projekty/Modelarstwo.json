@@ -2,18 +2,18 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "5.4",
+ "wersja": "6.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-5.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-6.0.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
   "ikona": "modelarstwo/zasoby/modelarstwo.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
@@ -83,7 +83,8 @@
    "Modele ogólne: siedem samolotów i cztery samochody, a do tego szkice w trybie zaawansowanym",
    "Prototypy latające RC z doborem napędu, wyważeniem i oceną trudności lotu",
    "Podział na części dopasowany do stołu drukarki oraz próbnik luzu",
-   "Zmiana wymiarów bez utraty własnych przeróbek"
+   "Zmiana wymiarów bez utraty własnych przeróbek",
+   "Tryb prosty i zaawansowany, opis każdego ustawienia oraz dokumentacja modelu: rysunek złożeniowy z numerami części, widok rozstrzelony i przekrój, do PDF albo HTML"
   ],
   "podpisy": [
    "Parowóz Ol49",
@@ -117,7 +118,8 @@
    "Generic models: seven aircraft and four road vehicles, plus sketches in advanced mode",
    "Flying RC prototypes with motor selection, balancing and a flight difficulty rating",
    "Parts split to fit your print bed, and a clearance test piece",
-   "Dimensions can change without losing your own modifications"
+   "Dimensions can change without losing your own modifications",
+   "Simple and advanced mode, a description of every setting, and model documentation: an assembly drawing with numbered parts, an exploded view and a section, saved as PDF or HTML"
   ],
   "podpisy": [
    "Ol49 steam locomotive",
@@ -151,7 +153,8 @@
    "Обобщённые модели: семь самолётов и четыре автомобиля, а также эскизы в расширенном режиме",
    "Летающие RC-прототипы с подбором мотора, балансировкой и оценкой сложности полёта",
    "Разделение на детали под размер стола принтера и образец для проверки зазора",
-   "Изменение размеров без потери собственных доработок"
+   "Изменение размеров без потери собственных доработок",
+   "Простой и расширенный режим, описание каждого параметра и документация модели: сборочный чертёж с номерами деталей, разнесённый вид и разрез, в PDF или HTML"
   ],
   "podpisy": [
    "Паровоз Ol49",

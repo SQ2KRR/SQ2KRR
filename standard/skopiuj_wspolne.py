@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Kopiuje wspólne moduły języka i wyglądu do dodatków leżących obok tego repozytorium.
+"""Kopiuje wspólne moduły języka, wyglądu, panelu i dokumentacji do dodatków leżących obok tego repozytorium.
 
     python3 standard/skopiuj_wspolne.py            # zapisz kopie
     python3 standard/skopiuj_wspolne.py --sprawdz  # tylko pokaż, które kopie są nieaktualne
@@ -12,36 +12,45 @@ from pathlib import Path
 
 STANDARD = Path(__file__).resolve().parent
 PROJEKTY = STANDARD.parents[1]
-# Dodatek: (folder modułów, plik języka, plik wyglądu). Pliki obok siebie w Mod mają przedrostek dodatku, bo FreeCAD widzi je razem.
+# Dodatek: (folder modułów, plik języka, plik wyglądu, plik elementów panelu, plik dokumentacji modelu).
+# Pliki obok siebie w Mod mają przedrostek dodatku, bo FreeCAD widzi je razem.
 DODATKI = {
-    "Statywy": ("Statywy", "stw_jezyk", "stw_wyglad"),
-    "Uszczelki": ("Uszczelki/uszczelki", "jezyk", "wyglad"),
-    "Gwintownik": ("Gwintownik", "threadstudio_jezyk", "threadstudio_wyglad"),
-    "Modelarstwo": ("Modelarstwo/modelarstwo", "jezyk", "wyglad"),
-    "GeneratorPudelek": ("GeneratorPudelek/GeneratorPudelek/enclosure_studio", "jezyk", "wyglad"),
-    "GeneratorAnten": ("GeneratorAnten/QFHStudio/qfh_studio", "jezyk", "wyglad"),
+    "Statywy": ("Statywy", "stw_jezyk", "stw_wyglad", "stw_panel_wspolny", "stw_dokumentacja_wspolna"),
+    "Uszczelki": ("Uszczelki/uszczelki", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
+    "Gwintownik": ("Gwintownik", "threadstudio_jezyk", "threadstudio_wyglad", "threadstudio_panel_wspolny", "threadstudio_dokumentacja_wspolna"),
+    "Modelarstwo": ("Modelarstwo/modelarstwo", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
+    "GeneratorPudelek": ("GeneratorPudelek/GeneratorPudelek/enclosure_studio", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
+    "GeneratorAnten": ("GeneratorAnten/QFHStudio/qfh_studio", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
     # Te dwa dodatki mają własne katalogi tłumaczeń, a ze wspólnego modułu biorą wybór języka i przycisk.
-    "RysunekTechniczny": ("RysunekTechniczny/RysunekTechniczny", "rt_jezyk_wspolny", "rt_wyglad_okna"),
-    "WzoryPowierzchni": ("WzoryPowierzchni/freecad/SurfaceStudio", "jezyk_wspolny", "wyglad_okna"),
+    # Rysunek Techniczny sam jest narzędziem do dokumentacji, więc modułu dokumentacji modelu nie dostaje.
+    "RysunekTechniczny": ("RysunekTechniczny/RysunekTechniczny", "rt_jezyk_wspolny", "rt_wyglad_okna", "rt_panel_wspolny", None),
+    "WzoryPowierzchni": ("WzoryPowierzchni/freecad/SurfaceStudio", "jezyk_wspolny", "wyglad_okna", "panel_wspolny", "dokumentacja_wspolna"),
 }
+# Co każdy wspólny moduł bierze z modułu wyglądu dodatku.
+Z_WYGLADU = {"panel": "WLASNE, _ustawienia, barwy, zmiana", "dokumentacja": "glowny, ubierz"}
 
 
-def dopiski(dodatek):
-    """Obce dopiski do nazwy leżą w danych projektu, bo te same są na stronie i w programie."""
+def dane_projektu(dodatek):
+    """Nazwa pokazywana ludziom i obce dopiski do niej leżą w danych projektu, bo te same są na stronie i w programie."""
     projekt = json.loads((STANDARD / "projekty" / f"{dodatek}.json").read_text(encoding="utf-8"))
-    return projekt["en"]["dopisek"], projekt["ru"]["dopisek"]
+    return projekt["nazwa"], projekt["en"]["dopisek"], projekt["ru"]["dopisek"]
 
 
 def kopie():
     """[(plik docelowy, treść)] dla wszystkich dodatków."""
-    jezyk, wyglad = ((STANDARD / f"{n}_wzor.py").read_text(encoding="utf-8") for n in ("jezyk", "wyglad"))
-    for dodatek, (folder, plik_jezyka, plik_wygladu) in DODATKI.items():
+    wzory = {n: (STANDARD / f"{n}_wzor.py").read_text(encoding="utf-8") for n in ("jezyk", "wyglad", "panel", "dokumentacja")}
+    for dodatek, (folder, plik_jezyka, plik_wygladu, plik_panelu, plik_dokumentacji) in DODATKI.items():
         folder = PROJEKTY / folder
         kropka = "." if (folder / "__init__.py").exists() else ""
-        wczytanie = f"from {kropka}{plik_jezyka} import jezyk, przycisk_jezyka"
-        en, ru = dopiski(dodatek)
-        yield folder / f"{plik_jezyka}.py", jezyk.replace("@DODATEK@", dodatek).replace("@DOPISEK_EN@", en).replace("@DOPISEK_RU@", ru)
-        yield folder / f"{plik_wygladu}.py", wyglad.replace("@DODATEK@", dodatek).replace("@IMPORT_JEZYKA@", wczytanie)
+        nazwa_dodatku, en, ru = dane_projektu(dodatek)
+        yield folder / f"{plik_jezyka}.py", wzory["jezyk"].replace("@DODATEK@", dodatek).replace("@DOPISEK_EN@", en).replace("@DOPISEK_RU@", ru)
+        yield folder / f"{plik_wygladu}.py", (wzory["wyglad"].replace("@DODATEK@", dodatek)
+                                               .replace("@IMPORT_JEZYKA@", f"from {kropka}{plik_jezyka} import jezyk, przycisk_jezyka"))
+        for nazwa, plik in (("panel", plik_panelu), ("dokumentacja", plik_dokumentacji)):
+            if plik:
+                yield folder / f"{plik}.py", (wzory[nazwa].replace("@DODATEK@", dodatek).replace("@NAZWA_DODATKU@", nazwa_dodatku)
+                                              .replace("@IMPORT_JEZYKA@", f"from {kropka}{plik_jezyka} import jezyk")
+                                              .replace("@IMPORT_WYGLADU@", f"from {kropka}{plik_wygladu} import {Z_WYGLADU[nazwa]}"))
 
 
 def nieaktualne():

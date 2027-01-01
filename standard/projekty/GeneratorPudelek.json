@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "7.0",
+ "wersja": "8.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-7.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-8.0.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -122,7 +122,8 @@
    "Widok wnętrza, widok rozłożony i rysunek złożeniowy do PDF",
    "Mocowania, złącza, uszczelki TPU, napisy, wzory powierzchni i żebra jak w radiatorze",
    "Komory na ogniwa 18650, 26650 i AA/NiMH",
-   "Współpraca z Generatorem Anten"
+   "Współpraca z Generatorem Anten",
+   "Tryb prosty i zaawansowany, opis każdego ustawienia oraz dokumentacja modelu: rysunek złożeniowy z numerami części, widok rozstrzelony i przekrój, do PDF albo HTML"
   ],
   "podpisy": [
    "Odbiornik TRAWIATOR RTK, próba terenowa",
@@ -160,7 +161,8 @@
    "Inside view, exploded view and an assembly drawing in PDF",
    "Mounts, connectors, TPU seals, lettering, surface patterns and heat-sink style fins",
    "Compartments for 18650, 26650 and AA/NiMH cells",
-   "Works with Generator Anten"
+   "Works with Generator Anten",
+   "Simple and advanced mode, a description of every setting, and model documentation: an assembly drawing with numbered parts, an exploded view and a section, saved as PDF or HTML"
   ],
   "podpisy": [
    "TRAWIATOR RTK receiver, field test",
@@ -198,7 +200,8 @@
    "Вид внутри, разнесённый вид и сборочный чертёж в PDF",
    "Крепления, разъёмы, уплотнения из TPU, надписи, рельефы и рёбра как у радиатора",
    "Отсеки для элементов 18650, 26650 и AA/NiMH",
-   "Работает вместе с Generator Anten"
+   "Работает вместе с Generator Anten",
+   "Простой и расширенный режим, описание каждого параметра и документация модели: сборочный чертёж с номерами деталей, разнесённый вид и разрез, в PDF или HTML"
   ],
   "podpisy": [
    "Приёмник TRAWIATOR RTK, полевое испытание",

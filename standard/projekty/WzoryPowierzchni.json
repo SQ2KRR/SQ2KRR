@@ -2,18 +2,18 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "1.8",
+ "wersja": "2.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-1.8.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-2.0.zip",
  "dodatek": {
   "folder": "freecad/SurfaceStudio",
   "klasa": "SurfaceStudioWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "jezyk": "Interface in English, Polish and Russian; partly in 13 other languages.",
   "licencje": [
    [
@@ -75,7 +75,8 @@
    "Dokładne moletowanie z regulowaną podziałką i zarysem",
    "Wiele ścian i stref, maski z obrazu lub szkicu, wygaszanie krawędzi",
    "Własne wzory z PNG, JPG, SVG lub wzoru matematycznego",
-   "Obliczenia w osobnym procesie, z możliwością anulowania"
+   "Obliczenia w osobnym procesie, z możliwością anulowania",
+   "Tryb prosty i zaawansowany, opis każdego ustawienia oraz dokumentacja reliefu z widokiem modelu i użytymi ustawieniami, do PDF albo HTML"
   ],
   "podpisy": [
    "Faktura organiczna na obudowie, wersja 1.0",
@@ -108,7 +109,8 @@
    "Precise knurling with adjustable pitch and profile",
    "Multiple faces and zones, image or sketch masks, edge fading",
    "Custom patterns from PNG, JPG, SVG or a mathematical formula",
-   "Calculations run in a separate process and can be cancelled"
+   "Calculations run in a separate process and can be cancelled",
+   "Simple and advanced mode, a description of every setting, and relief documentation with a model view and the settings used, saved as PDF or HTML"
   ],
   "podpisy": [
    "Organic texture on an enclosure, version 1.0",
@@ -141,7 +143,8 @@
    "Точная накатка с регулируемым шагом и профилем",
    "Несколько граней и зон, маски из изображения или эскиза, затухание у кромок",
    "Собственные узоры из PNG, JPG, SVG или математической формулы",
-   "Расчёт в отдельном процессе с возможностью отмены"
+   "Расчёт в отдельном процессе с возможностью отмены",
+   "Простой и расширенный режим, описание каждого параметра и документация рельефа с видом модели и использованными параметрами, в PDF или HTML"
   ],
   "podpisy": [
    "Органическая текстура на корпусе, версия 1.0",

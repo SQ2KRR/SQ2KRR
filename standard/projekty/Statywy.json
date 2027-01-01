@@ -2,18 +2,18 @@
  "nazwa": "Statywy",
  "kolejnosc": 5,
  "dziedzina": "freecad",
- "wersja": "3.4",
+ "wersja": "4.0",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-3.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/Statywy/raw/main/wydania/Statywy-4.0.zip",
  "dodatek": {
   "folder": "",
   "klasa": "StatywyWorkbench",
   "ikona": "ikony/statywy.svg",
   "freecad": "1.1.0",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "jezyk": "Interface in English, Polish and Russian.",
   "licencje": [
    [
@@ -75,7 +75,8 @@
    "Molet na nogach, podstawie, stopkach i pokrętłach oraz dziesięć bieżników gumowej podeszwy, w tym szczotka z kołków, przyssawki i agresywne terenowe",
    "Elementy na wspólnym złączu M5: zacisk stołowy, wysięgniki, uchwyt telefonu z przekładnią zębatą, kosz mikrofonu",
    "Obudowy mikrofonów na gotową wkładkę oraz modele odniesienia Soyuz 017 Tube/FET i Shure Super 55",
-   "Jeden panel boczny: wybór projektu z obrazkami, wymiary z podglądem na żywo i osobne plansze 3MF według materiału albo koloru"
+   "Jeden panel boczny: wybór projektu z obrazkami, wymiary z podglądem na żywo i osobne plansze 3MF według materiału albo koloru",
+   "Tryb prosty i zaawansowany, opis każdego ustawienia oraz dokumentacja modelu: rysunek złożeniowy z numerami części, widok rozstrzelony i przekrój, do PDF albo HTML"
   ],
   "podpisy": [
    "Wydrukowany statyw z anteną QFH i odbiornikiem RTK",
@@ -83,7 +84,7 @@
    "Model CAD: uchwyt telefonu z przekładnią, wersja 1.7"
   ],
   "instalacja": [
-   "Pobierz `Statywy-3.4.zip` i rozpakuj go. W środku jest folder `Statywy`.",
+   "Pobierz `Statywy-4.0.zip` i rozpakuj go. W środku jest folder `Statywy`.",
    "Usuń cały stary folder `Statywy` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **Statywy**."
   ],
@@ -112,7 +113,8 @@
    "Knurling on legs, base, feet and knobs, and ten tread patterns for the rubber soles, including a pin brush, suction cups and aggressive off-road ones",
    "Parts on a shared M5 joint: table clamp, booms, a geared phone holder and a microphone shock mount",
    "Microphone housings for a ready-made capsule and reference models of Soyuz 017 Tube/FET and Shure Super 55",
-   "One side panel: project choice with pictures, dimensions with live preview, and separate 3MF plates by material or colour"
+   "One side panel: project choice with pictures, dimensions with live preview, and separate 3MF plates by material or colour",
+   "Simple and advanced mode, a description of every setting, and model documentation: an assembly drawing with numbered parts, an exploded view and a section, saved as PDF or HTML"
   ],
   "podpisy": [
    "Printed tripod with a QFH antenna and an RTK receiver",
@@ -120,7 +122,7 @@
    "CAD model: geared phone holder, version 1.7"
   ],
   "instalacja": [
-   "Download `Statywy-3.4.zip` and extract it. It contains the `Statywy` folder.",
+   "Download `Statywy-4.0.zip` and extract it. It contains the `Statywy` folder.",
    "Delete the whole old `Statywy` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **Statywy (Tripods and Mounts)** workbench."
   ],
@@ -149,7 +151,8 @@
    "Накатка на ножках, основании, опорах и ручках и десять рисунков протектора резиновой подошвы, включая щётку из штырьков, присоски и агрессивные внедорожные",
    "Детали на общем узле M5: струбцина, штанги, держатель телефона с зубчатой передачей, подвес микрофона",
    "Корпуса микрофонов под готовый капсюль и эталонные модели Soyuz 017 Tube/FET и Shure Super 55",
-   "Одна боковая панель: выбор проекта по картинкам, размеры с живым просмотром и отдельные столы 3MF по материалу или цвету"
+   "Одна боковая панель: выбор проекта по картинкам, размеры с живым просмотром и отдельные столы 3MF по материалу или цвету",
+   "Простой и расширенный режим, описание каждого параметра и документация модели: сборочный чертёж с номерами деталей, разнесённый вид и разрез, в PDF или HTML"
   ],
   "podpisy": [
    "Напечатанный штатив с антенной QFH и приёмником RTK",
@@ -157,7 +160,7 @@
    "CAD-модель: держатель телефона с передачей, версия 1.7"
   ],
   "instalacja": [
-   "Скачайте `Statywy-3.4.zip` и распакуйте его. Внутри находится папка `Statywy`.",
+   "Скачайте `Statywy-4.0.zip` и распакуйте его. Внутри находится папка `Statywy`.",
    "Удалите всю старую папку `Statywy` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **Statywy (Штативы и держатели)**."
   ],

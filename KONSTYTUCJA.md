@@ -97,10 +97,15 @@ Każdy dodatek wygląda i zachowuje się tak samo. Dotyczy to nowych dodatków i
 3. **Jeden nagłówek:** ikona, nazwa i krótki opis, a po prawej zawsze w tej kolejności „?” (podpowiedzi), „◐” (wygląd), flaga (język), „☰” (reszta poleceń).
 4. **Jeden wybór wyglądu:** Auto (jak FreeCAD), Jasny, Ciemny, Wysoki kontrast. Działa od razu, bez ponownego uruchamiania, we wszystkich dodatkach naraz.
 5. **Żadnych własnych kolorów pól, list i przycisków.** Biorą się ze wspólnego modułu. Dodatek ma tylko swój kolor akcentu i styl elementów, których nie ma nikt inny. Rysunki w panelu też pytają o kolory funkcję `barwy()`.
-6. **Jeden główny przycisk** w kolorze akcentu, zawsze widoczny na dole. Reszta przycisków jest spokojna.
-7. Wspólny moduł to `standard/wyglad_wzor.py`. Zmieniasz go tutaj i kopiujesz poleceniem `python3 standard/skopiuj_wspolne.py`. Kopii w dodatkach nie poprawia się ręcznie.
-8. Przed wydaniem obejrzyj panel w prawdziwym oknie FreeCAD, w motywie jasnym i ciemnym, razem z rozwiniętą listą i nieaktywnym polem.
-9. Długa praca pokazuje postęp i daje się przerwać. Limit wielkości modelu sprawdzamy na prawdziwym projekcie, a nie na pojedynczej kostce.
+6. **Jeden główny przycisk** w kolorze akcentu, zawsze widoczny na dole, pierwszy i na całą szerokość. Pod nim stoją spokojne przyciski pomocnicze.
+7. **Dwa tryby.** Pod nagłówkiem jest wspólny przełącznik Prosty | Zaawansowany. Tryb prosty chowa pola, ale niczego nie usuwa i nie zmienia ich wartości.
+8. **Kroki** mają wspólny nagłówek, w trybie prostym z numerem.
+9. **Wybór kształtu, rodzaju albo modelu ma rysunek.**
+10. **Każda kontrolka ma opis.** Pasek „Co robi to ustawienie?” pokazuje go nad przyciskami, także przy wyłączonych dymkach.
+11. **Dodatek, który tworzy model, ma „Dokumentacja…”** ze wspólnego modułu.
+12. Wspólne moduły to `standard/wyglad_wzor.py`, `standard/panel_wzor.py` i `standard/dokumentacja_wzor.py`. Zmieniasz je tutaj i kopiujesz poleceniem `python3 standard/skopiuj_wspolne.py`. Kopii w dodatkach nie poprawia się ręcznie.
+13. Przed wydaniem obejrzyj panel w prawdziwym oknie FreeCAD, w motywie jasnym i ciemnym, razem z rozwiniętą listą i nieaktywnym polem.
+14. Długa praca pokazuje postęp i daje się przerwać. Limit wielkości modelu sprawdzamy na prawdziwym projekcie, a nie na pojedynczej kostce.
 
 ## 9. Zanim coś wydrukujesz
 
