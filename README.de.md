@@ -15,7 +15,7 @@ Ich entwickle FreeCAD-Add-ons, Geräte mit ESP32 und Software für Funkamateure.
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.de.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.de.md">Generator Pudełek (Gehäusegenerator)</a></strong> 11.5 · zum Testen<br>3D-druckbare Elektronikgehäuse, passend zu deinen Platinen.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.de.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.de.md">Generator Anten (Antennengenerator)</a></strong> 13.0 · zum Testen<br>Antennenentwurf: Maße, Simulation und 3D-druckbare Teile.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.de.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.de.md">Generator Anten (Antennengenerator)</a></strong> 13.1 · zum Testen<br>Antennenentwurf: Maße, Simulation und 3D-druckbare Teile.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.de.md"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki/blob/main/README.de.md">Uszczelki (Dichtungen)</a></strong> 4.1 · zum Testen<br>3D-druckbare Dichtungen und Saugnäpfe aus TPU, passend zu deinen Messwerten.</td>
 </tr>
 <tr>

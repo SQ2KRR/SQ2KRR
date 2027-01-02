@@ -2,22 +2,22 @@
  "nazwa": "Generator Anten",
  "kolejnosc": 2,
  "dziedzina": "freecad",
- "wersja": "13.0",
+ "wersja": "13.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-13.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorAnten/raw/main/wydania/GeneratorAnten-13.1.zip",
  "dodatek": {
   "folder": "QFHStudio",
   "klasa": "SrodowiskoQFH",
   "ikona": "ikony/qfh.svg",
   "freecad": "1.0.0",
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "pakiety": [
    "numpy"
   ],
-  "jezyk": "Interface in English, Polish and Russian.",
+  "jezyk": "Interface in English, French, German, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -250,19 +250,18 @@
   "instalacja": [
    "Lade das Paket herunter und entpacke daraus `QFHStudio/Instaluj.FCMacro`.",
    "Führe das Makro in FreeCAD aus und wähle die heruntergeladene ZIP-Datei.",
-   "Starte FreeCAD neu und wähle den Arbeitsbereich **Generator Anten (Antenna Generator)**."
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Generator Anten (Antennengenerator)**."
   ],
   "ograniczenia": [
    "Die HF-Ergebnisse stammen aus einem Rechenmodell. Die fertige Antenne muss gemessen werden.",
    "Die Festigkeit der Teile und Isolatoren ist berechnet. Belaste sie am Boden, bevor du die Antenne aufhängst.",
    "Der QFH-Prototyp erreichte RTK FIX, Gewinn und Strahlungsdiagramm wurden aber nicht gemessen.",
    "Die Modelle RTK und Teren QFH aus Version 12.0 wurden nur im CAD geprüft. Bisher hat sie niemand gedruckt oder gemessen.",
-   "Der Ordner `QFHStudio` behält seinen alten Namen, damit sich frühere Projekte öffnen lassen.",
-   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+   "Der Ordner `QFHStudio` behält seinen alten Namen, damit sich frühere Projekte öffnen lassen."
   ],
   "kroki": [
-   "Wähle im Reiter **Design** einen Antennentyp, zum Beispiel **Classic QFH, one cable**, und gib Band und Drahtdurchmesser ein.",
-   "Klicke auf **Build antenna**. Prüfe die Ergebnisse und das Fenster **Theory and formulas**.",
+   "Wähle im Reiter **Projekt** einen Antennentyp, zum Beispiel **Klassische QFH, ein Kabel**, und gib Band und Drahtdurchmesser ein.",
+   "Klicke auf **Antenne bauen**. Prüfe die Ergebnisse und das Fenster **Theorie und Formeln**.",
    "Speichere die Teile als STL oder 3MF, Baugruppenzeichnung und Stückliste als PDF.",
    "Baue die Antenne nach der Stückliste und miss sie. Ein Beispiel mit Drahtlängen: [QFH-Antenne Schritt für Schritt (Polnisch)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
   ]
@@ -290,19 +289,18 @@
   "instalacja": [
    "Téléchargez le paquet et extrayez-en `QFHStudio/Instaluj.FCMacro`.",
    "Lancez la macro dans FreeCAD et choisissez le fichier ZIP téléchargé.",
-   "Redémarrez FreeCAD et choisissez l'atelier **Generator Anten (Antenna Generator)**."
+   "Redémarrez FreeCAD et choisissez l'atelier **Generator Anten (Générateur d'antennes)**."
   ],
   "ograniczenia": [
    "Les résultats RF viennent d'un modèle de calcul. L'antenne terminée doit être mesurée.",
    "La résistance des pièces et des isolateurs est calculée. Mettez-les en charge au sol avant de suspendre l'antenne.",
    "Le prototype QFH a atteint RTK FIX, mais son gain et son diagramme de rayonnement n'ont pas été mesurés.",
    "Les modèles RTK et Teren QFH de la version 12.0 n'ont été vérifiés qu'en CAO. Personne ne les a encore imprimés ni mesurés.",
-   "Le dossier `QFHStudio` garde son ancien nom pour que les projets antérieurs s'ouvrent toujours.",
-   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+   "Le dossier `QFHStudio` garde son ancien nom pour que les projets antérieurs s'ouvrent toujours."
   ],
   "kroki": [
-   "Dans l'onglet **Design**, choisissez un type d'antenne, par exemple **Classic QFH, one cable**, puis saisissez la bande et le diamètre du fil.",
-   "Cliquez sur **Build antenna**. Vérifiez les résultats et la fenêtre **Theory and formulas**.",
+   "Dans l'onglet **Projet**, choisissez un type d'antenne, par exemple **QFH classique, un câble**, puis saisissez la bande et le diamètre du fil.",
+   "Cliquez sur **Construire l'antenne**. Vérifiez les résultats et la fenêtre **Théorie et formules**.",
    "Enregistrez les pièces en STL ou 3MF, le plan d'assemblage et la liste de pièces en PDF.",
    "Construisez l'antenne d'après la liste, puis mesurez-la. Un exemple avec longueurs de fil : [antenne QFH pas à pas (en polonais)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
   ]
