@@ -61,6 +61,12 @@ TEKSTY = {
     "ru": {"wyglad": "Оформление всех дополнений SQ2KRR. Auto следует FreeCAD.", "": "Авто (как FreeCAD)", "jasny": "Светлое",
            "ciemny": "Тёмное", "kontrast": "Высокий контраст", "menu": "Остальные команды и настройки.",
            "dymki": "Включает и выключает подсказки при наведении в этой панели."},
+    "de": {"wyglad": "Erscheinungsbild aller SQ2KRR-Erweiterungen. Auto folgt FreeCAD.", "": "Auto (wie FreeCAD)", "jasny": "Hell",
+           "ciemny": "Dunkel", "kontrast": "Hoher Kontrast", "menu": "Weitere Befehle und Einstellungen.",
+           "dymki": "Schaltet die Hinweise am Mauszeiger in diesem Panel ein und aus."},
+    "fr": {"wyglad": "Apparence de toutes les extensions SQ2KRR. Auto suit FreeCAD.", "": "Auto (comme FreeCAD)", "jasny": "Clair",
+           "ciemny": "Sombre", "kontrast": "Contraste élevé", "menu": "Autres commandes et réglages.",
+           "dymki": "Active ou désactive les info-bulles dans ce panneau."},
 }
 
 

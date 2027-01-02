@@ -42,6 +42,18 @@ TEKSTY = {
            "krok": "Сворачивает и разворачивает эту часть панели.", "co_robi": "Что делает эта настройка?",
            "zwin_opis": "Сворачивает и разворачивает описание настроек. Оно работает и при выключенных подсказках.",
            "najedz": "Наведите курсор на настройку или щёлкните по ней, и здесь появится её описание."},
+    "de": {"prosty": "Einfach", "zaawansowany": "Erweitert",
+           "opis_prosty": "Die wichtigsten Einstellungen in nummerierten Schritten. Der Rest hat bewährte Werte.",
+           "opis_zaawansowany": "Alle Einstellungen. Deine Auswahl aus dem einfachen Modus bleibt erhalten.",
+           "krok": "Klappt diesen Teil des Panels ein und aus.", "co_robi": "Was bewirkt diese Einstellung?",
+           "zwin_opis": "Klappt die Beschreibung ein und aus. Sie funktioniert auch bei ausgeschalteten Hinweisen am Mauszeiger.",
+           "najedz": "Zeige auf eine Einstellung oder klicke sie an, hier erscheint ihre Beschreibung."},
+    "fr": {"prosty": "Simple", "zaawansowany": "Avancé",
+           "opis_prosty": "Les réglages essentiels en étapes numérotées. Le reste garde des valeurs éprouvées.",
+           "opis_zaawansowany": "Tous les réglages. Vos choix du mode simple sont conservés.",
+           "krok": "Replie et déplie cette partie du panneau.", "co_robi": "Que fait ce réglage ?",
+           "zwin_opis": "Replie et déplie la description. Elle fonctionne même quand les info-bulles sont désactivées.",
+           "najedz": "Survolez un réglage ou cliquez dessus, sa description apparaît ici."},
 }
 KONTROLKI = (QtWidgets.QAbstractButton, QtWidgets.QComboBox, QtWidgets.QAbstractSpinBox, QtWidgets.QLineEdit, QtWidgets.QAbstractSlider)
 # Przyciski, które Qt dokłada samo: nie są ustawieniami dodatku.
