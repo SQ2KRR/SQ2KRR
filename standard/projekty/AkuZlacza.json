@@ -2,12 +2,12 @@
  "nazwa": "AkuZłącza",
  "kolejnosc": 9,
  "dziedzina": "freecad",
- "wersja": "0.8",
+ "wersja": "0.9",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/AkuZlacza/raw/main/wydania/AkuZlacza-0.8.zip",
+ "pobierz": "https://github.com/SQ2KRR/AkuZlacza/raw/main/wydania/AkuZlacza-0.9.zip",
  "dodatek": {
   "folder": "",
   "klasa": "AkuZlaczaWB",
@@ -100,7 +100,7 @@
   "opis": "Wybierasz akumulator DeWalt XR 18 V albo Parkside X20V Team i jedną z sześciu latarek. Korpus dopasowuje się do obudowy akumulatora, a jeden przycisk zapisuje wszystkie pliki do druku, złożenie STEP i instrukcję PDF z listą zakupów. Projekt jest niezłożony, sprawdzony tylko w programie.",
   "mozliwosci": [
    "Sześć latarek: reflektor okrągły i prostokątny, lampa robocza, szperacz, latarka warsztatowa i obozowa",
-   "Odbłyśnik z gotowej metalowej miski albo z blachy według szablonu 1:1, dioda COB, a w reflektorach radiator i wentylator",
+   "Odbłyśnik z gotowej metalowej miski albo z blachy według szablonu 1:1 i dioda COB. Chłodzenie do wyboru: radiator 40 × 40 mm albo własny, radiator 59 × 42 mm lub okrągła chłodnica ze starej karty graficznej",
    "Wymienne ochraniacze z TPU, miejsce na logo, wybór włącznika, wyświetlacza, pokrętła i płytki elektroniki",
    "Uszczelniony moduł zasilania ze stykami ze wsuwek 6,3 mm do wbudowania we własne urządzenie, także na Parkside X12V; gniazda, uchwyty ścienne i próbki pasowania",
    "Tryb prosty i zaawansowany, opis każdego ustawienia, pięć języków: polski, angielski, niemiecki, francuski i rosyjski"
@@ -108,16 +108,16 @@
   "podpisy": [
    "Modele CAD: reflektory na akumulatory Parkside X20V i DeWalt XR",
    "Panel z wyborem akumulatora i latarki",
-   "Model CAD: części reflektora okrągłego"
+   "Model CAD: części reflektora z miską Ø120 mm i chłodnicą z karty graficznej"
   ],
   "instalacja": [
-   "Pobierz `AkuZlacza-0.8.zip` i rozpakuj go. W środku jest folder `AkuZlacza`.",
+   "Pobierz `AkuZlacza-0.9.zip` i rozpakuj go. W środku jest folder `AkuZlacza`.",
    "Usuń cały stary folder `AkuZlacza` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **AkuZłącza**."
   ],
   "ograniczenia": [
    "**Nikt jeszcze nie wydrukował ani nie złożył żadnej części.** Wytrzymałości, szczelności i temperatury nie zmierzono. Zacznij od próbek pasowania i próbki styków, a nie od całej latarki.",
-   "Część wymiarów pochodzi ze zdjęć albo z modelu innego akumulatora: długość i obrys obudowy, szyna DeWalt oraz wysokość sprężystego języczka wsuwki (2 mm). Porównaj je ze swoją suwmiarką i popraw w panelu.",
+   "Część wymiarów pochodzi ze zdjęć albo z modelu innego akumulatora: długość i obrys obudowy, szyna DeWalt, wysokość sprężystego języczka wsuwki (2 mm) i obrys okrągłej chłodnicy. Porównaj je ze swoją suwmiarką i popraw w panelu, a chłodnicę połóż na wydrukowanym szablonie.",
    "Zwarcie akumulatora grozi pożarem. Przed pomiarem zaklej styki taśmą. Każde urządzenie musi mieć bezpiecznik i odcięcie przy niskim napięciu (15 V dla akumulatorów 18–20 V).",
    "Reflektory są liczone na 10–15 W, pozostałe latarki na około 3 W. Temperatura w panelu to szacunek, nie pomiar.",
    "Na Parkside X12V nie ma latarek, tylko moduł, gniazdo i uchwyt. Moduł nie służy do ładowania."
@@ -138,7 +138,7 @@
   "opis": "Pick a DeWalt XR 18 V or Parkside X20V Team battery and one of six torches. The body follows the shape of the battery, and one button saves all the print files, a STEP assembly and a PDF manual with a shopping list. Nothing has been built yet: the design has been checked only in software.",
   "mozliwosci": [
    "Six torches: round and rectangular floodlights, a work lamp, a searchlight, a workshop torch and a camping lantern",
-   "A reflector made from an ordinary metal bowl or from sheet metal with a 1:1 template, a COB LED, and a heatsink with a fan in the floodlights",
+   "A reflector made from an ordinary metal bowl or from sheet metal with a 1:1 template, and a COB LED. Cooling to choose from: a 40 × 40 mm heatsink or your own, a 59 × 42 mm heatsink, or a round cooler from an old graphics card",
    "Replaceable TPU bumpers, a place for your logo, and a choice of switch, display, knob and electronics board",
    "A sealed power module with 6.3 mm blade contacts to build into your own device, also for Parkside X12V; sockets, wall holders and fit test pieces",
    "Simple and advanced mode, a description of every setting, five languages: Polish, English, German, French and Russian"
@@ -146,16 +146,16 @@
   "podpisy": [
    "CAD models: floodlights for Parkside X20V and DeWalt XR batteries",
    "The panel: choosing the battery and the torch (Polish interface)",
-   "CAD model: parts of the round floodlight"
+   "CAD model: parts of the floodlight with a 120 mm bowl and a graphics card cooler"
   ],
   "instalacja": [
-   "Download `AkuZlacza-0.8.zip` and extract it. It contains the `AkuZlacza` folder.",
+   "Download `AkuZlacza-0.9.zip` and extract it. It contains the `AkuZlacza` folder.",
    "Delete the whole old `AkuZlacza` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **AkuZłącza (Tool battery torches)** workbench."
   ],
   "ograniczenia": [
    "**Nobody has printed or assembled any part yet.** Strength, sealing and temperature have not been measured. Start with the fit and contact test pieces, not with a whole torch.",
-   "Some dimensions come from photos or from a model of a different battery: the length and outline of the battery case, the DeWalt rail and the height of the spring tongue on the terminal (2 mm). Compare them with your calipers and correct them in the panel.",
+   "Some dimensions come from photos or from a model of a different battery: the length and outline of the battery case, the DeWalt rail, the height of the spring tongue on the terminal (2 mm) and the outline of the round cooler. Compare them with your calipers, correct them in the panel, and lay the cooler on the printed template.",
    "A short-circuited battery can start a fire. Tape over the contacts before measuring. Every device needs a fuse and a low-voltage cut-off (15 V for 18–20 V batteries).",
    "The floodlights are designed for 10–15 W, the other torches for about 3 W. The temperature shown in the panel is an estimate, not a measurement.",
    "There are no torches for Parkside X12V, only the module, the socket and the holder. The module is not for charging."
@@ -176,7 +176,7 @@
   "opis": "Выберите аккумулятор DeWalt XR 18 V или Parkside X20V Team и один из шести фонарей. Корпус повторяет форму аккумулятора, а одна кнопка сохраняет все файлы для печати, сборку STEP и инструкцию PDF со списком покупок. Проект ещё никто не собирал, он проверен только в программе.",
   "mozliwosci": [
    "Шесть фонарей: круглый и прямоугольный прожекторы, рабочая лампа, поисковый фонарь, фонарь для мастерской и кемпинговая лампа",
-   "Отражатель из готовой металлической миски или из листа по шаблону 1:1, светодиод COB, а в прожекторах радиатор с вентилятором",
+   "Отражатель из готовой металлической миски или из листа по шаблону 1:1 и светодиод COB. Охлаждение на выбор: радиатор 40 × 40 мм или свой, радиатор 59 × 42 мм либо круглый кулер от старой видеокарты",
    "Сменные накладки из TPU, место для логотипа, выбор выключателя, дисплея, ручки настройки и платы электроники",
    "Уплотнённый модуль питания с ножевыми контактами 6,3 мм для встраивания в своё устройство, также для Parkside X12V; гнёзда, настенные держатели и пробы посадки",
    "Простой и расширенный режим, описание каждого параметра, пять языков: польский, английский, немецкий, французский и русский"
@@ -184,16 +184,16 @@
   "podpisy": [
    "CAD-модели: прожекторы для аккумуляторов Parkside X20V и DeWalt XR",
    "Панель с выбором аккумулятора и фонаря (интерфейс на польском)",
-   "CAD-модель: детали круглого прожектора"
+   "CAD-модель: детали прожектора с миской Ø120 мм и кулером видеокарты"
   ],
   "instalacja": [
-   "Скачайте `AkuZlacza-0.8.zip` и распакуйте его. Внутри находится папка `AkuZlacza`.",
+   "Скачайте `AkuZlacza-0.9.zip` и распакуйте его. Внутри находится папка `AkuZlacza`.",
    "Удалите всю старую папку `AkuZlacza` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **AkuZłącza (Фонари на аккумуляторах)**."
   ],
   "ograniczenia": [
    "**Ни одну деталь ещё никто не напечатал и не собрал.** Прочность, герметичность и температура не измерены. Начните с проб посадки и пробы контактов, а не с целого фонаря.",
-   "Часть размеров взята с фотографий или из модели другого аккумулятора: длина и контур корпуса, направляющая DeWalt и высота пружинного язычка клеммы (2 мм). Сравните их со своим штангенциркулем и исправьте в панели.",
+   "Часть размеров взята с фотографий или из модели другого аккумулятора: длина и контур корпуса, направляющая DeWalt, высота пружинного язычка клеммы (2 мм) и контур круглого кулера. Сравните их со своим штангенциркулем, исправьте в панели, а кулер положите на напечатанный шаблон.",
    "Короткое замыкание аккумулятора грозит пожаром. Перед измерением заклейте контакты лентой. Каждому устройству нужны предохранитель и отключение при низком напряжении (15 В для аккумуляторов 18–20 В).",
    "Прожекторы рассчитаны на 10–15 Вт, остальные фонари примерно на 3 Вт. Температура в панели — оценка, а не измерение.",
    "Для Parkside X12V фонарей нет, есть только модуль, гнездо и держатель. Модуль не предназначен для зарядки."
