@@ -31,7 +31,7 @@ Je crée des extensions FreeCAD, des appareils à base d'ESP32 et des logiciels 
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.fr.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.fr.md">AkuZłącza (Lampes sur batterie)</a></strong> 1.1 · pour essais<br>Lampes à imprimer en 3D, alimentées par des batteries d'outils.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.fr.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.fr.md">Szablony malarskie (Pochoirs de peinture)</a></strong> 1.0 · pour essais<br>Pochoirs imprimés pour textes et motifs, même plus grands que le plateau.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.fr.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.fr.md">Szablony malarskie (Pochoirs de peinture)</a></strong> 1.1 · pour essais<br>Pochoirs imprimés pour textes et motifs, même plus grands que le plateau.</td>
 <td width="50%"></td>
 </tr>
 </table>

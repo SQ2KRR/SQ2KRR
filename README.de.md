@@ -31,7 +31,7 @@ Ich entwickle FreeCAD-Add-ons, Geräte mit ESP32 und Software für Funkamateure.
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.de.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.de.md">AkuZłącza (Akku-Leuchten)</a></strong> 1.1 · zum Testen<br>3D-druckbare Leuchten für Werkzeugakkus.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.de.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.de.md">Szablony malarskie (Malschablonen)</a></strong> 1.0 · zum Testen<br>Gedruckte Schablonen für Schriften und Motive, auch größer als das Druckbett.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.de.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.de.md">Szablony malarskie (Malschablonen)</a></strong> 1.1 · zum Testen<br>Gedruckte Schablonen für Schriften und Motive, auch größer als das Druckbett.</td>
 <td width="50%"></td>
 </tr>
 </table>

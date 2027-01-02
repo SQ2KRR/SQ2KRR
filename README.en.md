@@ -31,7 +31,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.en.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.en.md">AkuZłącza (Tool battery torches)</a></strong> 1.1 · for testing<br>3D-printable torches that run on power tool batteries.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.en.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.en.md">Szablony malarskie (Painting Stencils)</a></strong> 1.0 · for testing<br>Printed stencils for painting text and designs, even larger than the printer bed.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.en.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.en.md">Szablony malarskie (Painting Stencils)</a></strong> 1.1 · for testing<br>Printed stencils for painting text and designs, even larger than the printer bed.</td>
 <td width="50%"></td>
 </tr>
 </table>

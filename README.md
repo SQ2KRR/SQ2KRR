@@ -31,7 +31,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza">AkuZłącza (Tool battery torches)</a></strong> 1.1 · do prób<br>Generator latarek na akumulatory narzędzi, do druku 3D.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie">Szablony malarskie (Painting Stencils)</a></strong> 1.0 · do prób<br>Drukowane szablony do malowania napisów i wzorów, także większych od stołu drukarki.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie">Szablony malarskie (Painting Stencils)</a></strong> 1.1 · do prób<br>Drukowane szablony do malowania napisów i wzorów, także większych od stołu drukarki.</td>
 <td width="50%"></td>
 </tr>
 </table>

@@ -2,12 +2,12 @@
  "nazwa": "Szablony malarskie",
  "kolejnosc": 10,
  "dziedzina": "freecad",
- "wersja": "1.0",
+ "wersja": "1.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/SzablonyMalarskie/raw/main/wydania/SzablonyMalarskie-1.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/SzablonyMalarskie/raw/main/wydania/SzablonyMalarskie-1.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "SzablonyMalarskieWorkbench",
@@ -103,7 +103,7 @@
    "Uruchom FreeCAD ponownie i wybierz środowisko **Szablony malarskie**."
   ],
   "ograniczenia": [
-   "**Żadnego szablonu z wersji 1.0 jeszcze nie wydrukowano ani nie użyto do malowania.** Modele i pliki sprawdzono tylko w programie.",
+   "**Żadnego szablonu z wersji 1.1 jeszcze nie wydrukowano ani nie użyto do malowania.** Modele i pliki sprawdzono tylko w programie.",
    "Szerokość mostka, luz złączy i siłę magnesów dobierz na próbnikach. Zależą od drukarki, filamentu i farby.",
    "Farba podcieka pod maskę, gdy jest jej za dużo. Najpierw pomaluj próbkę na podobnym podłożu."
   ],
@@ -138,7 +138,7 @@
    "Restart FreeCAD and select the **Szablony malarskie (Painting Stencils)** workbench."
   ],
   "ograniczenia": [
-   "**No stencil from version 1.0 has been printed or used for painting yet.** Models and files were checked in software only.",
+   "**No stencil from version 1.1 has been printed or used for painting yet.** Models and files were checked in software only.",
    "Find the bridge width, joint clearance and magnet strength with the test prints. They depend on the printer, filament and paint.",
    "Too much paint creeps under the mask. Paint a sample on a similar surface first."
   ],
@@ -173,7 +173,7 @@
    "Перезапустите FreeCAD и выберите верстак **Szablony malarskie (Малярные трафареты)**."
   ],
   "ograniczenia": [
-   "**Ни один трафарет из версии 1.0 ещё не напечатан и не использован для окраски.** Модели и файлы проверены только в программе.",
+   "**Ни один трафарет из версии 1.1 ещё не напечатан и не использован для окраски.** Модели и файлы проверены только в программе.",
    "Ширину перемычки, зазор соединений и силу магнитов подберите на образцах. Они зависят от принтера, филамента и краски.",
    "Лишняя краска затекает под маску. Сначала покрасьте образец на похожей поверхности."
   ],
@@ -205,10 +205,10 @@
   "instalacja": [
    "Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
    "Entferne den alten Ordner `Mod/SzablonyMalarskie`, falls vorhanden, und entpacke das Paket nach `Mod`.",
-   "Starte FreeCAD neu und wähle den Arbeitsbereich **Szablony malarskie (Painting Stencils)**."
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Szablony malarskie (Malschablonen)**."
   ],
   "ograniczenia": [
-   "**Bisher wurde keine Schablone aus Version 1.0 gedruckt oder zum Malen verwendet.** Modelle und Dateien wurden nur am Rechner geprüft.",
+   "**Bisher wurde keine Schablone aus Version 1.1 gedruckt oder zum Malen verwendet.** Modelle und Dateien wurden nur am Rechner geprüft.",
    "Ermittle Stegbreite, Spiel der Verbindungen und Magnetkraft mit den Probedrucken. Sie hängen von Drucker, Filament und Farbe ab.",
    "Zu viel Farbe läuft unter die Maske. Male zuerst eine Probe auf einer ähnlichen Oberfläche."
   ],
@@ -240,10 +240,10 @@
   "instalacja": [
    "Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
    "Supprimez l'ancien dossier `Mod/SzablonyMalarskie` s'il existe, puis décompressez le paquet dans `Mod`.",
-   "Redémarrez FreeCAD et choisissez l'atelier **Szablony malarskie (Painting Stencils)**."
+   "Redémarrez FreeCAD et choisissez l'atelier **Szablony malarskie (Pochoirs de peinture)**."
   ],
   "ograniczenia": [
-   "**Aucun pochoir de la version 1.0 n'a encore été imprimé ni utilisé pour peindre.** Les modèles et fichiers n'ont été vérifiés que par logiciel.",
+   "**Aucun pochoir de la version 1.1 n'a encore été imprimé ni utilisé pour peindre.** Les modèles et fichiers n'ont été vérifiés que par logiciel.",
    "Déterminez la largeur des ponts, le jeu des liaisons et la force des aimants avec les impressions d'essai. Ils dépendent de l'imprimante, du filament et de la peinture.",
    "Trop de peinture s'infiltre sous le masque. Faites d'abord un essai sur une surface semblable."
   ],
