@@ -2,19 +2,19 @@
  "nazwa": "AkuZłącza",
  "kolejnosc": 9,
  "dziedzina": "freecad",
- "wersja": "1.0",
+ "wersja": "1.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/AkuZlacza/raw/main/wydania/AkuZlacza-1.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/AkuZlacza/raw/main/wydania/AkuZlacza-1.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "AkuZlaczaWB",
   "ikona": "akuzlacza/znak.svg",
   "freecad": "1.1.0",
   "data": "2027-01-02",
-  "jezyk": "Interface in English, German, French, Polish and Russian.",
+  "jezyk": "Interface in English, French, German, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -136,7 +136,7 @@
    "Model CAD: części reflektora z miską Ø120 mm i chłodnicą z karty graficznej"
   ],
   "instalacja": [
-   "Pobierz `AkuZlacza-1.0.zip` i rozpakuj go. W środku jest folder `AkuZlacza`.",
+   "Pobierz `AkuZlacza-1.1.zip` i rozpakuj go. W środku jest folder `AkuZlacza`.",
    "Usuń cały stary folder `AkuZlacza` z katalogu `Mod` i wstaw tam nowy. Katalog danych pokaże `App.getUserAppDataDir()` w konsoli Pythona FreeCAD.",
    "Uruchom FreeCAD ponownie i wybierz środowisko **AkuZłącza**."
   ],
@@ -176,7 +176,7 @@
    "CAD model: parts of the floodlight with a 120 mm bowl and a graphics card cooler"
   ],
   "instalacja": [
-   "Download `AkuZlacza-1.0.zip` and extract it. It contains the `AkuZlacza` folder.",
+   "Download `AkuZlacza-1.1.zip` and extract it. It contains the `AkuZlacza` folder.",
    "Delete the whole old `AkuZlacza` folder from `Mod` and put the new one there. Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Restart FreeCAD and select the **AkuZłącza (Tool battery torches)** workbench."
   ],
@@ -216,7 +216,7 @@
    "CAD-модель: детали прожектора с миской Ø120 мм и кулером видеокарты"
   ],
   "instalacja": [
-   "Скачайте `AkuZlacza-1.0.zip` и распакуйте его. Внутри находится папка `AkuZlacza`.",
+   "Скачайте `AkuZlacza-1.1.zip` и распакуйте его. Внутри находится папка `AkuZlacza`.",
    "Удалите всю старую папку `AkuZlacza` из каталога `Mod` и поместите туда новую. Каталог данных покажет `App.getUserAppDataDir()` в консоли Python FreeCAD.",
    "Перезапустите FreeCAD и выберите верстак **AkuZłącza (Фонари на аккумуляторах)**."
   ],
@@ -256,7 +256,7 @@
    "CAD-Modell: Teile des Strahlers mit 120-mm-Schale und Grafikkartenkühler"
   ],
   "instalacja": [
-   "Lade `AkuZlacza-1.0.zip` herunter und entpacke die Datei. Darin liegt der Ordner `AkuZlacza`.",
+   "Lade `AkuZlacza-1.1.zip` herunter und entpacke die Datei. Darin liegt der Ordner `AkuZlacza`.",
    "Lösche den ganzen alten Ordner `AkuZlacza` aus `Mod` und lege den neuen dort ab. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
    "Starte FreeCAD neu und wähle den Arbeitsbereich **AkuZłącza (Akku-Leuchten)**."
   ],
@@ -296,7 +296,7 @@
    "Modèle CAO : pièces du projecteur avec une gamelle de 120 mm et un ventirad de carte graphique"
   ],
   "instalacja": [
-   "Téléchargez `AkuZlacza-1.0.zip` et décompressez-le. Il contient le dossier `AkuZlacza`.",
+   "Téléchargez `AkuZlacza-1.1.zip` et décompressez-le. Il contient le dossier `AkuZlacza`.",
    "Supprimez tout l'ancien dossier `AkuZlacza` de `Mod` et placez-y le nouveau. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
    "Redémarrez FreeCAD et choisissez l'atelier **AkuZłącza (Lampes sur batterie)**."
   ],

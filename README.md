@@ -16,19 +16,19 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten (Antenna Generator)</a></strong> 13.0 · do prób<br>Projektowanie anten: wymiary, symulacja i części do druku 3D.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki (Seals and Gaskets)</a></strong> 4.0 · do prób<br>Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Uszczelki"><img src="grafiki/karty/Uszczelki.webp" alt="Uszczelki"></a><br><strong><a href="https://github.com/SQ2KRR/Uszczelki">Uszczelki (Seals and Gaskets)</a></strong> 4.1 · do prób<br>Uszczelki i przyssawki z TPU do druku 3D, dobrane do Twoich pomiarów.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo (Scale Models)</a></strong> 6.0 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy (Tripods and Mounts)</a></strong> 4.2 · do prób<br>Statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Modelarstwo"><img src="grafiki/karty/Modelarstwo.webp" alt="Modelarstwo"></a><br><strong><a href="https://github.com/SQ2KRR/Modelarstwo">Modelarstwo (Scale Models)</a></strong> 6.1 · do prób<br>Modele pojazdów i samolotów do druku 3D, z częściami i instrukcją montażu.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Statywy"><img src="grafiki/karty/Statywy.webp" alt="Statywy"></a><br><strong><a href="https://github.com/SQ2KRR/Statywy">Statywy (Tripods and Mounts)</a></strong> 4.3 · do prób<br>Statywy, uchwyty telefonu, wysięgniki i obudowy mikrofonów do druku 3D.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik (Threads)</a></strong> 2.0 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik">Gwintownik (Threads)</a></strong> 2.1 · rozwojowa<br>Gwinty parametryczne w FreeCAD, także do druku 3D.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny">Rysunek Techniczny (Technical Drawing)</a></strong> 3.1 · do prób<br>Od modelu 3D do edytowalnego rysunku technicznego.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni (Surface Patterns)</a></strong> 2.0 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza">AkuZłącza (Tool battery torches)</a></strong> 1.0 · do prób<br>Generator latarek na akumulatory narzędzi, do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni">Wzory Powierzchni (Surface Patterns)</a></strong> 2.1 · do prób<br>Moletowanie, faktury i reliefy 3D na ścianach modeli.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza">AkuZłącza (Tool battery torches)</a></strong> 1.1 · do prób<br>Generator latarek na akumulatory narzędzi, do druku 3D.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie">Szablony malarskie (Painting Stencils)</a></strong> 1.0 · do prób<br>Drukowane szablony do malowania napisów i wzorów, także większych od stołu drukarki.</td>

@@ -2,19 +2,19 @@
  "nazwa": "Gwintownik",
  "kolejnosc": 6,
  "dziedzina": "freecad",
- "wersja": "2.0",
+ "wersja": "2.1",
  "stan": "rozwojowa",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 26.3",
- "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-2.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/Gwintownik/raw/main/wydania/Gwintownik-2.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ThreadStudioWorkbench",
   "ikona": "thread.svg",
   "freecad": "26.3.0",
-  "data": "2027-01-01",
-  "jezyk": "Interface in English, Polish and Russian.",
+  "data": "2027-01-02",
+  "jezyk": "Interface in English, French, German, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -188,19 +188,18 @@
   "instalacja": [
    "Entferne den alten Ordner `ThreadStudio` aus `Mod`, falls er vorhanden ist. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
    "Entpacke das Paket nach `Mod`. Es entsteht `Mod/Gwintownik/InitGui.py`.",
-   "Starte FreeCAD neu und wähle den Arbeitsbereich **Gwintownik (Threads)**."
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Gwintownik (Gewinde)**."
   ],
   "ograniczenia": [
    "Dies ist eine Entwicklungsversion. Für keine Gewindefamilie sind Passung oder volle Normkonformität bestätigt.",
    "Paarungen G und Tr überschneiden sich bei Spiel null. Drucke zuerst ein Probestück.",
-   "Nicht für Verbindungen unter Druck, mit Lebensmittelkontakt oder mit Sicherheitsfunktion verwenden.",
-   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+   "Nicht für Verbindungen unter Druck, mit Lebensmittelkontakt oder mit Sicherheitsfunktion verwenden."
   ],
   "kroki": [
-   "Öffne ein Modell mit einem Körper. Das Panel öffnet sich im Reiter **Internal thread**.",
+   "Öffne ein Modell mit einem Körper. Das Panel öffnet sich im Reiter **Innengewinde**.",
    "Klicke die Lochposition auf einer Fläche an oder wähle eine Skizze mit Kreisen.",
-   "Wähle Familie, Größe und Modell. Für den 3D-Druck nimmst du **With turns · clearance for FDM printing**.",
-   "Klicke auf **Create hole**. Drucke ein kleines Probestück und teste es mit einer Schraube, bevor du das ganze Teil druckst."
+   "Wähle Familie, Größe und Modell. Für den 3D-Druck nimmst du **Mit Gewindegängen · Spiel für FDM-Druck**.",
+   "Klicke auf **Loch erstellen**. Drucke ein kleines Probestück und teste es mit einer Schraube, bevor du das ganze Teil druckst."
   ]
  },
  "fr": {
@@ -223,19 +222,18 @@
   "instalacja": [
    "Supprimez l'ancien dossier `ThreadStudio` de `Mod` s'il s'y trouve. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
    "Décompressez le paquet dans `Mod`. Vous devez obtenir `Mod/Gwintownik/InitGui.py`.",
-   "Redémarrez FreeCAD et choisissez l'atelier **Gwintownik (Threads)**."
+   "Redémarrez FreeCAD et choisissez l'atelier **Gwintownik (Filetages)**."
   ],
   "ograniczenia": [
    "C'est une version de développement. Aucune famille de filetages n'a d'ajustement confirmé ni de conformité complète à une norme.",
    "Les paires G et Tr interfèrent avec un jeu nul. Imprimez d'abord un échantillon.",
-   "Ne convient pas aux raccords sous pression, au contact alimentaire ni aux assemblages de sécurité.",
-   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+   "Ne convient pas aux raccords sous pression, au contact alimentaire ni aux assemblages de sécurité."
   ],
   "kroki": [
-   "Ouvrez un modèle contenant un solide. Le panneau s'ouvre sur l'onglet **Internal thread**.",
+   "Ouvrez un modèle contenant un solide. Le panneau s'ouvre sur l'onglet **Filetage intérieur**.",
    "Cliquez la position du trou sur une face, ou sélectionnez une esquisse contenant des cercles.",
-   "Choisissez la famille, la taille et le modèle. Pour l'impression 3D, prenez **With turns · clearance for FDM printing**.",
-   "Cliquez sur **Create hole**. Imprimez un petit échantillon et essayez-le avec une vis avant d'imprimer toute la pièce."
+   "Choisissez la famille, la taille et le modèle. Pour l'impression 3D, prenez **Avec filets · jeu pour impression FDM**.",
+   "Cliquez sur **Créer le trou**. Imprimez un petit échantillon et essayez-le avec une vis avant d'imprimer toute la pièce."
   ]
  }
 }

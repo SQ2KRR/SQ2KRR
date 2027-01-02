@@ -2,19 +2,19 @@
  "nazwa": "Modelarstwo",
  "kolejnosc": 4,
  "dziedzina": "freecad",
- "wersja": "6.0",
+ "wersja": "6.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-6.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/Modelarstwo/raw/main/wydania/Modelarstwo-6.1.zip",
  "dodatek": {
   "folder": "",
   "klasa": "ModelarstwoWorkbench",
   "ikona": "modelarstwo/zasoby/modelarstwo.svg",
   "freecad": "1.1.0",
-  "data": "2027-01-01",
-  "jezyk": "Interface in English, Polish and Russian.",
+  "data": "2027-01-02",
+  "jezyk": "Interface in English, French, German, Polish and Russian.",
   "licencje": [
    [
     "MIT",
@@ -209,20 +209,19 @@
   "instalacja": [
    "Lade das Paket herunter und entpacke es.",
    "Öffne `Instaluj.FCMacro` in FreeCAD und führe das Makro aus (Makro → Makro ausführen). Die vorherige Version wird gesichert.",
-   "Starte FreeCAD neu und wähle den Arbeitsbereich **Modelarstwo (Scale Models)**."
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Modelarstwo (Modellbau)**."
   ],
   "ograniczenia": [
    "**Bisher wurde kein Modell gedruckt, geflogen oder auf Gleisen erprobt.**",
    "Die fliegenden Modelle beruhen auf einer vorläufigen Auslegungsrechnung. Flügelflattern und Schalenfestigkeit wurden nicht untersucht.",
    "Die Lokomotiven haben keinen Antrieb, und die Ol49 ist nur ein Standmodell.",
-   "Die Bausätze wurden nach Fotos und Zeichnungen vermessen. Einige Breiten und verdeckte Seiten sind angenommen; das steht in der Beschreibung des jeweiligen Modells.",
-   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+   "Die Bausätze wurden nach Fotos und Zeichnungen vermessen. Einige Breiten und verdeckte Seiten sind angenommen; das steht in der Beschreibung des jeweiligen Modells."
   ],
   "kroki": [
-   "Drucke **Clearance gauge** aus dem Menü Modelarstwo. Suche das erste Loch, in das der Stift von Hand passt, und trage das Spiel im erweiterten Modus ein.",
-   "Wähle Modell, Größe und Drucker und klicke auf **Build model**.",
-   "**Spread into parts** zeigt, wie das Modell zusammengesetzt wird.",
-   "**Save files for printing…** legt einen Ordner mit auf dem Druckbett angeordneten Teilen an. Beginne mit der Datei `instrukcja`."
+   "Drucke **Spielprobe** aus dem Menü Modelarstwo. Suche das erste Loch, in das der Stift von Hand passt, und trage das Spiel im erweiterten Modus ein.",
+   "Wähle Modell, Größe und Drucker und klicke auf **Modell bauen**.",
+   "**In Teile zerlegen** zeigt, wie das Modell zusammengesetzt wird.",
+   "**Druckdateien speichern…** legt einen Ordner mit auf dem Druckbett angeordneten Teilen an. Beginne mit der Datei `instrukcja`."
   ]
  },
  "fr": {
@@ -245,20 +244,19 @@
   "instalacja": [
    "Téléchargez le paquet et décompressez-le.",
    "Ouvrez `Instaluj.FCMacro` dans FreeCAD et exécutez-la (Macro → Exécuter la macro). La version précédente est sauvegardée.",
-   "Redémarrez FreeCAD et choisissez l'atelier **Modelarstwo (Scale Models)**."
+   "Redémarrez FreeCAD et choisissez l'atelier **Modelarstwo (Maquettes)**."
   ],
   "ograniczenia": [
    "**Aucun modèle n'a encore été imprimé, mis en vol ou essayé sur rails.**",
    "Les modèles volants reposent sur un calcul de conception préliminaire. Le flottement des ailes et la résistance des coques n'ont pas été étudiés.",
    "Les locomotives ne sont pas motorisées, et l'Ol49 est uniquement une maquette d'exposition.",
-   "Les maquettes ont été mesurées sur photos et dessins. Certaines largeurs et faces cachées sont supposées, comme l'indique la description de chaque modèle.",
-   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+   "Les maquettes ont été mesurées sur photos et dessins. Certaines largeurs et faces cachées sont supposées, comme l'indique la description de chaque modèle."
   ],
   "kroki": [
-   "Imprimez **Clearance gauge** depuis le menu Modelarstwo. Trouvez le premier trou où la tige entre à la main et saisissez son jeu en mode avancé.",
-   "Choisissez un modèle, une taille et une imprimante, puis cliquez sur **Build model**.",
-   "**Spread into parts** montre comment le modèle s'assemble.",
-   "**Save files for printing…** crée un dossier avec les pièces disposées sur le plateau. Commencez par le fichier `instrukcja`."
+   "Imprimez **Essai de jeu** depuis le menu Modelarstwo. Trouvez le premier trou où la tige entre à la main et saisissez son jeu en mode avancé.",
+   "Choisissez un modèle, une taille et une imprimante, puis cliquez sur **Construire le modèle**.",
+   "**Éclater en pièces** montre comment le modèle s'assemble.",
+   "**Enregistrer les fichiers à imprimer…** crée un dossier avec les pièces disposées sur le plateau. Commencez par le fichier `instrukcja`."
   ]
  }
 }

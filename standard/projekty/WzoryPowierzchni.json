@@ -2,19 +2,19 @@
  "nazwa": "Wzory Powierzchni",
  "kolejnosc": 8,
  "dziedzina": "freecad",
- "wersja": "2.0",
+ "wersja": "2.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.0+",
- "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-2.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/WzoryPowierzchni/raw/main/wydania/WzoryPowierzchni-2.1.zip",
  "dodatek": {
   "folder": "freecad/SurfaceStudio",
   "klasa": "SurfaceStudioWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2027-01-01",
-  "jezyk": "Interface in English, Polish and Russian; partly in 13 other languages.",
+  "data": "2027-01-02",
+  "jezyk": "Interface in English, French, German, Polish and Russian; partly in 11 other languages.",
   "licencje": [
    [
     "MIT",
@@ -196,18 +196,17 @@
   "instalacja": [
    "Entferne den bisherigen Ordner `SurfaceStudio` aus `Mod`. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
    "Entpacke das Paket nach `Mod`. Der Ordner heißt weiterhin `SurfaceStudio`, damit sich frühere Projekte öffnen lassen.",
-   "Starte FreeCAD neu und wähle den Arbeitsbereich **Wzory Powierzchni (Surface Patterns)**."
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Wzory Powierzchni (Oberflächenmuster)**."
   ],
   "ograniczenia": [
    "Das Ergebnis ist ein Netz, kein Volumenkörper. Exportiere zum Drucken nur das Relief.",
    "Ein Relief ist auf 400 000 Dreiecke begrenzt. Das Add-on kann das Netz vergröbern und meldet das dann.",
-   "Nach einer größeren Änderung am Körper musst du die Fläche eventuell neu auswählen. In FreeCAD 26.3 unter Linux gelangen 9 von 10 Versuchen; der misslungene betraf genau das.",
-   "Die Oberfläche ist auf Englisch, Polnisch und Russisch vollständig, auf Deutsch nur teilweise; hier stehen die englischen Bezeichnungen der Schaltflächen."
+   "Nach einer größeren Änderung am Körper musst du die Fläche eventuell neu auswählen. In FreeCAD 26.3 unter Linux gelangen 9 von 10 Versuchen; der misslungene betraf genau das."
   ],
   "kroki": [
    "Öffne ein Modell und wähle eine oder mehrere Flächen.",
    "Wähle ein Muster, zum Beispiel die Rändelung **RGE**, und stelle Teilung und Höhe ein.",
-   "Klicke auf **Preview on model** und dann auf **Apply pattern to selected faces**.",
+   "Klicke auf **Vorschau am Modell** und dann auf **Muster auf ausgewählte Flächen anwenden**.",
    "Exportiere nur das Relief als STL oder 3MF und prüfe es im Slicer."
   ]
  },
@@ -231,18 +230,17 @@
   "instalacja": [
    "Supprimez l'ancien dossier `SurfaceStudio` de `Mod`. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
    "Décompressez le paquet dans `Mod`. Le dossier s'appelle toujours `SurfaceStudio` pour que les projets antérieurs s'ouvrent.",
-   "Redémarrez FreeCAD et choisissez l'atelier **Wzory Powierzchni (Surface Patterns)**."
+   "Redémarrez FreeCAD et choisissez l'atelier **Wzory Powierzchni (Motifs de surface)**."
   ],
   "ograniczenia": [
    "Le résultat est un maillage, pas un solide. N'exportez que le relief pour l'impression.",
    "Un relief est limité à 400 000 triangles. L'extension peut simplifier le maillage et vous en avertit.",
-   "Après une modification importante du solide, il faut parfois resélectionner la face. Dans FreeCAD 26.3 sous Linux, 9 essais sur 10 ont réussi ; l'échec concernait justement ce cas.",
-   "L'interface est complète en anglais, polonais et russe, et seulement partielle en français ; cette page donne les noms anglais des boutons."
+   "Après une modification importante du solide, il faut parfois resélectionner la face. Dans FreeCAD 26.3 sous Linux, 9 essais sur 10 ont réussi ; l'échec concernait justement ce cas."
   ],
   "kroki": [
    "Ouvrez un modèle et sélectionnez une ou plusieurs faces.",
    "Choisissez un motif, par exemple le moletage **RGE**, puis réglez son pas et sa hauteur.",
-   "Cliquez sur **Preview on model**, puis sur **Apply pattern to selected faces**.",
+   "Cliquez sur **Aperçu sur le modèle**, puis sur **Appliquer le motif aux faces sélectionnées**.",
    "N'exportez que le relief en STL ou 3MF et vérifiez-le dans votre trancheur."
   ]
  }
