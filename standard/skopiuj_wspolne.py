@@ -21,6 +21,7 @@ DODATKI = {
     "Modelarstwo": ("Modelarstwo/modelarstwo", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
     "GeneratorPudelek": ("GeneratorPudelek/GeneratorPudelek/enclosure_studio", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
     "GeneratorAnten": ("GeneratorAnten/QFHStudio/qfh_studio", "jezyk", "wyglad", "panel_wspolny", "dokumentacja_wspolna"),
+    "AkuZlacza": ("AkuZlacza/akuzlacza", "jezyk", "wyglad", "panel", "dokumentacja"),
     # Te dwa dodatki mają własne katalogi tłumaczeń, a ze wspólnego modułu biorą wybór języka i przycisk.
     # Rysunek Techniczny sam jest narzędziem do dokumentacji, więc modułu dokumentacji modelu nie dostaje.
     "RysunekTechniczny": ("RysunekTechniczny/RysunekTechniczny", "rt_jezyk_wspolny", "rt_wyglad_okna", "rt_panel_wspolny", None),
@@ -29,11 +30,14 @@ DODATKI = {
 # Co każdy wspólny moduł bierze z modułu wyglądu dodatku.
 Z_WYGLADU = {"panel": "WLASNE, _ustawienia, barwy, zmiana", "dokumentacja": "glowny, ubierz"}
 
+WZOR_DOPISKOW = '{"en": "@DOPISEK_EN@", "ru": "@DOPISEK_RU@"}'
+
 
 def dane_projektu(dodatek):
     """Nazwa pokazywana ludziom i obce dopiski do niej leżą w danych projektu, bo te same są na stronie i w programie."""
     projekt = json.loads((STANDARD / "projekty" / f"{dodatek}.json").read_text(encoding="utf-8"))
-    return projekt["nazwa"], projekt["en"]["dopisek"], projekt["ru"]["dopisek"]
+    # Strony są po polsku, angielsku i rosyjsku, ale program może mieć też niemiecki i francuski.
+    return projekt["nazwa"], {kod: projekt[kod]["dopisek"] for kod in ("en", "de", "fr", "ru") if kod in projekt}
 
 
 def kopie():
@@ -42,8 +46,8 @@ def kopie():
     for dodatek, (folder, plik_jezyka, plik_wygladu, plik_panelu, plik_dokumentacji) in DODATKI.items():
         folder = PROJEKTY / folder
         kropka = "." if (folder / "__init__.py").exists() else ""
-        nazwa_dodatku, en, ru = dane_projektu(dodatek)
-        yield folder / f"{plik_jezyka}.py", wzory["jezyk"].replace("@DODATEK@", dodatek).replace("@DOPISEK_EN@", en).replace("@DOPISEK_RU@", ru)
+        nazwa_dodatku, dopiski = dane_projektu(dodatek)
+        yield folder / f"{plik_jezyka}.py", wzory["jezyk"].replace("@DODATEK@", dodatek).replace(WZOR_DOPISKOW, json.dumps(dopiski, ensure_ascii=False))
         yield folder / f"{plik_wygladu}.py", (wzory["wyglad"].replace("@DODATEK@", dodatek)
                                                .replace("@IMPORT_JEZYKA@", f"from {kropka}{plik_jezyka} import jezyk, przycisk_jezyka"))
         for nazwa, plik in (("panel", plik_panelu), ("dokumentacja", plik_dokumentacji)):

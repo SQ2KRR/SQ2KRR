@@ -26,6 +26,10 @@
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny (Технический чертёж)</a></strong> 3.1 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni (Узоры поверхности)</a></strong> 2.0 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md">AkuZłącza (Фонари на аккумуляторах)</a></strong> 0.8 · для испытаний<br>Фонари для 3D-печати, работающие от аккумуляторов электроинструмента.</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Электроника и диагностика ГБО
