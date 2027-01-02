@@ -11,6 +11,10 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Obraz do bryły"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly">Obraz do bryły (Image to Solid)</a></strong> 1.6 · do prób<br>Zamień obraz lub napis w tabliczkę, emblemat albo brelok do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza">AkuZłącza (Tool battery torches)</a></strong> 0.9 · do prób<br>Sześć modeli latarek na akumulatory DeWalt XR 18 V i Parkside X20V Team.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek">Generator Pudełek (Enclosure Generator)</a></strong> 11.5 · do prób<br>Obudowy elektroniki do druku 3D, zaprojektowane wokół Twoich płytek.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten">Generator Anten (Antenna Generator)</a></strong> 13.0 · do prób<br>Projektowanie anten: wymiary, symulacja i części do druku 3D.</td>
 </tr>

@@ -11,6 +11,10 @@
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Obraz do bryły"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md">Obraz do bryły (Изображение в модель)</a></strong> 1.6 · для испытаний<br>Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md">AkuZłącza (Фонари на аккумуляторах)</a></strong> 0.9 · для испытаний<br>Шесть моделей фонарей для аккумуляторов DeWalt XR 18 В и Parkside X20V Team.</td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorPudelek.webp" alt="Generator Pudełek"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorPudelek/blob/main/README.ru.md">Generator Pudełek (Генератор корпусов)</a></strong> 11.5 · для испытаний<br>Корпуса для электроники под 3D-печать, спроектированные вокруг ваших плат.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md"><img src="grafiki/karty/GeneratorAnten.webp" alt="Generator Anten"></a><br><strong><a href="https://github.com/SQ2KRR/GeneratorAnten/blob/main/README.ru.md">Generator Anten (Генератор антенн)</a></strong> 13.0 · для испытаний<br>Проектирование антенн: размеры, моделирование и детали для 3D-печати.</td>
 </tr>

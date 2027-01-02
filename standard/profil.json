@@ -1,4 +1,42 @@
 {
+ "karty_zewnetrzne": [
+  {
+   "repo": "ObrazDoBryly",
+   "nazwa": "Obraz do bryły",
+   "dziedzina": "freecad",
+   "wersja": "1.6",
+   "stan": "do_prob",
+   "pl": {
+    "haslo": "Zamień obraz lub napis w tabliczkę, emblemat albo brelok do druku 3D."
+   },
+   "en": {
+    "dopisek": "Image to Solid",
+    "haslo": "Turn images or text into 3D-printable signs, badges and keyrings."
+   },
+   "ru": {
+    "dopisek": "Изображение в модель",
+    "haslo": "Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста."
+   }
+  },
+  {
+   "repo": "AkuZlacza",
+   "nazwa": "AkuZłącza",
+   "dziedzina": "freecad",
+   "wersja": "0.9",
+   "stan": "do_prob",
+   "pl": {
+    "haslo": "Sześć modeli latarek na akumulatory DeWalt XR 18 V i Parkside X20V Team."
+   },
+   "en": {
+    "dopisek": "Tool battery torches",
+    "haslo": "Six torch designs for DeWalt XR 18 V and Parkside X20V Team batteries."
+   },
+   "ru": {
+    "dopisek": "Фонари на аккумуляторах",
+    "haslo": "Шесть моделей фонарей для аккумуляторов DeWalt XR 18 В и Parkside X20V Team."
+   }
+  }
+ ],
  "pl": {
   "tytul": "SQ2KRR – pracownia techniczna",
   "opis": "Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamatorów. Projekty są bezpłatne. Dodatki do FreeCAD i aplikacja BRC działają bez internetu.",

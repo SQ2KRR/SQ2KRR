@@ -245,7 +245,11 @@ def projekt_wspolny(tresc):
 
 
 def strona_profilu(projekty, jezyk):
-    tresc = json.loads((STANDARD / 'profil.json').read_text(encoding='utf-8'))[jezyk]
+    profil = json.loads((STANDARD / 'profil.json').read_text(encoding='utf-8'))
+    tresc = profil[jezyk]
+    # Te projekty utrzymują własne README i banery. Pełny wpis ma pierwszeństwo.
+    znane = {p['repo'] for p in projekty}
+    projekty = [p for p in profil.get('karty_zewnetrzne', []) if p['repo'] not in znane] + list(projekty)
     dzialy = '\n\n'.join(f"## {nazwy[jezyk]}\n\n{tabela_kart([p for p in projekty if p['dziedzina'] == kod], jezyk)}"
                          for kod, nazwy in DZIEDZINY.items())
     return f"""<!-- Ten plik tworzy standard/zbuduj.py. Zmieniaj dane w standard/profil.json i standard/projekty/. -->
