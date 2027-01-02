@@ -161,13 +161,18 @@ class Dokument:
 
 # ------------------------------------------------------------------ części z dokumentu FreeCAD
 
+def _pusty(ksztalt):
+    """Zespół bez żadnej bryły nie jest „null”, ale nie ma gabarytów, więc rysunek kończyłby się błędem."""
+    return ksztalt.isNull() or not ksztalt.Vertexes
+
+
 def _lisciaste(obiekt):
     """Obiekty z bryłą albo siatką; grupy i kontenery rozwijamy do ich zawartości."""
     dzieci = [d for d in getattr(obiekt, "Group", []) if d.TypeId != "App::Origin"]
     if dzieci and obiekt.TypeId != "PartDesign::Body":
         for dziecko in dzieci:
             yield from _lisciaste(dziecko)
-    elif hasattr(obiekt, "Mesh") or (hasattr(obiekt, "Shape") and not obiekt.Shape.isNull()):
+    elif hasattr(obiekt, "Mesh") or (hasattr(obiekt, "Shape") and not _pusty(obiekt.Shape)):
         yield obiekt
 
 

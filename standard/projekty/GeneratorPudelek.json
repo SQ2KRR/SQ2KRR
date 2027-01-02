@@ -2,12 +2,12 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "11.4",
+ "wersja": "11.5",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-11.4.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-11.5.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
@@ -162,7 +162,7 @@
   "ograniczenia": [
    "Komory na akumulator ani płaskiej radiostacji nikt jeszcze nie wydrukował. Daj bezpiecznik tuż za stykami i odcięcie przy ok. 15 V, bo akumulator może nie mieć własnego zabezpieczenia. Obudów do Joker SDR też nikt nie wydrukował, a wymiary płytek Mini i Mikro są założone.",
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
-   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 11.4 nie drukowano. Pałąk radiostacji obciąż na próbę, zanim zaczniesz ją za niego nosić."
+   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 11.5 nie drukowano. Pałąk radiostacji obciąż na próbę, zanim zaczniesz ją za niego nosić."
   ],
   "kroki": [
    "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
@@ -214,7 +214,7 @@
   "ograniczenia": [
    "Nobody has printed the battery bay or the flat radio yet. Fit a fuse right after the contacts and a cut-off at about 15 V, because the battery may have no protection of its own. Nobody has printed the Joker SDR enclosures either, and the Mini and Mikro board sizes are assumed.",
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
-   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 11.4 has not been test-printed. Load-test the carrying bail of the radio before you carry the radio by it."
+   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 11.5 has not been test-printed. Load-test the carrying bail of the radio before you carry the radio by it."
   ],
   "kroki": [
    "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
@@ -266,7 +266,7 @@
   "ograniczenia": [
    "Отсек для аккумулятора и плоскую радиостанцию ещё никто не печатал. Поставьте предохранитель сразу за контактами и отключение примерно при 15 В: у аккумулятора может не быть собственной защиты. Корпуса для Joker SDR тоже ещё никто не печатал, а размеры плат Mini и Mikro приняты условно.",
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
-   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 11.4 ещё не печатали. Испытайте дугу радиостанции нагрузкой, прежде чем носить её за дугу."
+   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 11.5 ещё не печатали. Испытайте дугу радиостанции нагрузкой, прежде чем носить её за дугу."
   ],
   "kroki": [
    "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",

@@ -454,9 +454,19 @@ class Naglowek(QtWidgets.QFrame):
             QtWidgets.QToolTip.hideText()
         self.przelaczono_dymki.emit(wlaczone)
 
+    _w_filtrze = False
+
     def eventFilter(self, obiekt, zdarzenie):
         """Gasi dymki tylko w panelu z tym nagłówkiem; reszta FreeCAD zachowuje swoje."""
-        if zdarzenie.type() != QtCore.QEvent.ToolTip or self.dymki.isChecked() or obiekt is self.dymki:
+        # Samo odczytanie rodzaju potrafi posprzątać stare obiekty Qt, a ich znikanie wysyła następne zdarzenia do tego filtra.
+        if self._w_filtrze:
+            return False
+        self._w_filtrze = True
+        try:
+            rodzaj = zdarzenie.type()
+        finally:
+            self._w_filtrze = False
+        if rodzaj != QtCore.QEvent.ToolTip or self.dymki.isChecked() or obiekt is self.dymki:
             return False
         panel = self.parentWidget()
         return isinstance(obiekt, QtWidgets.QWidget) and panel is not None and panel.isAncestorOf(obiekt)
