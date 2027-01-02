@@ -46,25 +46,33 @@
    "INSTRUKCJA_SOYUZ.md",
    "Obudowa Soyuz",
    "Soyuz housing (Polish)",
-   "Корпус Soyuz (на польском)"
+   "Корпус Soyuz (на польском)",
+   "Soyuz-Gehäuse (Polnisch)",
+   "Corps Soyuz (en polonais)"
   ],
   [
    "STAN_PROJEKTU.md",
    "Co sprawdzono",
    "Test status (Polish)",
-   "Что проверено (на польском)"
+   "Что проверено (на польском)",
+   "Prüfstand (Polnisch)",
+   "État des essais (en polonais)"
   ],
   [
    "grafiki/wydruk/README.md",
    "Galeria wydruku",
    "Print gallery (Polish)",
-   "Галерея печати (на польском)"
+   "Галерея печати (на польском)",
+   "Druckgalerie (Polnisch)",
+   "Galerie d'impressions (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -177,5 +185,81 @@
   ],
   "podpis_planszy": "Штатив для антенны — виды конструкции на презентационном листе Rysunek Techniczny"
  },
- "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp"
+ "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp",
+ "de": {
+  "dopisek": "Stative und Halterungen",
+  "haslo": "Stative, Telefonhalter, Ausleger und Mikrofongehäuse für den 3D-Druck.",
+  "opis": "26 Projekte in einem Panel: Klappstative mit Gewinde G 1/2, schlanke Stative mit Schrauben M6 und M8, Mikrofone, Telefonhalter, Tischklemme und Ausleger. Jedes Teil hat seine Farbe, und die 3MF-Dateien trennen die Teile nach Filament.",
+  "mozliwosci": [
+   "Acht Varianten des Klappstativs und vier schlanke Stative; jedes Maß lässt sich ändern",
+   "Verzahnte Gelenke M6 und M8 und leichte M5: Tischklemme, Ausleger, Telefonhalter, Mikrofonspinne",
+   "Druckbares Gehäuse Soyuz 017 mit wechselbarer Kapsel und Gewinde G 1/2, ein Studiogehäuse sowie Referenzmodelle Soyuz 017 und Shure Super 55",
+   "Neun Farbsätze, getrennt nach Filament und Druckplatte, 3MF-Dateien für Bambu Studio und OrcaSlicer",
+   "Baugruppenzeichnungen, Dokumentation als PDF oder HTML, einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung"
+  ],
+  "podpisy": [
+   "Gedrucktes Stativ mit QFH-Antenne und RTK-Empfänger",
+   "Druck: Beine, Flügelknöpfe und Gummisohlen",
+   "CAD-Modell: Telefonhalter mit Verzahnung, Version 1.7"
+  ],
+  "instalacja": [
+   "Lade `Statywy-4.2.zip` herunter und entpacke die Datei. Darin liegt der Ordner `Statywy`.",
+   "Lösche den ganzen alten Ordner `Statywy` aus `Mod` und lege den neuen dort ab. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Statywy (Tripods and Mounts)**."
+  ],
+  "ograniczenia": [
+   "Der Autor hat das Stativ 0.8 in PLA gedruckt: Das Gewinde G 1/2 passt und die Beine klappen richtig, aber der Flügelknopf passte nicht an das untere Gelenk und die Füße wurden zu klein. Das ist in Version 0.9 korrigiert. Auch das kleine Stativ mit dieser Korrektur wurde gedruckt: Die Flügelknöpfe passen an die unteren Gelenke (siehe Druckgalerie). Die übrigen Varianten, Halter, Ausleger und Mikrofongehäuse wurden nur am Rechner geprüft.",
+   "Tragfähigkeit und Haltbarkeit wurden für keine Variante berechnet oder gemessen. Teste Telefonhalter, Tischklemme und Ausleger zuerst mit einer Ersatzlast über einer weichen Unterlage. Verwende sie nicht an Fahrzeugen oder über Menschen.",
+   "Die neuen Teile der Versionen 4.x, auch das Soyuz-Gehäuse, hat noch niemand gedruckt oder zusammengebaut: Sie wurden nur am Rechner geprüft.",
+   "Name und Zeichen Soyuz gehören ihrem Inhaber; dies ist ein Hobbyprojekt ohne Verbindung zu ihm.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Wähle den Arbeitsbereich **Statywy (Tripods and Mounts)**. Rechts öffnet sich ein Panel; wenn du es schließt, öffnet es das Symbol **Statywy panel** wieder.",
+   "Klicke im Schritt “1. What are you designing” auf ein Bild, z. B. **Mini tripod** oder **With gear rack**. Lass die Maße beim ersten Bau unverändert.",
+   "Ändere im Schritt “2. Dimensions, look and colours” die Maße und beobachte die Vorschau. **Advanced** zeigt alle Optionen, und das Suchfeld findet jede davon.",
+   "Mikrofone findest du in der Gruppe **Microphones**: Referenzmodelle und druckbare Gehäuse.",
+   "Klicke auf **Create in document**, dann auf **Print 3MF** und wähle die Teilegruppen.",
+   "Besorge die Schrauben: 6 × M3×25 für die Mini-Variante oder 6 × M4×35 für die verstärkte, mit Muttern und Unterlegscheiben. Drücke die Muttern in die Knöpfe, schraube die Beine an den Sockel und schiebe die Sohlen seitlich bis zum Anschlag ein."
+  ],
+  "podpis_planszy": "Antennenstativ: Entwurfsansichten auf einer Präsentationszeichnung aus Rysunek Techniczny"
+ },
+ "fr": {
+  "dopisek": "Trépieds et supports",
+  "haslo": "Trépieds, supports de téléphone, perches et corps de microphone à imprimer en 3D.",
+  "opis": "26 projets dans un seul panneau : trépieds pliants à filetage G 1/2, trépieds fins à vis M6 et M8, microphones, supports de téléphone, pince de table et perches. Chaque pièce a sa couleur et les fichiers 3MF les séparent par filament.",
+  "mozliwosci": [
+   "Huit variantes de trépied pliant et quatre trépieds fins ; toutes les cotes sont modifiables",
+   "Articulations crantées M6 et M8, et M5 légères : pince de table, perches, supports de téléphone, suspension de microphone",
+   "Corps Soyuz 017 imprimable à capsule remplaçable et filetage G 1/2, un corps de studio, et des modèles de référence Soyuz 017 et Shure Super 55",
+   "Neuf jeux de couleurs, séparés par filament et par plateau, fichiers 3MF pour Bambu Studio et OrcaSlicer",
+   "Plans d'assemblage, documentation en PDF ou HTML, mode simple et mode avancé, une description de chaque réglage"
+  ],
+  "podpisy": [
+   "Trépied imprimé avec antenne QFH et récepteur RTK",
+   "Impression : pieds, boutons à ailettes et semelles souples",
+   "Modèle CAO : support de téléphone à crémaillère, version 1.7"
+  ],
+  "instalacja": [
+   "Téléchargez `Statywy-4.2.zip` et décompressez-le. Il contient le dossier `Statywy`.",
+   "Supprimez tout l'ancien dossier `Statywy` de `Mod` et placez-y le nouveau. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Statywy (Tripods and Mounts)**."
+  ],
+  "ograniczenia": [
+   "L'auteur a imprimé le trépied 0.8 en PLA : le filetage G 1/2 convient et les pieds se plient correctement, mais le bouton à ailettes ne passait pas à l'articulation du bas et les patins étaient trop petits. La version 0.9 corrige cela. Le petit trépied ainsi corrigé a aussi été imprimé : les boutons passent aux articulations du bas (voir la galerie d'impressions). Les autres variantes, supports, perches et corps de microphone n'ont été vérifiés que par logiciel.",
+   "La charge admissible et la durabilité n'ont été ni calculées ni mesurées, pour aucune variante. Essayez d'abord le support de téléphone, la pince de table et les perches avec une charge factice au-dessus d'une surface souple. Ne les utilisez ni sur un véhicule ni au-dessus de personnes.",
+   "Personne n'a encore imprimé ni assemblé les nouvelles pièces 4.x, corps Soyuz compris : elles n'ont été vérifiées que par logiciel.",
+   "Le nom et le signe Soyuz appartiennent à leur propriétaire ; ce projet de loisir n'a aucun lien avec lui.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Choisissez l'atelier **Statywy (Tripods and Mounts)**. Un panneau s'ouvre à droite ; si vous le fermez, l'icône **Statywy panel** le rouvre.",
+   "À l'étape “1. What are you designing”, cliquez sur une image, par exemple **Mini tripod** ou **With gear rack**. Gardez les cotes telles quelles pour un premier montage.",
+   "À l'étape “2. Dimensions, look and colours”, changez les cotes et observez l'aperçu. **Advanced** affiche toutes les options, et le champ de recherche trouve chacune d'elles.",
+   "Les microphones sont dans le groupe **Microphones** : modèles de référence et corps imprimables.",
+   "Cliquez sur **Create in document**, puis sur **Print 3MF** et choisissez les groupes de pièces.",
+   "Préparez les vis : 6 × M3×25 pour la variante mini ou 6 × M4×35 pour la variante renforcée, avec écrous et rondelles. Enfoncez les écrous dans les boutons, vissez les pieds à l'embase et glissez les semelles par le côté jusqu'à la butée."
+  ],
+  "podpis_planszy": "Trépied d'antenne : vues du projet sur un dessin de présentation Rysunek Techniczny"
+ }
 }

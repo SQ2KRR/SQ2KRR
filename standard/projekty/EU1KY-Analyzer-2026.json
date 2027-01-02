@@ -25,25 +25,33 @@
    "docs/EU1KY-PL_2026_V2.2_ANALIZA_Rozdzialy_6-7.pdf",
    "Analiza: S21, skaner, TDR",
    "Analysis: S21, scanner, TDR (Polish)",
-   "Анализ: S21, сканер, TDR (на польском)"
+   "Анализ: S21, сканер, TDR (на польском)",
+   "Analyse: S21, Scanner, TDR (Polnisch)",
+   "Analyse : S21, scanner, TDR (en polonais)"
   ],
   [
    "docs/EU1KY-PL_2026_V2.1_Manual_Part_1_Measurement.pdf",
    "Pomiary",
    "Measurements (Polish)",
-   "Измерения (на польском)"
+   "Измерения (на польском)",
+   "Messungen (Polnisch)",
+   "Mesures (en polonais)"
   ],
   [
    "docs/EU1KY-RU_2026_V2.1_Manual_Part_1_Measurement.pdf",
    "Pomiary po rosyjsku",
    "Measurements (Russian)",
-   "Измерения"
+   "Измерения",
+   "Messungen (Russisch)",
+   "Mesures (en russe)"
   ],
   [
    "https://github.com/SQ2KRR/EU1KY-Analyzer-2026/releases",
    "Wcześniejsze wersje",
    "Previous versions",
-   "Предыдущие версии"
+   "Предыдущие версии",
+   "Frühere Versionen",
+   "Versions précédentes"
   ]
  ],
  "pl": {
@@ -143,6 +151,72 @@
    "Подключите антенну, выберите диапазон и запустите график КСВ.",
    "Чтобы измерить кабель, выберите **Анализ → TDR**. Для кабеля известной длины задайте и сохраните Vf.",
    "Для S21 сначала выполните калибровку THRU, затем калибровку с аттенюатором 30 дБ."
+  ]
+ },
+ "de": {
+  "haslo": "Erweiterte Firmware für den Antennenanalysator EU1KY.",
+  "opis": "Neue Oberfläche und zusätzliche Messungen für Analysatoren mit dem Board STM32F746G-DISCO. Menüs auf Polnisch, Englisch, Deutsch und Russisch.",
+  "mozliwosci": [
+   "Impedanz, SWR, Smith-Diagramm und Antennenabstimmung",
+   "Skalare S21-Messung mit Filteranalyse",
+   "TDR: Kabellänge und Stoßstellen der Impedanz",
+   "HF-Scanner sowie Messung von L, C, R und Quarzen",
+   "Signalgenerator, WSPR und FT8"
+  ],
+  "podpisy": [
+   "Hauptmenü",
+   "SWR-Diagramm",
+   "Induktivitätsmessung"
+  ],
+  "instalacja": [
+   "Lade die BIN-Datei herunter.",
+   "Verbinde das Board STM32F746G-DISCO über USB und kopiere die Datei auf sein Laufwerk.",
+   "Prüfe nach dem Start den Kalibrierstatus, bevor du genau misst."
+  ],
+  "ograniczenia": [
+   "**Sendeleistung darf nie an den Eingang des Analysators gelangen.** Trenne den Sender vor der Messung von der Antenne.",
+   "Für S21 muss der Ausgang CLK2 des Si5351 auf eine zusätzliche Buchse geführt sein. Viele Analysatoren haben sie nicht.",
+   "Dies ist ein Amateurmessgerät. Die Phase von S21 wird nicht gemessen."
+  ],
+  "niezaleznosc": "Das Projekt baut auf der Firmware von Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC und weiteren Mitwirkenden auf. Deshalb gilt die Lizenz GPL v3.",
+  "kroki": [
+   "Führe die OSL-Kalibrierung am Ende des Messkabels durch: OPEN, SHORT und LOAD.",
+   "Schließe die Antenne an, wähle ein Band und starte das SWR-Diagramm.",
+   "Zum Messen eines Kabels wähle **Analysis → TDR**. Bei bekannter Länge stellst du Vf ein und speicherst den Wert.",
+   "Für S21 führe zuerst die THRU-Kalibrierung durch und kalibriere dann mit einem 30-dB-Dämpfungsglied."
+  ]
+ },
+ "fr": {
+  "haslo": "Micrologiciel étendu pour l'analyseur d'antennes EU1KY.",
+  "opis": "Une nouvelle interface et des mesures supplémentaires pour les analyseurs à carte STM32F746G-DISCO. Menus en polonais, anglais, allemand et russe.",
+  "mozliwosci": [
+   "Impédance, ROS, abaque de Smith et accord d'antennes",
+   "Mesure scalaire de S21 avec analyse de filtres",
+   "TDR : longueur de câble et ruptures d'impédance",
+   "Scanner RF, mesure de L, C, R et des quartz",
+   "Générateur de signaux, WSPR et FT8"
+  ],
+  "podpisy": [
+   "Menu principal",
+   "Courbe de ROS",
+   "Mesure d'inductance"
+  ],
+  "instalacja": [
+   "Téléchargez le fichier BIN.",
+   "Reliez la carte STM32F746G-DISCO en USB et copiez le fichier sur son lecteur.",
+   "Après le démarrage, contrôlez l'état de la calibration avant toute mesure précise."
+  ],
+  "ograniczenia": [
+   "**La puissance d'un émetteur ne doit jamais atteindre l'entrée de l'analyseur.** Débranchez l'émetteur de l'antenne avant de mesurer.",
+   "S21 demande que la sortie CLK2 du Si5351 soit reliée à un connecteur supplémentaire. Beaucoup d'analyseurs n'en ont pas.",
+   "C'est un instrument d'amateur. La phase de S21 n'est pas mesurée."
+  ],
+  "niezaleznosc": "Le projet s'appuie sur le micrologiciel créé par Yury Kuchura EU1KY, Wolfgang Kiefer DH1AKF, Ian Lee KD8CEC et d'autres contributeurs. C'est pourquoi la licence GPL v3 s'applique.",
+  "kroki": [
+   "Effectuez la calibration OSL au bout du câble de mesure : OPEN, SHORT et LOAD.",
+   "Branchez l'antenne, choisissez une bande et lancez la courbe de ROS.",
+   "Pour mesurer un câble, choisissez **Analysis → TDR**. Si sa longueur est connue, réglez et enregistrez son Vf.",
+   "Pour S21, effectuez d'abord la calibration THRU, puis calibrez avec un atténuateur de 30 dB."
   ]
  }
 }

@@ -15,16 +15,70 @@
   "freecad": "1.1.0",
   "data": "2027-01-02",
   "jezyk": "Interface in English, French, German, Polish and Russian.",
-  "licencje": [["MIT", "LICENSE"], ["Bitstream-Vera", "czcionki/LICENCJA-DejaVu.txt"]],
-  "tagi": ["stencil", "painting", "lettering", "SVG", "bridges", "3D printing", "szablon"]
+  "licencje": [
+   [
+    "MIT",
+    "LICENSE"
+   ],
+   [
+    "Bitstream-Vera",
+    "czcionki/LICENCJA-DejaVu.txt"
+   ]
+  ],
+  "tagi": [
+   "stencil",
+   "painting",
+   "lettering",
+   "SVG",
+   "bridges",
+   "3D printing",
+   "szablon"
+  ]
  },
- "baner": {"zdjecia": ["SQ2KRR/standard/zrodla/szablony_malarskie.webp"], "dopasowanie": "contain"},
- "obrazy": ["grafiki/panel.webp", "grafiki/podzial.webp", "grafiki/drugi_szablon.webp"],
+ "baner": {
+  "zdjecia": [
+   "SQ2KRR/standard/zrodla/szablony_malarskie.webp"
+  ],
+  "dopasowanie": "contain"
+ },
+ "obrazy": [
+  "grafiki/panel.webp",
+  "grafiki/podzial.webp",
+  "grafiki/drugi_szablon.webp"
+ ],
  "dokumenty": [
-  ["dokumentacja/INSTRUKCJA.md", "Instrukcja", "User guide (Polish)", "Инструкция (на польском)"],
-  ["dokumentacja/RAPORT_TESTOW.md", "Raport testów", "Test report (Polish)", "Отчёт об испытаниях (на польском)"],
-  ["STAN_PROJEKTU.md", "Co sprawdzono", "Test status (Polish)", "Что проверено (на польском)"],
-  ["CHANGELOG.md", "Historia zmian", "Changelog (Polish)", "История изменений (на польском)"]
+  [
+   "dokumentacja/INSTRUKCJA.md",
+   "Instrukcja",
+   "User guide (Polish)",
+   "Инструкция (на польском)",
+   "Benutzerhandbuch (Polnisch)",
+   "Manuel d'utilisation (en polonais)"
+  ],
+  [
+   "dokumentacja/RAPORT_TESTOW.md",
+   "Raport testów",
+   "Test report (Polish)",
+   "Отчёт об испытаниях (на польском)",
+   "Prüfbericht (Polnisch)",
+   "Rapport d'essais (en polonais)"
+  ],
+  [
+   "STAN_PROJEKTU.md",
+   "Co sprawdzono",
+   "Test status (Polish)",
+   "Что проверено (на польском)",
+   "Prüfstand (Polnisch)",
+   "État des essais (en polonais)"
+  ],
+  [
+   "CHANGELOG.md",
+   "Historia zmian",
+   "Changelog (Polish)",
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
+  ]
  ],
  "pl": {
   "haslo": "Drukowane szablony do malowania napisów i wzorów, także większych od stołu drukarki.",
@@ -38,7 +92,11 @@
    "Gniazda na magnesy, znaczniki osi, numery paneli i plan w skali 1:1 z linijką kontrolną",
    "Próbnik mostków i próbnik złączy, widok miejsc za wąskich dla dyszy, eksport STL, 3MF, STEP i SVG"
   ],
-  "podpisy": ["Panel z edytorem mostków w FreeCAD 26.3", "Wzór 500 mm podzielony na panele łączone, model CAD", "Maska i drugi szablon do zamalowania mostków"],
+  "podpisy": [
+   "Panel z edytorem mostków w FreeCAD 26.3",
+   "Wzór 500 mm podzielony na panele łączone, model CAD",
+   "Maska i drugi szablon do zamalowania mostków"
+  ],
   "instalacja": [
    "W konsoli Pythona FreeCAD wpisz `App.getUserAppDataDir()`, żeby poznać folder danych.",
    "Usuń stary folder `Mod/SzablonyMalarskie`, jeśli istnieje, i rozpakuj paczkę do `Mod`.",
@@ -69,7 +127,11 @@
    "Magnet pockets, centre marks, panel numbers and a 1:1 plan with a control ruler",
    "Bridge and joint test prints, a view of places too narrow for the nozzle, STL, 3MF, STEP and SVG export"
   ],
-  "podpisy": ["The panel with the bridge editor in FreeCAD 26.3 (Polish interface)", "A 500 mm design split into joined panels, CAD model", "The mask and the second stencil that covers the bridge marks"],
+  "podpisy": [
+   "The panel with the bridge editor in FreeCAD 26.3 (Polish interface)",
+   "A 500 mm design split into joined panels, CAD model",
+   "The mask and the second stencil that covers the bridge marks"
+  ],
   "instalacja": [
    "Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
    "Remove the old `Mod/SzablonyMalarskie` folder if there is one, then extract the package into `Mod`.",
@@ -100,7 +162,11 @@
    "Гнёзда для магнитов, метки осей, номера панелей и план 1:1 с контрольной линейкой",
    "Образцы перемычек и соединений, просмотр мест, слишком узких для сопла, экспорт STL, 3MF, STEP и SVG"
   ],
-  "podpisy": ["Панель с редактором перемычек в FreeCAD 26.3 (интерфейс на польском)", "Рисунок 500 мм, разделённый на соединяемые панели, модель CAD", "Маска и второй трафарет для закраски перемычек"],
+  "podpisy": [
+   "Панель с редактором перемычек в FreeCAD 26.3 (интерфейс на польском)",
+   "Рисунок 500 мм, разделённый на соединяемые панели, модель CAD",
+   "Маска и второй трафарет для закраски перемычек"
+  ],
   "instalacja": [
    "Выполните `App.getUserAppDataDir()` в консоли Python FreeCAD, чтобы узнать папку данных.",
    "Удалите старую папку `Mod/SzablonyMalarskie`, если она есть, и распакуйте архив в `Mod`.",
@@ -116,6 +182,76 @@
    "Проверьте опоры в виде **Перемычки**. Красное поле означает, что эта часть выпадет из маски.",
    "Задайте ширину рисунка и свой принтер, затем нажмите **Создать трафарет**.",
    "Сохраните файлы через **Экспорт → Панели STL с картой…**. Начните с **Образца перемычек**."
+  ]
+ },
+ "de": {
+  "dopisek": "Malschablonen",
+  "haslo": "Gedruckte Schablonen für Schriften und Motive, auch größer als das Druckbett.",
+  "opis": "Aus einem Bild, einer SVG-Zeichnung oder einem Text wird eine dünne Maske mit Rahmen. Das Add-on hält das Innere von Buchstaben mit Stegen und teilt ein großes Motiv in Felder.",
+  "mozliwosci": [
+   "Glatte Ausschnitte aus Kurven statt Pixelstufen",
+   "Stege, die das Programm vorschlägt und die du mit der Maus anpasst: hinzufügen, verschieben, löschen, Breite ändern",
+   "Eine zweite Schablone zum Übermalen der Stegspuren, mit Passlöchern zum Ausrichten beider Masken",
+   "Große Motive in Feldern, die mit Zungen verbunden oder einzeln mit Überlappung gemalt werden; die Teilungslinien verschiebst du mit der Maus",
+   "Text auf einer Maske, auch im Bogen, oder schmale Buchstabenstreifen, die sich zu längerem Text verbinden",
+   "Magnettaschen, Mittenmarken, Feldnummern und ein Plan im Maßstab 1:1 mit Kontrolllineal",
+   "Probedrucke für Stege und Verbindungen, Anzeige von Stellen, die für die Düse zu schmal sind, Export als STL, 3MF, STEP und SVG"
+  ],
+  "podpisy": [
+   "Das Panel mit dem Stegeditor in FreeCAD 26.3 (polnische Oberfläche)",
+   "Ein 500-mm-Motiv, geteilt in verbundene Felder, CAD-Modell",
+   "Die Maske und die zweite Schablone, die die Stegspuren abdeckt"
+  ],
+  "instalacja": [
+   "Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Entferne den alten Ordner `Mod/SzablonyMalarskie`, falls vorhanden, und entpacke das Paket nach `Mod`.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Szablony malarskie (Painting Stencils)**."
+  ],
+  "ograniczenia": [
+   "**Bisher wurde keine Schablone aus Version 1.0 gedruckt oder zum Malen verwendet.** Modelle und Dateien wurden nur am Rechner geprüft.",
+   "Ermittle Stegbreite, Spiel der Verbindungen und Magnetkraft mit den Probedrucken. Sie hängen von Drucker, Filament und Farbe ab.",
+   "Zu viel Farbe läuft unter die Maske. Male zuerst eine Probe auf einer ähnlichen Oberfläche."
+  ],
+  "kroki": [
+   "Öffne den Arbeitsbereich **Szablony malarskie**. Lade ein Bild, gib Text ein oder wähle ein Motiv aus der **Bibliothek**.",
+   "Prüfe den Halt in der Ansicht **Stege**. Eine rote Fläche bedeutet, dass dieser Teil aus der Maske fällt.",
+   "Stelle die Breite des Motivs und deinen Drucker ein und klicke auf **Schablone erstellen**.",
+   "Speichere die Dateien mit **Export → STL-Felder mit Plan…**. Beginne mit der **Stegprobe**."
+  ]
+ },
+ "fr": {
+  "dopisek": "Pochoirs de peinture",
+  "haslo": "Pochoirs imprimés pour textes et motifs, même plus grands que le plateau.",
+  "opis": "Une image, un dessin SVG ou un texte devient un masque fin avec cadre. L'extension retient le centre des lettres par des ponts et divise un grand motif en panneaux.",
+  "mozliwosci": [
+   "Découpes lisses faites de courbes et non de marches de pixels",
+   "Ponts proposés par le programme et ajustés à la souris : ajouter, déplacer, supprimer, changer la largeur",
+   "Un second pochoir pour repeindre les traces des ponts, avec trous de repérage pour aligner les deux masques",
+   "Grands motifs divisés en panneaux assemblés par languettes, ou peints un par un avec recouvrement ; les lignes de coupe se déplacent à la souris",
+   "Texte sur un seul masque, aussi en arc, ou bandes de lettres étroites qui s'assemblent en texte plus long",
+   "Logements d'aimants, repères de centre, numéros de panneaux et plan 1:1 avec règle de contrôle",
+   "Impressions d'essai des ponts et des liaisons, affichage des endroits trop étroits pour la buse, export STL, 3MF, STEP et SVG"
+  ],
+  "podpisy": [
+   "Le panneau et l'éditeur de ponts dans FreeCAD 26.3 (interface en polonais)",
+   "Un motif de 500 mm divisé en panneaux assemblés, modèle CAO",
+   "Le masque et le second pochoir qui couvre les traces des ponts"
+  ],
+  "instalacja": [
+   "Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Supprimez l'ancien dossier `Mod/SzablonyMalarskie` s'il existe, puis décompressez le paquet dans `Mod`.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Szablony malarskie (Painting Stencils)**."
+  ],
+  "ograniczenia": [
+   "**Aucun pochoir de la version 1.0 n'a encore été imprimé ni utilisé pour peindre.** Les modèles et fichiers n'ont été vérifiés que par logiciel.",
+   "Déterminez la largeur des ponts, le jeu des liaisons et la force des aimants avec les impressions d'essai. Ils dépendent de l'imprimante, du filament et de la peinture.",
+   "Trop de peinture s'infiltre sous le masque. Faites d'abord un essai sur une surface semblable."
+  ],
+  "kroki": [
+   "Ouvrez l'atelier **Szablony malarskie**. Chargez une image, saisissez un texte ou choisissez un motif dans la **Bibliothèque**.",
+   "Vérifiez les appuis dans la vue **Ponts**. Une zone rouge signifie que cette partie tombera du masque.",
+   "Réglez la largeur du motif et votre imprimante, puis cliquez sur **Créer le pochoir**.",
+   "Enregistrez les fichiers avec **Exporter → Panneaux STL avec plan…**. Commencez par l'**Essai de ponts**."
   ]
  }
 }

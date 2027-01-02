@@ -50,49 +50,65 @@
    "dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md",
    "Antena QFH krok po kroku",
    "QFH antenna step by step (Polish)",
-   "Антенна QFH шаг за шагом (на польском)"
+   "Антенна QFH шаг за шагом (на польском)",
+   "QFH-Antenne Schritt für Schritt (Polnisch)",
+   "Antenne QFH pas à pas (en polonais)"
   ],
   [
    "QFHStudio/docs/STACJA_BS.md",
    "Jak zbudować stację bazową RTK",
    "How to build the RTK base station (Polish)",
-   "Как собрать базовую станцию RTK (на польском)"
+   "Как собрать базовую станцию RTK (на польском)",
+   "So baust du die RTK-Basisstation (Polnisch)",
+   "Construire la station de base RTK (en polonais)"
   ],
   [
    "QFHStudio/docs/RTK_TEREN.md",
    "QFH RTK i Teren: składanie",
    "RTK and Teren QFH: assembly (Polish)",
-   "QFH RTK и Teren: сборка (на польском)"
+   "QFH RTK и Teren: сборка (на польском)",
+   "RTK und Teren QFH: Zusammenbau (Polnisch)",
+   "RTK et Teren QFH : assemblage (en polonais)"
   ],
   [
    "QFHStudio/docs/INSTRUKCJA.pdf",
    "Instrukcja PDF",
    "User guide, PDF (Polish)",
-   "Инструкция, PDF (на польском)"
+   "Инструкция, PDF (на польском)",
+   "Benutzerhandbuch, PDF (Polnisch)",
+   "Manuel d'utilisation, PDF (en polonais)"
   ],
   [
    "QFHStudio/README.md",
    "Lista anten",
    "Antenna list (Polish)",
-   "Список антенн (на польском)"
+   "Список антенн (на польском)",
+   "Antennenliste (Polnisch)",
+   "Liste des antennes (en polonais)"
   ],
   [
    "QFHStudio/RAPORT_TESTOW.md",
    "Raport testów",
    "Test report (Polish)",
-   "Отчёт об испытаниях (на польском)"
+   "Отчёт об испытаниях (на польском)",
+   "Prüfbericht (Polnisch)",
+   "Rapport d'essais (en polonais)"
   ],
   [
    "https://github.com/SQ2KRR/GeneratorPudelek/blob/main/grafiki/prototyp/bs/README.md",
    "Galeria stacji bazowej",
    "Base station gallery (Polish)",
-   "Галерея базовой станции (на польском)"
+   "Галерея базовой станции (на польском)",
+   "Galerie der Basisstation (Polnisch)",
+   "Galerie de la station de base (en polonais)"
   ],
   [
    "QFHStudio/CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -209,6 +225,86 @@
    "Нажмите **Построить антенну**. Проверьте результаты и окно **Теория и формулы**.",
    "Сохраните детали в STL или 3MF, а сборочный чертёж и перечень деталей в PDF.",
    "Соберите антенну по перечню и измерьте её. Пример с длинами проводов: [антенна QFH шаг за шагом (на польском)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
+  ]
+ },
+ "de": {
+  "dopisek": "Antennengenerator",
+  "haslo": "Antennenentwurf: Maße, Simulation und 3D-druckbare Teile.",
+  "opis": "Gib Frequenz und Antennentyp ein. Das Add-on berechnet Maße und Eigenschaften und baut danach das Modell samt Halterungen. Es arbeitet offline. Früher hieß es Antenna Studio und QFH Studio.",
+  "mozliwosci": [
+   "Dipol, Faltdipol, Loop, GP, 5/8 λ, J-Pole, QFH, Delta Loop, Quad, Yagi, Moxon, LPDA, Biquad, Helix und WLAN",
+   "Formeln mit Quellen, Bemessung und Simulation der Eigenschaften",
+   "Boom- und Masthalter, Steckverbinder, Anschlussdosen und Abdeckungen",
+   "Drei Festigkeitsstufen und drei Arten der Verstärkung, kräftige Isolatoren für Drahtantennen",
+   "Robuste Speisedose mit TPU-Dichtung für Drahtdipole und Delta Loops",
+   "RTK-QFH nach Messschiebermaßen: vier Verbindungen zwischen Rahmen und Platte, Kammer mit TPU-Dichtung, Entwurf als JSON-Datei",
+   "Baugruppenzeichnungen und das Blatt „Drucken und kaufen“",
+   "Export als STL, 3MF, STEP, PDF, SVG und CSV",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Modelldokumentation: Baugruppenzeichnung mit Teilenummern, Explosionsansicht und Schnitt, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "Gedruckte QFH-Antenne mit RTK-Empfänger",
+   "QFH-Antenne mit Haube auf einem Stativ, Hintergrund ersetzt",
+   "Baugruppenzeichnung"
+  ],
+  "instalacja": [
+   "Lade das Paket herunter und entpacke daraus `QFHStudio/Instaluj.FCMacro`.",
+   "Führe das Makro in FreeCAD aus und wähle die heruntergeladene ZIP-Datei.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Generator Anten (Antenna Generator)**."
+  ],
+  "ograniczenia": [
+   "Die HF-Ergebnisse stammen aus einem Rechenmodell. Die fertige Antenne muss gemessen werden.",
+   "Die Festigkeit der Teile und Isolatoren ist berechnet. Belaste sie am Boden, bevor du die Antenne aufhängst.",
+   "Der QFH-Prototyp erreichte RTK FIX, Gewinn und Strahlungsdiagramm wurden aber nicht gemessen.",
+   "Die Modelle RTK und Teren QFH aus Version 12.0 wurden nur im CAD geprüft. Bisher hat sie niemand gedruckt oder gemessen.",
+   "Der Ordner `QFHStudio` behält seinen alten Namen, damit sich frühere Projekte öffnen lassen.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Wähle im Reiter **Design** einen Antennentyp, zum Beispiel **Classic QFH, one cable**, und gib Band und Drahtdurchmesser ein.",
+   "Klicke auf **Build antenna**. Prüfe die Ergebnisse und das Fenster **Theory and formulas**.",
+   "Speichere die Teile als STL oder 3MF, Baugruppenzeichnung und Stückliste als PDF.",
+   "Baue die Antenne nach der Stückliste und miss sie. Ein Beispiel mit Drahtlängen: [QFH-Antenne Schritt für Schritt (Polnisch)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
+  ]
+ },
+ "fr": {
+  "dopisek": "Générateur d'antennes",
+  "haslo": "Conception d'antennes : cotes, simulation et pièces à imprimer en 3D.",
+  "opis": "Indiquez une fréquence et un type d'antenne. L'extension calcule les cotes et les performances, puis construit le modèle avec ses fixations. Elle fonctionne hors ligne. Elle s'appelait auparavant Antenna Studio et QFH Studio.",
+  "mozliwosci": [
+   "Dipôle, dipôle replié, boucle, GP, 5/8 λ, J-pole, QFH, Delta Loop, quad, Yagi, Moxon, LPDA, biquad, hélice et Wi-Fi",
+   "Formules avec leurs sources, dimensionnement et simulation des performances",
+   "Fixations pour boom et mât, connecteurs, boîtes de jonction et capots",
+   "Trois niveaux de résistance et trois styles de renfort pour les pièces, isolateurs solides pour antennes filaires",
+   "Boîtier d'alimentation robuste à joint TPU pour dipôles filaires et Delta Loops",
+   "QFH RTK d'après des cotes prises au pied à coulisse : quatre liaisons cadre-plaque, chambre à joint TPU, projet enregistré en JSON",
+   "Plans d'assemblage et fiche « Imprimer et acheter »",
+   "Export STL, 3MF, STEP, PDF, SVG et CSV",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du modèle : plan d'assemblage avec numéros de pièces, vue éclatée et coupe, enregistrés en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Antenne QFH imprimée avec récepteur RTK",
+   "Antenne QFH sous son radôme, sur trépied, arrière-plan remplacé",
+   "Plan d'assemblage"
+  ],
+  "instalacja": [
+   "Téléchargez le paquet et extrayez-en `QFHStudio/Instaluj.FCMacro`.",
+   "Lancez la macro dans FreeCAD et choisissez le fichier ZIP téléchargé.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Generator Anten (Antenna Generator)**."
+  ],
+  "ograniczenia": [
+   "Les résultats RF viennent d'un modèle de calcul. L'antenne terminée doit être mesurée.",
+   "La résistance des pièces et des isolateurs est calculée. Mettez-les en charge au sol avant de suspendre l'antenne.",
+   "Le prototype QFH a atteint RTK FIX, mais son gain et son diagramme de rayonnement n'ont pas été mesurés.",
+   "Les modèles RTK et Teren QFH de la version 12.0 n'ont été vérifiés qu'en CAO. Personne ne les a encore imprimés ni mesurés.",
+   "Le dossier `QFHStudio` garde son ancien nom pour que les projets antérieurs s'ouvrent toujours.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Dans l'onglet **Design**, choisissez un type d'antenne, par exemple **Classic QFH, one cable**, puis saisissez la bande et le diamètre du fil.",
+   "Cliquez sur **Build antenna**. Vérifiez les résultats et la fenêtre **Theory and formulas**.",
+   "Enregistrez les pièces en STL ou 3MF, le plan d'assemblage et la liste de pièces en PDF.",
+   "Construisez l'antenne d'après la liste, puis mesurez-la. Un exemple avec longueurs de fil : [antenne QFH pas à pas (en polonais)](dokumentacja/ANTENA_QFH_KROK_PO_KROKU.md)."
   ]
  }
 }

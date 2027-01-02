@@ -25,43 +25,57 @@
    "android/README.md",
    "Aplikacja Android",
    "Android application",
-   "Приложение Android (на английском)"
+   "Приложение Android (на английском)",
+   "Android-App",
+   "Application Android"
   ],
   [
    "firmware/README.md",
    "Firmware ESP32 0.12.1 (po angielsku)",
    "ESP32 firmware 0.12.1",
-   "Прошивка ESP32 0.12.1 (на английском)"
+   "Прошивка ESP32 0.12.1 (на английском)",
+   "ESP32-Firmware 0.12.1",
+   "Micrologiciel ESP32 0.12.1"
   ],
   [
    "hardware/WIRING.md",
    "Schemat połączeń",
    "Wiring",
-   "Схема подключения"
+   "Схема подключения",
+   "Anschlussplan",
+   "Câblage"
   ],
   [
    "hardware/3d/README.md",
    "Obudowa — 3MF i FreeCAD",
    "Enclosure — 3MF and FreeCAD",
-   "Корпус — 3MF и FreeCAD"
+   "Корпус — 3MF и FreeCAD",
+   "Gehäuse: 3MF und FreeCAD",
+   "Boîtier : 3MF et FreeCAD"
   ],
   [
    "https://www.instructables.com/DIY-BRC-Sequent-32-Bluetooth-Diagnostic-Interface-/",
    "Instrukcja budowy (po angielsku)",
    "Build guide",
-   "Руководство по сборке (на английском)"
+   "Руководство по сборке (на английском)",
+   "Bauanleitung",
+   "Guide de construction"
   ],
   [
    "https://www.youtube.com/watch?v=55X_1NelyTw",
    "Film z próby w samochodzie",
    "Vehicle demonstration video",
-   "Видео испытания в автомобиле"
+   "Видео испытания в автомобиле",
+   "Video aus dem Fahrzeug",
+   "Vidéo dans le véhicule"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog",
-   "История изменений"
+   "История изменений",
+   "Änderungsverlauf",
+   "Historique des versions"
   ]
  ],
  "pl": {
@@ -164,6 +178,74 @@
    "Подключитесь к интерфейсу. OLED-экран покажет обмен данными.",
    "Откройте панель приборов и проверьте, правдоподобны ли температура и напряжение.",
    "Включите запись в CSV, если хотите сравнить работу на бензине и на газе."
+  ]
+ },
+ "de": {
+  "haslo": "BRC Sequent 32 auf dem Telefon überwachen, ohne Laptop.",
+  "opis": "Eine eigene Android-App mit selbst gebautem ESP32-Interface für Bluetooth und K-Line. Die App nutzt kein Internet und braucht kein Konto.",
+  "mozliwosci": [
+   "Anzeige von Drehzahl, Drücken, Temperaturen und Einspritzzeiten",
+   "Zeitdiagramme und CSV-Aufzeichnung",
+   "Kraftstoffart und LPG-Füllstand, sofern das Steuergerät sie liefert",
+   "Polnisch, Englisch, Deutsch, Italienisch, Russisch und Türkisch",
+   "Interface mit OLED-Display und 3D-gedrucktem Gehäuse"
+  ],
+  "podpisy": [
+   "Übersicht",
+   "Einspritzdiagramme",
+   "Interface mit OLED-Display"
+  ],
+  "instalacja": [
+   "Baue das Interface nach dem [Anschlussplan](hardware/WIRING.md) und spiele die [Firmware](firmware/README.md) auf.",
+   "Kopple `BRC_KLINE_2026` in den Bluetooth-Einstellungen des Telefons.",
+   "Installiere die APK, erteile die Bluetooth-Berechtigungen und wähle das Interface."
+  ],
+  "ograniczenia": [
+   "**Nutze die App zum Überwachen.** Einstellen, Kalibrieren und Schreiben von Werten sind experimentell und wurden nicht an echter Hardware bestätigt.",
+   "Stelle den Spannungswandler auf 5 V ein, bevor du den ESP32 anschließt. Lege niemals 12 V an den ESP32.",
+   "Bediene die App nicht während der Fahrt. Sie ersetzt keine Fachwerkstatt für Autogas.",
+   "Das Projekt ist abgeschlossen und wird nicht weiterentwickelt. Der Quellcode der App in diesem Repository ist Version 0.7.6."
+  ],
+  "niezaleznosc": "Unabhängiges Projekt ohne Verbindung zu BRC. Der Name weist nur auf die Kompatibilität hin.",
+  "kroki": [
+   "Starte die App bei stehendem Fahrzeug und eingeschalteter Zündung.",
+   "Verbinde dich mit dem Interface. Das OLED-Display zeigt den Datenverkehr.",
+   "Öffne die Übersicht und prüfe, ob Temperatur und Spannung plausibel sind.",
+   "Schalte die CSV-Aufzeichnung ein, wenn du den Lauf mit Benzin und mit LPG vergleichen willst."
+  ]
+ },
+ "fr": {
+  "haslo": "Surveillez un système BRC Sequent 32 sur votre téléphone, sans ordinateur portable.",
+  "opis": "Une application Android originale et une interface ESP32 maison pour Bluetooth et K-Line. L'application n'utilise pas Internet et ne demande aucun compte.",
+  "mozliwosci": [
+   "Tableau de bord avec régime, pression, températures et temps d'injection",
+   "Graphiques temporels et enregistrement CSV",
+   "Carburant utilisé et niveau de GPL, si le calculateur les fournit",
+   "Polonais, anglais, allemand, italien, russe et turc",
+   "Interface avec écran OLED et boîtier imprimé en 3D"
+  ],
+  "podpisy": [
+   "Tableau de bord",
+   "Graphiques d'injection",
+   "Interface avec écran OLED"
+  ],
+  "instalacja": [
+   "Construisez l'interface d'après le [schéma de câblage](hardware/WIRING.md) et installez le [micrologiciel](firmware/README.md).",
+   "Associez `BRC_KLINE_2026` dans les réglages Bluetooth du téléphone.",
+   "Installez l'APK, accordez les autorisations Bluetooth et choisissez l'interface."
+  ],
+  "ograniczenia": [
+   "**Utilisez l'application pour la surveillance.** Le réglage, la calibration et l'écriture de paramètres sont expérimentaux et n'ont pas été vérifiés sur du matériel réel.",
+   "Réglez le convertisseur sur 5 V avant de brancher l'ESP32. N'appliquez jamais 12 V à l'ESP32.",
+   "N'utilisez pas l'application en conduisant. Elle ne remplace pas un professionnel du GPL.",
+   "Le projet est terminé et n'évolue plus. Le code source de l'application dans ce dépôt est celui de la version 0.7.6."
+  ],
+  "niezaleznosc": "Projet indépendant, sans lien avec BRC. Le nom indique seulement la compatibilité.",
+  "kroki": [
+   "Lancez l'application véhicule à l'arrêt et contact mis.",
+   "Connectez-vous à l'interface. L'écran OLED montre les échanges de données.",
+   "Ouvrez le tableau de bord et vérifiez que la température et la tension sont plausibles.",
+   "Activez l'enregistrement CSV pour comparer le fonctionnement à l'essence et au GPL."
   ]
  }
 }

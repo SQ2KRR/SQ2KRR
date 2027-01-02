@@ -37,8 +37,7 @@ WZOR_DOPISKOW = '{"en": "@DOPISEK_EN@", "ru": "@DOPISEK_RU@"}'
 def dane_projektu(dodatek):
     """Nazwa pokazywana ludziom i obce dopiski do niej leżą w danych projektu, bo te same są na stronie i w programie."""
     projekt = json.loads((STANDARD / "projekty" / f"{dodatek}.json").read_text(encoding="utf-8"))
-    # Strony są po polsku, angielsku i rosyjsku, ale program może mieć też niemiecki i francuski.
-    return projekt["nazwa"], {kod: projekt[kod]["dopisek"] for kod in ("en", "de", "fr", "ru") if kod in projekt}
+    return projekt["nazwa"], {kod: projekt[kod]["dopisek"] for kod in ("en", "de", "fr", "ru")}
 
 
 def kopie():

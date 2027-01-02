@@ -48,31 +48,41 @@
    "wydania/README.md",
    "Paczki, pliki do druku i sumy kontrolne",
    "Packages, print files and checksums (Polish)",
-   "Архивы, файлы для печати и контрольные суммы (на польском)"
+   "Архивы, файлы для печати и контрольные суммы (на польском)",
+   "Pakete, Druckdateien und Prüfsummen (Polnisch)",
+   "Paquets, fichiers d'impression et sommes de contrôle (en polonais)"
   ],
   [
    "dokumentacja/dokumentacja_wymiary_modeli_wiernych-5.2.md",
    "Wymiary oryginałów i ich źródła",
    "Original dimensions and their sources (Polish)",
-   "Размеры оригиналов и их источники (на польском)"
+   "Размеры оригиналов и их источники (на польском)",
+   "Originalmaße und ihre Quellen (Polnisch)",
+   "Cotes d'origine et leurs sources (en polonais)"
   ],
   [
    "STAN_PROJEKTU.md",
    "Co sprawdzono",
    "Test status (Polish)",
-   "Что проверено (на польском)"
+   "Что проверено (на польском)",
+   "Prüfstand (Polnisch)",
+   "État des essais (en polonais)"
   ],
   [
    "ARCHITEKTURA.md",
    "Architektura kodu",
    "Code architecture (Polish)",
-   "Архитектура кода (на польском)"
+   "Архитектура кода (на польском)",
+   "Aufbau des Codes (Polnisch)",
+   "Architecture du code (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -177,6 +187,78 @@
    "Выберите модель, размер и принтер, затем нажмите **Построить модель**.",
    "**Разложить на детали** покажет, как собирается модель.",
    "**Сохранить файлы для печати…** создаст папку с деталями, разложенными на столе. Начните с файла `instrukcja`."
+  ]
+ },
+ "de": {
+  "dopisek": "Modellbau",
+  "haslo": "3D-druckbare Fahrzeug- und Flugzeugmodelle mit Einzelteilen und Bauanleitung.",
+  "opis": "Wähle Modell, Größe und Drucker und du erhältst druckbare Teile, eine Einkaufsliste und eine bebilderte Anleitung. Das Add-on arbeitet offline.",
+  "mozliwosci": [
+   "Sieben Klebebausätze nach Originalmaßen: Lokomotiven SM42, EU07 und Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 und WFM M06",
+   "Allgemeine Modelle: sieben Flugzeuge und vier Straßenfahrzeuge, im erweiterten Modus auch nach Skizzen",
+   "Prototypen fliegender RC-Modelle mit Motorauswahl, Schwerpunktbestimmung und Einstufung der Flugschwierigkeit",
+   "Aufteilung der Teile passend zum Druckbett und ein Probestück für das Spiel",
+   "Maße lassen sich ändern, ohne dass eigene Anpassungen verloren gehen",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Modelldokumentation: Baugruppenzeichnung mit Teilenummern, Explosionsansicht und Schnitt, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "Dampflokomotive Ol49",
+   "Sokół 600",
+   "RC-Hochdecker, Prototyp"
+  ],
+  "instalacja": [
+   "Lade das Paket herunter und entpacke es.",
+   "Öffne `Instaluj.FCMacro` in FreeCAD und führe das Makro aus (Makro → Makro ausführen). Die vorherige Version wird gesichert.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Modelarstwo (Scale Models)**."
+  ],
+  "ograniczenia": [
+   "**Bisher wurde kein Modell gedruckt, geflogen oder auf Gleisen erprobt.**",
+   "Die fliegenden Modelle beruhen auf einer vorläufigen Auslegungsrechnung. Flügelflattern und Schalenfestigkeit wurden nicht untersucht.",
+   "Die Lokomotiven haben keinen Antrieb, und die Ol49 ist nur ein Standmodell.",
+   "Die Bausätze wurden nach Fotos und Zeichnungen vermessen. Einige Breiten und verdeckte Seiten sind angenommen; das steht in der Beschreibung des jeweiligen Modells.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Drucke **Clearance gauge** aus dem Menü Modelarstwo. Suche das erste Loch, in das der Stift von Hand passt, und trage das Spiel im erweiterten Modus ein.",
+   "Wähle Modell, Größe und Drucker und klicke auf **Build model**.",
+   "**Spread into parts** zeigt, wie das Modell zusammengesetzt wird.",
+   "**Save files for printing…** legt einen Ordner mit auf dem Druckbett angeordneten Teilen an. Beginne mit der Datei `instrukcja`."
+  ]
+ },
+ "fr": {
+  "dopisek": "Maquettes",
+  "haslo": "Maquettes de véhicules et d'avions à imprimer en 3D, avec pièces et notice de montage.",
+  "opis": "Choisissez un modèle, une taille et une imprimante : vous obtenez les pièces à imprimer, une liste d'achats et une notice illustrée. L'extension fonctionne hors ligne.",
+  "mozliwosci": [
+   "Sept maquettes à coller d'après les cotes d'origine : locomotives SM42, EU07 et Ol49, Syrena 105, Polski Fiat 126p, Sokół 600 et WFM M06",
+   "Modèles génériques : sept avions et quatre véhicules routiers, et des modèles d'après esquisses en mode avancé",
+   "Prototypes RC volants avec choix du moteur, centrage et niveau de difficulté de pilotage",
+   "Pièces divisées à la taille de votre plateau et pièce d'essai du jeu",
+   "Les cotes peuvent changer sans perdre vos propres modifications",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du modèle : plan d'assemblage avec numéros de pièces, vue éclatée et coupe, enregistrés en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Locomotive à vapeur Ol49",
+   "Sokół 600",
+   "Avion RC à aile haute, prototype"
+  ],
+  "instalacja": [
+   "Téléchargez le paquet et décompressez-le.",
+   "Ouvrez `Instaluj.FCMacro` dans FreeCAD et exécutez-la (Macro → Exécuter la macro). La version précédente est sauvegardée.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Modelarstwo (Scale Models)**."
+  ],
+  "ograniczenia": [
+   "**Aucun modèle n'a encore été imprimé, mis en vol ou essayé sur rails.**",
+   "Les modèles volants reposent sur un calcul de conception préliminaire. Le flottement des ailes et la résistance des coques n'ont pas été étudiés.",
+   "Les locomotives ne sont pas motorisées, et l'Ol49 est uniquement une maquette d'exposition.",
+   "Les maquettes ont été mesurées sur photos et dessins. Certaines largeurs et faces cachées sont supposées, comme l'indique la description de chaque modèle.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Imprimez **Clearance gauge** depuis le menu Modelarstwo. Trouvez le premier trou où la tige entre à la main et saisissez son jeu en mode avancé.",
+   "Choisissez un modèle, une taille et une imprimante, puis cliquez sur **Build model**.",
+   "**Spread into parts** montre comment le modèle s'assemble.",
+   "**Save files for printing…** crée un dossier avec les pièces disposées sur le plateau. Commencez par le fichier `instrukcja`."
   ]
  }
 }

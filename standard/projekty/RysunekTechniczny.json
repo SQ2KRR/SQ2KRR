@@ -74,31 +74,41 @@
    "docs/INSTALL.md",
    "Instalacja i pomoc",
    "Installation and help",
-   "Установка и помощь (на английском)"
+   "Установка и помощь (на английском)",
+   "Installation und Hilfe",
+   "Installation et aide"
   ],
   [
    "docs/GALLERY.md",
    "Galeria 20 przykładów",
    "Gallery of 20 examples",
-   "Галерея: 20 примеров"
+   "Галерея: 20 примеров",
+   "Galerie mit 20 Beispielen",
+   "Galerie de 20 exemples"
   ],
   [
    "docs/PLAN_WYMIAROWANIA.md",
    "Plan poprawek wymiarowania",
    "Dimensioning improvement plan (Polish)",
-   "План улучшения размеров (на польском)"
+   "План улучшения размеров (на польском)",
+   "Plan zur Verbesserung der Bemaßung (Polnisch)",
+   "Plan d'amélioration de la cotation (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog",
-   "История изменений"
+   "История изменений",
+   "Änderungsverlauf",
+   "Historique des versions"
   ],
   [
    "THIRD_PARTY.md",
    "Materiały innych autorów",
    "Third-party notices",
-   "Материалы других авторов"
+   "Материалы других авторов",
+   "Hinweise zu Fremdmaterial",
+   "Mentions des éléments tiers"
   ]
  ],
  "pl": {
@@ -208,5 +218,79 @@
   ],
   "podpis_planszy": "Штатив для антенны — презентационный лист, исследование конструкции по 3D-модели"
  },
- "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp"
+ "plansza": "grafiki/statyw_arkusz_prezentacyjny.webp",
+ "de": {
+  "dopisek": "Technische Zeichnung",
+  "haslo": "Vom 3D-Modell zur bearbeitbaren technischen Zeichnung.",
+  "opis": "Wähle einen Körper und einen Stil, und das Add-on schlägt Ansichten, Schnitte und Maße vor. Danach verfeinerst du die Zeichnung in TechDraw. Es arbeitet offline. Früher hieß es TechDraw Studio.",
+  "mozliwosci": [
+   "Automatische Ansichten, Schnitte, isometrische Ansicht und Maße",
+   "Mit einem Klick eine europäische Zeichnung (ISO, Millimeter, A4 und A3) oder eine amerikanische (ASME Y14.5, Zoll, ANSI A und ANSI B)",
+   "Beschriftung von Bohrungen, metrischen und Zollgewinden, Passfedernuten und Rändelungen; große gerändelte Modelle werden automatisch vereinfacht",
+   "Acht Stile: ISO, Werkstatt, Lwów 1931, GOST, Leonardo, Edison, Tesla und ein Plakat mit 15 fertigen Varianten",
+   "Schriftfelder und dauerhafte Zeichnungsnummern",
+   "Export als SVG, PDF und PNG mit 300 dpi",
+   "Einfacher und erweiterter Modus und eine stets sichtbare Beschreibung jeder Einstellung, auch bei ausgeschalteten Hinweisen"
+  ],
+  "podpisy": [
+   "Werkstattstil",
+   "Stil Leonardo",
+   "Plakatstile"
+  ],
+  "instalacja": [
+   "Schließe FreeCAD und verschiebe eine frühere Version aus dem Ordner `Mod`.",
+   "Entpacke den Ordner `RysunekTechniczny` nach `Mod`. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Starte FreeCAD und wähle den Arbeitsbereich **Rysunek Techniczny (Technical Drawing)**."
+  ],
+  "ograniczenia": [
+   "Prüfe Ansichten, Maße und Toleranzen, bevor du ein Teil fertigst.",
+   "Version 3.1 wurde in FreeCAD 26.3 unter Linux an neunundzwanzig Referenzteilen in beiden Projektionsmethoden geprüft. Die Toleranzklasse des Gewindes ergänzt du selbst. Ein gemeldetes Windows-Problem mit einem Flansch und voll ausmodelliertem Gewinde ist noch offen.",
+   "Die historischen Tafeln sind moderne Interpretationen, keine Patentdokumente.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Öffne ein Modell und wähle den fertigen Körper oder Body.",
+   "Wähle einen Stil, zum Beispiel **ISO**, und einen Maßstab. **Fill** passt die Zeichnung an das Blatt an.",
+   "Klicke auf **Generate drawing** und lies den Bericht.",
+   "Passe Maße und Schriftfeld in TechDraw an und speichere als PDF, SVG oder PNG."
+  ],
+  "podpis_planszy": "Antennenstativ: Präsentationszeichnung, Entwurfsstudie nach einem 3D-Modell"
+ },
+ "fr": {
+  "dopisek": "Dessin technique",
+  "haslo": "Du modèle 3D au dessin technique modifiable.",
+  "opis": "Sélectionnez un solide et un style : l'extension propose vues, coupes et cotes. Vous affinez ensuite le dessin dans TechDraw. Elle fonctionne hors ligne. Elle s'appelait auparavant TechDraw Studio.",
+  "mozliwosci": [
+   "Vues, coupes, vue isométrique et cotes automatiques",
+   "En un clic, un dessin européen (ISO, millimètres, A4 et A3) ou américain (ASME Y14.5, pouces, ANSI A et ANSI B)",
+   "Repérage des perçages, filetages métriques et en pouces, rainures de clavette et moletages ; les grands modèles moletés sont simplifiés automatiquement",
+   "Huit styles : ISO, atelier, Lwów 1931, GOST, Leonardo, Edison, Tesla et une affiche en 15 variantes prêtes",
+   "Cartouches et numéros de dessin permanents",
+   "Export SVG, PDF et PNG à 300 dpi",
+   "Mode simple et mode avancé, et une description de chaque réglage toujours visible, même infobulles désactivées"
+  ],
+  "podpisy": [
+   "Style atelier",
+   "Style Leonardo",
+   "Styles d'affiche"
+  ],
+  "instalacja": [
+   "Fermez FreeCAD et déplacez toute version précédente hors du dossier `Mod`.",
+   "Décompressez le dossier `RysunekTechniczny` dans `Mod`. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Démarrez FreeCAD et choisissez l'atelier **Rysunek Techniczny (Technical Drawing)**."
+  ],
+  "ograniczenia": [
+   "Vérifiez les vues, les cotes et les tolérances avant de fabriquer une pièce.",
+   "La version 3.1 a été vérifiée dans FreeCAD 26.3 sous Linux, sur vingt-neuf pièces de référence et dans les deux méthodes de projection. Vous ajoutez vous-même la classe de tolérance du filetage. Un problème signalé sous Windows, avec une bride et un filetage entièrement modélisé, reste ouvert.",
+   "Les planches historiques sont des interprétations modernes, pas des documents de brevet.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Ouvrez un modèle et sélectionnez le solide terminé ou le Body.",
+   "Choisissez un style, par exemple **ISO**, et une échelle. **Fill** ajuste le dessin à la feuille.",
+   "Cliquez sur **Generate drawing** et lisez le rapport.",
+   "Ajustez les cotes et le cartouche dans TechDraw, puis enregistrez en PDF, SVG ou PNG."
+  ],
+  "podpis_planszy": "Trépied d'antenne : dessin de présentation, étude d'après un modèle 3D"
+ }
 }

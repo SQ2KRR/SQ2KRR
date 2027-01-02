@@ -14,26 +14,16 @@
     "haslo": "Turn images or text into 3D-printable signs, badges and keyrings."
    },
    "ru": {
-    "dopisek": "3D Signs and Badges",
+    "dopisek": "3D-таблички и эмблемы",
     "haslo": "Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста."
-   }
-  },
-  {
-   "repo": "AkuZlacza",
-   "nazwa": "AkuZłącza",
-   "dziedzina": "freecad",
-   "wersja": "0.9",
-   "stan": "do_prob",
-   "pl": {
-    "haslo": "Sześć modeli latarek na akumulatory DeWalt XR 18 V i Parkside X20V Team."
    },
-   "en": {
-    "dopisek": "Tool battery torches",
-    "haslo": "Six torch designs for DeWalt XR 18 V and Parkside X20V Team batteries."
+   "de": {
+    "dopisek": "3D-Schilder und Embleme",
+    "haslo": "Mache aus Bildern oder Text Schilder, Embleme und Schlüsselanhänger für den 3D-Druck."
    },
-   "ru": {
-    "dopisek": "Фонари на аккумуляторах",
-    "haslo": "Шесть моделей фонарей для аккумуляторов DeWalt XR 18 В и Parkside X20V Team."
+   "fr": {
+    "dopisek": "Plaques et emblèmes 3D",
+    "haslo": "Transformez une image ou un texte en plaque, emblème ou porte-clés à imprimer en 3D."
    }
   }
  ],
@@ -42,7 +32,7 @@
   "opis": "Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamatorów. Projekty są bezpłatne. Dodatki do FreeCAD i aplikacja BRC działają bez internetu.",
   "zasady_tytul": "Wspólne zasady",
   "zasady": [
-   "Każda strona ma ten sam układ i trzy języki: polski, angielski i rosyjski.",
+   "Każda strona ma ten sam układ i pięć języków: polski, angielski, niemiecki, francuski i rosyjski.",
    "Stan projektu mówi, co naprawdę sprawdzono. „Do prób” oznacza, że wydruki, pomiary lub testy jeszcze trwają.",
    "Własny kod udostępniam na licencji [MIT](LICENSE). EU1KY Analyzer 2026 rozwija wcześniejszy projekt i pozostaje na GPL v3.",
    "Pełny standard: [Konstytucja projektów](KONSTYTUCJA.md)."
@@ -62,7 +52,7 @@
   "opis": "I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The projects are free. The FreeCAD add-ons and the BRC app work offline.",
   "zasady_tytul": "Shared principles",
   "zasady": [
-   "Every page has the same layout and three languages: Polish, English and Russian.",
+   "Every page has the same layout and five languages: Polish, English, German, French and Russian.",
    "The status shows what has really been checked. “For testing” means that prints, measurements or tests are still under way.",
    "My own code is released under the [MIT](LICENSE) licence. EU1KY Analyzer 2026 builds on an earlier project and stays under GPL v3.",
    "Full standard: [Project constitution (Polish)](KONSTYTUCJA.md)."
@@ -82,7 +72,7 @@
   "opis": "Я создаю дополнения для FreeCAD, устройства на ESP32 и программы для радиолюбителей. Проекты бесплатны. Дополнения для FreeCAD и приложение BRC работают без интернета.",
   "zasady_tytul": "Общие правила",
   "zasady": [
-   "У всех страниц одинаковая структура и три языка: польский, английский и русский.",
+   "У всех страниц одинаковая структура и пять языков: польский, английский, немецкий, французский и русский.",
    "Состояние показывает, что действительно проверено. «Для испытаний» означает, что печать, измерения или тесты ещё продолжаются.",
    "Собственный код публикуется по лицензии [MIT](LICENSE). EU1KY Analyzer 2026 развивает более ранний проект и остаётся под GPL v3.",
    "Полный стандарт: [Конституция проектов (на польском)](KONSTYTUCJA.md)."
@@ -95,6 +85,46 @@
    "podpis": "Базовая станция RTK в разобранном виде, прототип",
    "podpis_ea": "Приёмник RTK с антенной QFH, штативом и корпусом — презентационный вид",
    "podpis_plakatu": "Плакат TRAWIATOR RTK — Я вернусь за травой"
+  }
+ },
+ "de": {
+  "tytul": "SQ2KRR – technische Werkstatt",
+  "opis": "Ich entwickle FreeCAD-Add-ons, Geräte mit ESP32 und Software für Funkamateure. Die Projekte sind kostenlos. Die FreeCAD-Add-ons und die BRC-App arbeiten ohne Internet.",
+  "zasady_tytul": "Gemeinsame Grundsätze",
+  "zasady": [
+   "Die Projektseiten haben denselben Aufbau und fünf Sprachen: Polnisch, Englisch, Deutsch, Französisch und Russisch.",
+   "Der Projektstand sagt, was wirklich geprüft wurde. „Zum Testen“ heißt, dass Drucke, Messungen oder Tests noch laufen.",
+   "Eigenen Code veröffentliche ich unter der Lizenz [MIT](LICENSE). EU1KY Analyzer 2026 baut auf einem früheren Projekt auf und bleibt unter GPL v3.",
+   "Der vollständige Standard: [Projektverfassung (Polnisch)](KONSTYTUCJA.md)."
+  ],
+  "ai": "Beim Programmieren, bei Illustrationen und bei der Bearbeitung ausgewählter Fotos nutze ich KI-Werkzeuge. Test- und Messergebnisse beschreibe ich getrennt in den Projekten.",
+  "wspolny": {
+   "tytul": "TRAWIATOR RTK",
+   "opis": "TRAWIATOR RTK ist ein praktisches Beispiel für das Zusammenspiel von fünf FreeCAD-Add-ons: eine QFH-Antenne mit Haube (Generator Anten), ein Klappstativ mit Sohlen aus TPU (Statywy), das Gehäuse des Empfängers (Generator Pudełek) sowie Texturen auf den Seitenwänden und rund um den Schriftzug TRAWIATOR RTK (Wzory Powierzchni). Große Flachdichtungen und Lippendichtungen unter den Antennenhauben (Uszczelki) ermöglichten einen genauen, festen Sitz. Basisstation und Empfänger sind Prototypen; die Dichtheit muss noch geprüft werden.",
+   "odnosnik": "Galerie des Zusammenbaus (Polnisch)",
+   "podpis": "RTK-Basisstation in Einzelteilen, Prototyp",
+   "podpis_ea": "RTK-Empfänger mit QFH-Antenne, Stativ und Gehäuse – Präsentationsansicht",
+   "podpis_plakatu": "Plakat TRAWIATOR RTK – Ich komme wieder, wegen des Grases"
+  }
+ },
+ "fr": {
+  "tytul": "SQ2KRR – atelier technique",
+  "opis": "Je crée des extensions FreeCAD, des appareils à base d'ESP32 et des logiciels pour radioamateurs. Les projets sont gratuits. Les extensions FreeCAD et l'application BRC fonctionnent sans Internet.",
+  "zasady_tytul": "Principes communs",
+  "zasady": [
+   "Les pages de projet ont la même structure et cinq langues : polonais, anglais, allemand, français et russe.",
+   "L'état d'un projet dit ce qui a réellement été vérifié. « Pour essais » signifie que des impressions, mesures ou tests sont encore en cours.",
+   "Mon propre code est publié sous licence [MIT](LICENSE). EU1KY Analyzer 2026 prolonge un projet antérieur et reste sous GPL v3.",
+   "La norme complète : [constitution des projets (en polonais)](KONSTYTUCJA.md)."
+  ],
+  "ai": "J'utilise des outils d'IA pour le code, les illustrations et la retouche de certaines photos. Les résultats d'essais et de mesures sont décrits séparément dans chaque projet.",
+  "wspolny": {
+   "tytul": "TRAWIATOR RTK",
+   "opis": "TRAWIATOR RTK est un exemple concret où cinq extensions FreeCAD travaillent ensemble : une antenne QFH sous radôme (Generator Anten), un trépied pliant à semelles en TPU (Statywy), le boîtier du récepteur (Generator Pudełek) et des textures sur les parois latérales et autour de l'inscription TRAWIATOR RTK (Wzory Powierzchni). De grands joints plats et des joints à lèvre sous les radômes (Uszczelki) ont permis un ajustement précis et serré. La station de base et le récepteur sont des prototypes ; l'étanchéité reste à tester.",
+   "odnosnik": "Galerie du montage (en polonais)",
+   "podpis": "Station de base RTK en pièces détachées, prototype",
+   "podpis_ea": "Récepteur RTK avec antenne QFH, trépied et boîtier – vue de présentation",
+   "podpis_plakatu": "Affiche TRAWIATOR RTK – Je reviendrai pour l'herbe"
   }
  }
 }

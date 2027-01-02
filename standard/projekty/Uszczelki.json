@@ -48,37 +48,49 @@
    "dokumentacja/INSTRUKCJA.md",
    "Instrukcja",
    "User guide (Polish)",
-   "Инструкция (на польском)"
+   "Инструкция (на польском)",
+   "Benutzerhandbuch (Polnisch)",
+   "Manuel d'utilisation (en polonais)"
   ],
   [
    "dokumentacja/PRZYSSAWKI.md",
    "Przyssawki",
    "Suction cups (Polish)",
-   "Присоски (на польском)"
+   "Присоски (на польском)",
+   "Saugnäpfe (Polnisch)",
+   "Ventouses (en polonais)"
   ],
   [
    "dokumentacja/DRUK_TPU.md",
    "Druk z TPU i rozwiązywanie problemów",
    "Printing with TPU (Polish)",
-   "Печать из TPU (на польском)"
+   "Печать из TPU (на польском)",
+   "Drucken mit TPU (Polnisch)",
+   "Imprimer en TPU (en polonais)"
   ],
   [
    "dokumentacja/BIBLIOTEKA_PRZEKROJOW.md",
    "Biblioteka przekrojów",
    "Section library (Polish)",
-   "Библиотека сечений (на польском)"
+   "Библиотека сечений (на польском)",
+   "Bibliothek der Querschnitte (Polnisch)",
+   "Bibliothèque de sections (en polonais)"
   ],
   [
    "STAN_PROJEKTU.md",
    "Co sprawdzono",
    "Test status (Polish)",
-   "Что проверено (на польском)"
+   "Что проверено (на польском)",
+   "Prüfstand (Polnisch)",
+   "État des essais (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -183,6 +195,78 @@
    "Выберите филамент и прочитайте замечания внизу панели.",
    "Нажмите **Сохранить для печати…** или **Создать уплотнение**, если нужно тело в модели.",
    "Высушите TPU и сначала напечатайте одно маленькое кольцо. Настройки описаны в [руководстве по печати TPU (на польском)](dokumentacja/DRUK_TPU.md)."
+  ]
+ },
+ "de": {
+  "dopisek": "Dichtungen",
+  "haslo": "3D-druckbare Dichtungen und Saugnäpfe aus TPU, passend zu deinen Messwerten.",
+  "opis": "Gib deine Messschieberwerte ein, und das Add-on wählt Dichtung, Nut und Druckeinstellungen. Es arbeitet offline, auf Englisch, Polnisch und Russisch.",
+  "mozliwosci": [
+   "Auswahl nach Messung: O-Ringe, Kappen, Deckel, Wellen, Kabel, Blechkanten, Rohre und Saugnäpfe",
+   "26 Querschnitte, Flachdichtungen, Kabeltüllen, Rohrkappen, V-Ringe, Membranen, Faltenbälge und Stopfen, auch mit Gewinde als Ersatz für eine Kabelverschraubung",
+   "Saugnäpfe mit Zugöse, Schlauchhalter oder Vakuumanschluss; in der Greiferplatte hält sie ein E-Ring oder Sicherungsring",
+   "Hebelspannmechanik für Saugnäpfe mit Knopf zur Hubeinstellung, fünf Griffen und einem Stift von 3, 4 oder 5 mm aus Schraube, Stange oder Nagel",
+   "Das Panel sagt, ob ein Druck Stützen braucht; Nuten sowie Berechnung von Verpressung, Nutfüllung und Dehnung",
+   "Export als 3MF, STL und STEP, mit Profilen für Bambu Studio, OrcaSlicer und PrusaSlicer",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Modelldokumentation: Baugruppenzeichnung mit Teilenummern, Explosionsansicht und Schnitt, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "Probedrucke von Lippendichtringen",
+   "Panel zur Auswahl der Dichtung",
+   "Saugnäpfe und Hebelsatz, CAD-Modell"
+  ],
+  "instalacja": [
+   "Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Entferne den alten Ordner `Mod/Uszczelki`, falls vorhanden, und entpacke das Paket nach `Mod`.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Uszczelki (Seals and Gaskets)**."
+  ],
+  "ograniczenia": [
+   "**Eine gedruckte Dichtung ersetzt keine werkseitig hergestellte.** Verwende sie nicht für Gas, LPG, Hochdruckhydraulik, Bremsen, Medizinprodukte und überall dort, wo ein Leck Menschen gefährden könnte.",
+   "Die ersten Ringe wurden aus gewöhnlichem TPU 95A gedruckt. Sie zeigen Fäden und Verdickungen an der Naht, und ihre Dichtheit wurde noch nicht geprüft.",
+   "Saugnäpfe, Rohrkappen, Stopfen und V-Ringe dieses Add-ons hat noch niemand gedruckt. Die angezeigte Haltekraft ist berechnet, nicht gemessen; hänge nichts über Menschen auf.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Öffne ein neues Dokument. Wähle im Modus **Simple**, was du abdichten willst, und gib deine Messwerte ein. Die Dichtung wird automatisch ausgewählt.",
+   "Wähle dein Filament und lies die Hinweise unten im Panel.",
+   "Klicke auf **Save for printing…** oder auf **Create the seal**, wenn du den Körper im Modell brauchst.",
+   "Trockne das TPU und drucke zuerst einen kleinen Ring. Einstellungen stehen unter [Drucken mit TPU (Polnisch)](dokumentacja/DRUK_TPU.md)."
+  ]
+ },
+ "fr": {
+  "dopisek": "Joints d'étanchéité",
+  "haslo": "Joints et ventouses en TPU à imprimer en 3D, adaptés à vos mesures.",
+  "opis": "Saisissez vos mesures au pied à coulisse et l'extension choisit le joint, la gorge et les réglages d'impression. Elle fonctionne hors ligne, en anglais, polonais et russe.",
+  "mozliwosci": [
+   "Choix d'après mesures : joints toriques, bouchons, couvercles, arbres, câbles, bords de tôle, tubes et ventouses",
+   "26 sections, joints plats, passe-câbles, embouts de tube, joints V-ring, membranes, soufflets et bouchons, dont des bouchons filetés qui remplacent un presse-étoupe",
+   "Ventouses avec anneau de traction, porte-tuyau ou prise de vide ; un circlip les retient dans la plaque du préhenseur",
+   "Mécanisme de tension à levier pour ventouses, avec bouton de réglage de la course, cinq poignées et un axe de 3, 4 ou 5 mm fait d'une vis, d'une tige ou d'un clou",
+   "Le panneau indique si l'impression demande des supports ; gorges et calcul de l'écrasement, du remplissage de gorge et de l'étirement",
+   "Export 3MF, STL et STEP, avec profils pour Bambu Studio, OrcaSlicer et PrusaSlicer",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du modèle : plan d'assemblage avec numéros de pièces, vue éclatée et coupe, enregistrés en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Impressions d'essai de joints à lèvre",
+   "Panneau de choix du joint",
+   "Ventouses et ensemble à levier, modèle CAO"
+  ],
+  "instalacja": [
+   "Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Supprimez l'ancien dossier `Mod/Uszczelki` s'il existe, puis décompressez le paquet dans `Mod`.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Uszczelki (Seals and Gaskets)**."
+  ],
+  "ograniczenia": [
+   "**Un joint imprimé ne remplace pas un joint d'usine.** Ne l'utilisez pas pour le gaz, le GPL, l'hydraulique haute pression, les freins, les dispositifs médicaux ni partout où une fuite pourrait mettre des personnes en danger.",
+   "Les premiers anneaux ont été imprimés en TPU 95A ordinaire. Ils présentent des fils et des surépaisseurs à la couture, et leur étanchéité n'a pas encore été testée.",
+   "Personne n'a encore imprimé les ventouses, embouts de tube, bouchons ou V-rings de cette extension. La force de maintien affichée est calculée, non mesurée ; ne suspendez jamais rien au-dessus de personnes.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Ouvrez un nouveau document. En mode **Simple**, choisissez ce que vous voulez étancher et saisissez vos mesures. Le joint est choisi automatiquement.",
+   "Choisissez votre filament et lisez les remarques en bas du panneau.",
+   "Cliquez sur **Save for printing…**, ou sur **Create the seal** pour obtenir le solide dans votre modèle.",
+   "Séchez le TPU et imprimez d'abord un petit anneau. Les réglages sont dans [Imprimer en TPU (en polonais)](dokumentacja/DRUK_TPU.md)."
   ]
  }
 }

@@ -46,19 +46,25 @@
    "INSTRUKCJA.md",
    "Instrukcja i ograniczenia",
    "User guide and limitations (Polish)",
-   "Инструкция и ограничения (на польском)"
+   "Инструкция и ограничения (на польском)",
+   "Handbuch und Einschränkungen (Polnisch)",
+   "Manuel et limites (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ],
   [
    "grafiki/zdjecia/ATRYBUCJA.txt",
    "Autorzy zdjęć",
    "Photo credits",
-   "Авторы фотографий"
+   "Авторы фотографий",
+   "Bildnachweise",
+   "Crédits photo"
   ]
  ],
  "pl": {
@@ -160,6 +166,76 @@
    "Щёлкните место отверстия на грани или выберите эскиз с окружностями.",
    "Выберите семейство, размер и модель. Для 3D-печати используйте модель **С витками · зазор для печати FDM**.",
    "Нажмите **Создать отверстие**. Напечатайте небольшой образец и проверьте его винтом, прежде чем печатать всю деталь."
+  ]
+ },
+ "de": {
+  "dopisek": "Gewinde",
+  "haslo": "Parametrische Gewinde in FreeCAD, auch für den 3D-Druck.",
+  "opis": "Wähle ein Gewinde aus dem Katalog, und das Add-on erzeugt es als neuen Körper oder auf einem ausgewählten Zylinder. Es arbeitet offline. Früher hieß es Thread Studio.",
+  "mozliwosci": [
+   "16 Familien und 516 Größen: M, G, PG, Tr, UNC, UNF, BSW, ACME, Rd und andere",
+   "Innen- und Außengewinde, vereinfacht oder ausmodelliert",
+   "Einstellbares Spiel und Lochvarianten für den FDM-Druck",
+   "Taschen für Muttern und Aufnahmen für Einschmelzgewinde",
+   "Bebilderter Anwendungskatalog mit 633 Einträgen",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Modelldokumentation mit Ansicht, Schnitt und Maßen, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "UNC-Profil",
+   "ACME-Profil",
+   "Rd-Profil"
+  ],
+  "instalacja": [
+   "Entferne den alten Ordner `ThreadStudio` aus `Mod`, falls er vorhanden ist. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Entpacke das Paket nach `Mod`. Es entsteht `Mod/Gwintownik/InitGui.py`.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Gwintownik (Threads)**."
+  ],
+  "ograniczenia": [
+   "Dies ist eine Entwicklungsversion. Für keine Gewindefamilie sind Passung oder volle Normkonformität bestätigt.",
+   "Paarungen G und Tr überschneiden sich bei Spiel null. Drucke zuerst ein Probestück.",
+   "Nicht für Verbindungen unter Druck, mit Lebensmittelkontakt oder mit Sicherheitsfunktion verwenden.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Öffne ein Modell mit einem Körper. Das Panel öffnet sich im Reiter **Internal thread**.",
+   "Klicke die Lochposition auf einer Fläche an oder wähle eine Skizze mit Kreisen.",
+   "Wähle Familie, Größe und Modell. Für den 3D-Druck nimmst du **With turns · clearance for FDM printing**.",
+   "Klicke auf **Create hole**. Drucke ein kleines Probestück und teste es mit einer Schraube, bevor du das ganze Teil druckst."
+  ]
+ },
+ "fr": {
+  "dopisek": "Filetages",
+  "haslo": "Filetages paramétriques dans FreeCAD, y compris pour l'impression 3D.",
+  "opis": "Choisissez un filetage dans le catalogue et l'extension le crée comme nouveau corps ou sur un cylindre sélectionné. Elle fonctionne hors ligne. Elle s'appelait auparavant Thread Studio.",
+  "mozliwosci": [
+   "16 familles et 516 tailles : M, G, PG, Tr, UNC, UNF, BSW, ACME, Rd et autres",
+   "Filetages intérieurs et extérieurs, simplifiés ou modélisés",
+   "Jeu réglable et variantes de trous pour l'impression FDM",
+   "Logements d'écrous et d'inserts à chaud",
+   "Catalogue illustré d'applications, 633 entrées",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du modèle avec vue, coupe et cotes, enregistrée en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Profil UNC",
+   "Profil ACME",
+   "Profil Rd"
+  ],
+  "instalacja": [
+   "Supprimez l'ancien dossier `ThreadStudio` de `Mod` s'il s'y trouve. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Décompressez le paquet dans `Mod`. Vous devez obtenir `Mod/Gwintownik/InitGui.py`.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Gwintownik (Threads)**."
+  ],
+  "ograniczenia": [
+   "C'est une version de développement. Aucune famille de filetages n'a d'ajustement confirmé ni de conformité complète à une norme.",
+   "Les paires G et Tr interfèrent avec un jeu nul. Imprimez d'abord un échantillon.",
+   "Ne convient pas aux raccords sous pression, au contact alimentaire ni aux assemblages de sécurité.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Ouvrez un modèle contenant un solide. Le panneau s'ouvre sur l'onglet **Internal thread**.",
+   "Cliquez la position du trou sur une face, ou sélectionnez une esquisse contenant des cercles.",
+   "Choisissez la famille, la taille et le modèle. Pour l'impression 3D, prenez **With turns · clearance for FDM printing**.",
+   "Cliquez sur **Create hole**. Imprimez un petit échantillon et essayez-le avec une vis avant d'imprimer toute la pièce."
   ]
  }
 }

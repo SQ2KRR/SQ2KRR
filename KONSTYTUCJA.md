@@ -38,14 +38,14 @@ Wspólne zasady dla wszystkich repozytoriów, ludzi i narzędzi AI, które nad n
 
 ## 5. Języki
 
-1. Strona projektu jest po polsku (`README.md`), angielsku (`README.en.md`) i rosyjsku (`README.ru.md`).
-2. Wszystkie trzy mają tę samą treść i zmieniają się razem.
+1. Strona projektu jest po polsku (`README.md`), angielsku (`README.en.md`), niemiecku (`README.de.md`), francusku (`README.fr.md`) i rosyjsku (`README.ru.md`). Tak samo strona profilu.
+2. Wszystkie pięć ma tę samą treść i zmienia się razem. Gdy program nie ma jeszcze niemieckiego albo francuskiego, strona w tym języku mówi o tym w dziale „Zanim użyjesz” i podaje angielskie nazwy przycisków.
 3. Dokumentacja szczegółowa może być tylko po polsku. Odnośnik mówi wtedy, w jakim jest języku.
 4. Program ma interfejs w pięciu językach: polskim, angielskim, niemieckim, francuskim i rosyjskim. Niemiecki i francuski dochodzą od stycznia 2027, bo użytkownicy z tych krajów są bardzo aktywni na forum FreeCAD. Musi je mieć każda kolejna wersja, także dodatku, który jest już w budowie. Program bierze język z systemu albo z FreeCAD, a użytkownik może wybrać inny. Gdy brakuje tłumaczenia, pokazuje angielski, a dla brakującego zdania polski oryginał.
 5. Język wybiera się przyciskiem z flagą w nagłówku panelu (`przycisk_jezyka`) albo w menu **Język / Language**. Do wyboru są Auto (jak FreeCAD) i wszystkie pięć języków. Przycisk wygląda tak samo we wszystkich dodatkach.
 6. Wybór jest wspólny dla wszystkich dodatków SQ2KRR. Po zmianie program proponuje ponowne uruchomienie FreeCAD, bo dopiero wtedy cały interfejs, razem z menu i opisami właściwości, jest w nowym języku. Nie zostawiamy interfejsu w dwóch językach naraz.
 7. Tłumaczymy tylko to, co widać. Nazwy opcji i właściwości zapisane w projekcie zostają po polsku, żeby plik otwierał się tak samo w każdym języku.
-8. Każdy nowy tekst na ekranie dostaje od razu tłumaczenie na wszystkie cztery obce języki. Przed wydaniem uruchom `standard/brakujace_tlumaczenia.py <folder dodatku>`: ma nie zgłosić braków.
+8. Każdy nowy tekst na ekranie dostaje od razu tłumaczenie na wszystkie cztery obce języki. Przed wydaniem uruchom `standard/brakujace_tlumaczenia.py <folder dodatku>`: ma nie zgłosić braków. Gdy podasz kilka folderów, skrypt pokaże stan każdego dodatku w jednym wierszu.
 9. Dodatki do FreeCAD korzystają ze wspólnego modułu `standard/jezyk_wzor.py`. Zmieniasz go tutaj i kopiujesz do dodatków poleceniem `python3 standard/skopiuj_wspolne.py`. Zdania leżą w `jezyki/en.json`, `de.json`, `fr.json` i `ru.json`. Dopóki dodatek nie ma pliku niemieckiego albo francuskiego, moduł nie pokazuje tego języka w menu.
 
 ## 6. Strona projektu
@@ -140,7 +140,7 @@ Skąd ten rozdział: obudowa stacji BS przeszła wszystkie testy, a nie dało si
 
 1. Zmień numer w kodzie i uruchom testy.
 2. Dopisz zmiany do `CHANGELOG.md` i zaktualizuj `STAN_PROJEKTU.md`, jeśli projekt go ma.
-3. Zmień numer, odnośnik i treść we wszystkich językach w `standard/projekty/<repozytorium>.json`.
+3. Zmień numer, odnośnik i treść we wszystkich pięciu językach w `standard/projekty/<repozytorium>.json`.
 4. W dodatku do FreeCAD zmień też datę w dziale `dodatek`. Potem uruchom `python SQ2KRR/standard/zbuduj.py`. Skrypt tworzy strony i `package.xml` oraz sprawdza odnośniki.
 5. Połóż paczkę w folderze `wydania/` w repozytorium, żeby odnośnik na stronie od razu działał.
 6. Opublikuj wydanie `vX.Y` z tą samą paczką, a potem strony projektu i profilu.

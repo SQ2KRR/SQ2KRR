@@ -46,25 +46,33 @@
    "dokumentacja/INSTRUKCJA.md",
    "Instrukcja",
    "User guide (Polish)",
-   "Инструкция (на польском)"
+   "Инструкция (на польском)",
+   "Benutzerhandbuch (Polnisch)",
+   "Manuel d'utilisation (en polonais)"
   ],
   [
    "dokumentacja/MANUAL_EN.md",
    "Instrukcja po angielsku",
    "User guide",
-   "Инструкция (на английском)"
+   "Инструкция (на английском)",
+   "Benutzerhandbuch (Englisch)",
+   "Manuel d'utilisation (en anglais)"
   ],
   [
    "dokumentacja/KATALOG_WZOROW.md",
    "Katalog wzorów",
    "Pattern catalogue (Polish)",
-   "Каталог узоров (на польском)"
+   "Каталог узоров (на польском)",
+   "Musterkatalog (Polnisch)",
+   "Catalogue de motifs (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -166,6 +174,76 @@
    "Выберите узор, например накатку **RGE**, и задайте шаг и высоту.",
    "Нажмите **Предпросмотр на модели**, затем **Нанести узор на выбранные грани**.",
    "Экспортируйте только рельеф в STL или 3MF и проверьте его в слайсере."
+  ]
+ },
+ "de": {
+  "dopisek": "Oberflächenmuster",
+  "haslo": "Rändelungen, Texturen und 3D-Reliefs auf Modellflächen.",
+  "opis": "Wähle Flächen und ein Muster, und das Add-on erzeugt ein druckbares Relief. Der Ausgangskörper bleibt unverändert. Es arbeitet offline. Früher hieß es Surface Studio.",
+  "mozliwosci": [
+   "182 Muster und Modi in 22 Familien: technisch, organisch und dekorativ",
+   "Genaue Rändelung mit einstellbarer Teilung und einstellbarem Profil",
+   "Mehrere Flächen und Zonen, Masken aus Bild oder Skizze, weiche Ränder",
+   "Eigene Muster aus PNG, JPG, SVG oder einer mathematischen Formel",
+   "Die Berechnung läuft in einem eigenen Prozess und lässt sich abbrechen",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Reliefdokumentation mit Modellansicht und verwendeten Einstellungen, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "Organische Textur auf einem Gehäuse, Version 1.0",
+   "Rautenmuster, Version 1.0",
+   "Musterkatalog, Version 1.0"
+  ],
+  "instalacja": [
+   "Entferne den bisherigen Ordner `SurfaceStudio` aus `Mod`. Führe `App.getUserAppDataDir()` in der Python-Konsole von FreeCAD aus, um den Datenordner zu finden.",
+   "Entpacke das Paket nach `Mod`. Der Ordner heißt weiterhin `SurfaceStudio`, damit sich frühere Projekte öffnen lassen.",
+   "Starte FreeCAD neu und wähle den Arbeitsbereich **Wzory Powierzchni (Surface Patterns)**."
+  ],
+  "ograniczenia": [
+   "Das Ergebnis ist ein Netz, kein Volumenkörper. Exportiere zum Drucken nur das Relief.",
+   "Ein Relief ist auf 400 000 Dreiecke begrenzt. Das Add-on kann das Netz vergröbern und meldet das dann.",
+   "Nach einer größeren Änderung am Körper musst du die Fläche eventuell neu auswählen. In FreeCAD 26.3 unter Linux gelangen 9 von 10 Versuchen; der misslungene betraf genau das.",
+   "Die Oberfläche ist auf Englisch, Polnisch und Russisch vollständig, auf Deutsch nur teilweise; hier stehen die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Öffne ein Modell und wähle eine oder mehrere Flächen.",
+   "Wähle ein Muster, zum Beispiel die Rändelung **RGE**, und stelle Teilung und Höhe ein.",
+   "Klicke auf **Preview on model** und dann auf **Apply pattern to selected faces**.",
+   "Exportiere nur das Relief als STL oder 3MF und prüfe es im Slicer."
+  ]
+ },
+ "fr": {
+  "dopisek": "Motifs de surface",
+  "haslo": "Moletages, textures et reliefs 3D sur les faces d'un modèle.",
+  "opis": "Sélectionnez des faces et un motif : l'extension crée un relief imprimable. Le solide d'origine reste inchangé. Elle fonctionne hors ligne. Elle s'appelait auparavant Surface Studio.",
+  "mozliwosci": [
+   "182 motifs et modes en 22 familles : techniques, organiques et décoratifs",
+   "Moletage précis à pas et profil réglables",
+   "Plusieurs faces et zones, masques d'après image ou esquisse, bords estompés",
+   "Motifs personnels depuis PNG, JPG, SVG ou une formule mathématique",
+   "Les calculs tournent dans un processus séparé et peuvent être annulés",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du relief avec vue du modèle et réglages utilisés, enregistrée en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Texture organique sur un boîtier, version 1.0",
+   "Motif de losanges, version 1.0",
+   "Catalogue de motifs, version 1.0"
+  ],
+  "instalacja": [
+   "Supprimez l'ancien dossier `SurfaceStudio` de `Mod`. Exécutez `App.getUserAppDataDir()` dans la console Python de FreeCAD pour trouver le dossier de données.",
+   "Décompressez le paquet dans `Mod`. Le dossier s'appelle toujours `SurfaceStudio` pour que les projets antérieurs s'ouvrent.",
+   "Redémarrez FreeCAD et choisissez l'atelier **Wzory Powierzchni (Surface Patterns)**."
+  ],
+  "ograniczenia": [
+   "Le résultat est un maillage, pas un solide. N'exportez que le relief pour l'impression.",
+   "Un relief est limité à 400 000 triangles. L'extension peut simplifier le maillage et vous en avertit.",
+   "Après une modification importante du solide, il faut parfois resélectionner la face. Dans FreeCAD 26.3 sous Linux, 9 essais sur 10 ont réussi ; l'échec concernait justement ce cas.",
+   "L'interface est complète en anglais, polonais et russe, et seulement partielle en français ; cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Ouvrez un modèle et sélectionnez une ou plusieurs faces.",
+   "Choisissez un motif, par exemple le moletage **RGE**, puis réglez son pas et sa hauteur.",
+   "Cliquez sur **Preview on model**, puis sur **Apply pattern to selected faces**.",
+   "N'exportez que le relief en STL ou 3MF et vérifiez-le dans votre trancheur."
   ]
  }
 }

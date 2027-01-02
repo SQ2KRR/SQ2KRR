@@ -67,67 +67,89 @@
    "INSTALACJA.md",
    "Instalacja",
    "Installation (Polish)",
-   "Установка (на польском)"
+   "Установка (на польском)",
+   "Installation (Polnisch)",
+   "Installation (en polonais)"
   ],
   [
    "GeneratorPudelek/README.md",
    "Instrukcja",
    "User guide (Polish)",
-   "Инструкция (на польском)"
+   "Инструкция (на польском)",
+   "Benutzerhandbuch (Polnisch)",
+   "Manuel d'utilisation (en polonais)"
   ],
   [
    "GeneratorPudelek/dokumentacja/SZUFLADY.md",
    "Obudowa z szufladami",
    "Enclosure with drawers (Polish)",
-   "Корпус с ящиками (на польском)"
+   "Корпус с ящиками (на польском)",
+   "Gehäuse mit Schubladen (Polnisch)",
+   "Boîtier à tiroirs (en polonais)"
   ],
   [
    "GeneratorPudelek/dokumentacja/RADIOSTACJA.md",
    "Radiostacja i gałki",
    "Radio enclosure and knobs (Polish)",
-   "Радиостанция и ручки (на польском)"
+   "Радиостанция и ручки (на польском)",
+   "Funkgerätegehäuse und Knöpfe (Polnisch)",
+   "Boîtier radio et boutons (en polonais)"
   ],
   [
    "GeneratorPudelek/dokumentacja/JOKER_SDR.md",
    "Obudowa do Joker SDR",
    "Joker SDR enclosure (Polish)",
-   "Корпус для Joker SDR (на польском)"
+   "Корпус для Joker SDR (на польском)",
+   "Joker-SDR-Gehäuse (Polnisch)",
+   "Boîtier Joker SDR (en polonais)"
   ],
   [
    "GeneratorPudelek/dokumentacja/AKUMULATOR.md",
    "Akumulator z tyłu",
    "Battery on the back (Polish)",
-   "Аккумулятор сзади (на польском)"
+   "Аккумулятор сзади (на польском)",
+   "Akku auf der Rückseite (Polnisch)",
+   "Batterie au dos (en polonais)"
   ],
   [
    "GeneratorPudelek/dokumentacja/OGRANICZENIA.md",
    "Ograniczenia",
    "Limitations (Polish)",
-   "Ограничения (на польском)"
+   "Ограничения (на польском)",
+   "Einschränkungen (Polnisch)",
+   "Limites (en polonais)"
   ],
   [
    "https://github.com/SQ2KRR/GeneratorAnten/blob/main/QFHStudio/docs/STACJA_BS.md",
    "Jak zbudować stację bazową RTK",
    "How to build the RTK base station (Polish)",
-   "Как собрать базовую станцию RTK (на польском)"
+   "Как собрать базовую станцию RTK (на польском)",
+   "So baust du die RTK-Basisstation (Polnisch)",
+   "Construire la station de base RTK (en polonais)"
   ],
   [
    "grafiki/prototyp/bs/README.md",
    "Galeria stacji bazowej",
    "Base station gallery (Polish)",
-   "Галерея базовой станции (на польском)"
+   "Галерея базовой станции (на польском)",
+   "Galerie der Basisstation (Polnisch)",
+   "Galerie de la station de base (en polonais)"
   ],
   [
    "grafiki/prototyp/odbiornik/README.md",
    "Galeria odbiornika",
    "Receiver gallery (Polish)",
-   "Галерея приёмника (на польском)"
+   "Галерея приёмника (на польском)",
+   "Galerie des Empfängers (Polnisch)",
+   "Galerie du récepteur (en polonais)"
   ],
   [
    "CHANGELOG.md",
    "Historia zmian",
    "Changelog (Polish)",
-   "История изменений (на польском)"
+   "История изменений (на польском)",
+   "Änderungsverlauf (Polnisch)",
+   "Historique des versions (en polonais)"
   ]
  ],
  "pl": {
@@ -284,5 +306,111 @@
    "Разнесённый вид: сверху версия для Parkside, снизу для DeWalt. 1 – аккумулятор, 2 – отсек аккумулятора, 3 – кассета с контактами, 4 – профиль, 5 – задний короб, 6 – радиатор, 7 – задняя панель, 8 – ящики для плат, 9 – передняя панель, 10 – скоба для переноски. Зелёные рамки и кольца – прокладки из TPU. Модели из программы"
   ],
   "podpis_planszy": "Готовые радиостанции из списка. Это модели из программы, ещё не напечатанные"
+ },
+ "de": {
+  "dopisek": "Gehäusegenerator",
+  "haslo": "3D-druckbare Elektronikgehäuse, passend zu deinen Platinen.",
+  "opis": "Wähle die Bauteile, und das Add-on baut ein Gehäuse mit Befestigungen, Öffnungen und Dichtungen. Es arbeitet offline. Früher hieß es Enclosure Studio.",
+  "mozliwosci": [
+   "Kästen, Rohre mit Endkappen und Gehäuse mit Schubladen im Inneren: bis zu 10 Ebenen mit Platinen hinter einem Deckel",
+   "Funkgerätegehäuse für den eigenen TRX. Die Liste enthält 18 fertige: dicht mit gemusterten Wänden, mit Rippen oder mit Frontlautsprecher und Lüftern",
+   "Flache Gehäuse für den Transceiver Joker SDR: zehn Sätze für Displays von 1,14 bis 7 Zoll, auch Mini und Mikro",
+   "Druckerauswahl: Ein breites Gehäuse wird ganz gedruckt oder in Teile zerlegt, die auf das Druckbett passen",
+   "Flaches Funkgerät mit Parkside- oder DeWalt-Akku in der hinteren Ecke, bündig mit den Wänden, neben einem Gehäuse für Anschlüsse und Kühlkörper; drei fertige Sätze",
+   "Akku DeWalt XR oder Parkside X20V auf der Rückseite des Kastens, bündig mit den Wänden, mit drei fertigen Gehäusen: Steuerung, Netzteil und Feldgehäuse",
+   "Knopfgenerator für Encoder und Potentiometer: 22 Entwürfe, TPU-Gummi mit 14 Profilen, Skalen und Beleuchtung. Ein Knopf lässt sich mit der Maus auf die Achse ziehen, im Plan oder am Modell",
+   "Bibliothek mit 233 Bauteilen: Arduino, ESP32, STM32, Raspberry Pi, Displays, Sensoren, Relais, Taster und LEDs, dazu eigene Platinen",
+   "Das Gehäuse wächst und schrumpft mit dem Inhalt oder behält ein in Millimetern eingegebenes Maß",
+   "Innenansicht, Explosionsansicht und Baugruppenzeichnung als PDF",
+   "Halterungen, Steckverbinder, TPU-Dichtungen, Beschriftung, Oberflächenmuster und Rippen wie an einem Kühlkörper",
+   "Fächer für Zellen 18650, 26650 und AA/NiMH",
+   "Arbeitet mit Generator Anten zusammen",
+   "Einfacher und erweiterter Modus, eine Beschreibung zu jeder Einstellung und Modelldokumentation: Baugruppenzeichnung mit Teilenummern, Explosionsansicht und Schnitt, gespeichert als PDF oder HTML"
+  ],
+  "podpisy": [
+   "Empfänger TRAWIATOR RTK, Test im Gelände",
+   "Montierte RTK-Basisstation, Hintergrund ersetzt",
+   "Einbau von Elektronik und Dichtung"
+  ],
+  "instalacja": [
+   "Lade das Paket herunter, entpacke es und schließe FreeCAD.",
+   "Linux: Führe `bash zainstaluj_linux.sh` aus. Windows: Starte `zainstaluj_windows.bat`.",
+   "Starte FreeCAD und wähle den Arbeitsbereich **Generator Pudełek (Enclosure Generator)**."
+  ],
+  "ograniczenia": [
+   "Das Akkufach und das flache Funkgerät hat noch niemand gedruckt. Setze direkt hinter die Kontakte eine Sicherung und eine Abschaltung bei etwa 15 V, denn der Akku hat möglicherweise keinen eigenen Schutz. Auch die Joker-SDR-Gehäuse hat noch niemand gedruckt, und die Platinenmaße von Mini und Mikro sind angenommen.",
+   "Der Prototyp des RTK-Empfängers funktioniert, seine Dichtheit wurde aber nicht geprüft und er hat keine bestätigte IP-Schutzart.",
+   "Die meisten Maße der Bibliothek stammen aus Datenblättern oder von Fotos oder sind typische Werte. Miss deine Platine vor dem Druck. Version 11.5 wurde nicht probegedruckt. Prüfe den Tragbügel des Funkgeräts unter Last, bevor du das Gerät daran trägst.",
+   "Die Oberfläche dieser Version gibt es auf Englisch, Polnisch und Russisch. Eine deutsche Oberfläche ist geplant; bis dahin stehen hier die englischen Bezeichnungen der Schaltflächen."
+  ],
+  "kroki": [
+   "Wähle **Menu → Enclosure step by step…** oder ziehe Bauteile aus der Bibliothek auf die Platte. Eine eigene Platine fügst du mit **New from a photo…** hinzu.",
+   "Wähle im Modus **Simple** ein Profil wie **Rugged** und klicke auf **Suggest a layout…**.",
+   "Miss die als Schätzung markierten Maße nach und bestätige sie im Modus **Advanced**.",
+   "Klicke auf **Calculate solids**. Drucke zuerst die Probestücke, dann das ganze Gehäuse.",
+   "Wenn du dir zuerst ein fertiges Projekt ansehen willst, öffne **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**.",
+   "Du baust ein Funkgerät? Klicke im Panel auf **Ready-made radios** und dann auf ein Bild. Den Rest änderst du im Plan."
+  ],
+  "podpisy_nowych_plansz": [
+   "Zehn Gehäuse für Joker SDR, aus dem Programm gerendert",
+   "Bildschirmfoto: flaches Gehäuse mit Akku DeWalt DCB182 in der hinteren Ecke. An derselben Stelle lässt es sich auf Parkside X20V umstellen",
+   "Bildschirmfoto: dasselbe Gehäuse in der Explosionsansicht, mit Akku DeWalt DCB182, Akkufach, Anschlussgehäuse und Platinenschubladen",
+   "Flaches Gehäuse mit DeWalt- oder Parkside-Akku in der hinteren Ecke, bündig mit den Wänden. Von links: flaches Funkgerät (Parkside PAP 20 B3), flaches Feldfunkgerät (Parkside PAP 204 A1) und flaches Netzteil (DeWalt DCB182). Modelle aus dem Programm, noch nicht gedruckt",
+   "Explosionsansicht: oben die Parkside-Ausführung, unten die DeWalt-Ausführung. 1 – Akku, 2 – Akkufach, 3 – Kontaktkassette, 4 – Profil, 5 – hinteres Gehäuse, 6 – Kühlkörper, 7 – Rückwand, 8 – Platinenschubladen, 9 – Frontplatte, 10 – Tragbügel. Die grünen Rahmen und Ringe sind TPU-Dichtungen. Modelle aus dem Programm"
+  ],
+  "podpis_planszy": "Fertige Funkgeräte aus der Liste. Modelle aus dem Programm, noch nicht gedruckt"
+ },
+ "fr": {
+  "dopisek": "Générateur de boîtiers",
+  "haslo": "Boîtiers électroniques à imprimer en 3D, conçus autour de vos cartes.",
+  "opis": "Choisissez vos composants et l'extension construit un boîtier avec fixations, ouvertures et joints. Elle fonctionne hors ligne. Elle s'appelait auparavant Enclosure Studio.",
+  "mozliwosci": [
+   "Boîtes, tubes à embouts et boîtiers à tiroirs intérieurs : jusqu'à 10 étages de cartes derrière un seul couvercle",
+   "Boîtier radio pour votre propre TRX. La liste en propose 18 tout prêts : étanches à parois décorées, à ailettes, ou avec haut-parleur en façade et ventilateurs",
+   "Boîtiers plats pour l'émetteur-récepteur Joker SDR : dix ensembles pour écrans de 1,14 à 7 pouces, dont Mini et Mikro",
+   "Choix de l'imprimante : un boîtier large s'imprime d'une pièce ou se divise en éléments à la taille du plateau",
+   "Radio plate avec batterie Parkside ou DeWalt dans l'angle arrière, à fleur des parois, près d'un logement pour connecteurs et radiateur ; trois ensembles prêts",
+   "Batterie DeWalt XR ou Parkside X20V au dos de la boîte, à fleur des parois, avec trois boîtiers prêts : commande, alimentation et terrain",
+   "Générateur de boutons pour encodeurs et potentiomètres : 22 dessins, caoutchouc TPU à 14 profils, graduations et éclairage. On glisse un bouton sur un axe à la souris, sur le plan ou sur le modèle",
+   "Bibliothèque de 233 composants : Arduino, ESP32, STM32, Raspberry Pi, écrans, capteurs, relais, boutons et LED, plus vos propres cartes",
+   "Le boîtier grandit et rétrécit avec son contenu, ou garde une taille saisie en millimètres",
+   "Vue intérieure, vue éclatée et plan d'assemblage en PDF",
+   "Fixations, connecteurs, joints TPU, inscriptions, motifs de surface et ailettes de type radiateur",
+   "Compartiments pour piles 18650, 26650 et AA/NiMH",
+   "Fonctionne avec Generator Anten",
+   "Mode simple et mode avancé, une description de chaque réglage et la documentation du modèle : plan d'assemblage avec numéros de pièces, vue éclatée et coupe, enregistrés en PDF ou HTML"
+  ],
+  "podpisy": [
+   "Récepteur TRAWIATOR RTK, essai sur le terrain",
+   "Station de base RTK assemblée, arrière-plan remplacé",
+   "Montage de l'électronique et du joint"
+  ],
+  "instalacja": [
+   "Téléchargez le paquet, décompressez-le, puis fermez FreeCAD.",
+   "Linux : exécutez `bash zainstaluj_linux.sh`. Windows : lancez `zainstaluj_windows.bat`.",
+   "Démarrez FreeCAD et choisissez l'atelier **Generator Pudełek (Enclosure Generator)**."
+  ],
+  "ograniczenia": [
+   "Personne n'a encore imprimé le logement de batterie ni la radio plate. Placez un fusible juste après les contacts et une coupure vers 15 V, car la batterie peut ne pas avoir de protection propre. Les boîtiers Joker SDR n'ont pas été imprimés non plus, et les dimensions des cartes Mini et Mikro sont supposées.",
+   "Le prototype de récepteur RTK fonctionne, mais son étanchéité n'a pas été testée et il n'a aucun indice IP confirmé.",
+   "La plupart des cotes de la bibliothèque viennent de fiches techniques ou de photos, ou sont des valeurs typiques. Mesurez votre carte avant d'imprimer. La version 11.5 n'a pas été imprimée pour essai. Testez l'anse de la radio en charge avant de la porter par là.",
+   "L'interface de cette version existe en anglais, polonais et russe. Une interface française est prévue ; en attendant, cette page donne les noms anglais des boutons."
+  ],
+  "kroki": [
+   "Choisissez **Menu → Enclosure step by step…** ou glissez des composants de la bibliothèque sur le plan. Ajoutez votre carte avec **New from a photo…**.",
+   "En mode **Simple**, choisissez un profil comme **Rugged**, puis cliquez sur **Suggest a layout…**.",
+   "Mesurez les cotes signalées comme estimées et confirmez-les en mode **Advanced**.",
+   "Cliquez sur **Calculate solids**. Imprimez d'abord les pièces d'essai, puis le boîtier entier.",
+   "Pour voir d'abord un projet terminé, ouvrez **Menu → Gotowe projekty → ESP32 z akumulatorem 18650**.",
+   "Vous construisez une radio ? Cliquez sur **Ready-made radios** dans le panneau, puis sur une image. Le reste se modifie sur le plan."
+  ],
+  "podpisy_nowych_plansz": [
+   "Dix boîtiers Joker SDR, rendus depuis le programme",
+   "Capture d'écran : boîtier plat avec batterie DeWalt DCB182 dans l'angle arrière. On peut passer à Parkside X20V au même endroit",
+   "Capture d'écran : le même boîtier en vue éclatée, avec la batterie DeWalt DCB182, son logement, le bloc de connecteurs et les tiroirs à cartes",
+   "Boîtier plat avec batterie DeWalt ou Parkside dans l'angle arrière, à fleur des parois. De gauche à droite : radio plate (Parkside PAP 20 B3), radio de terrain plate (Parkside PAP 204 A1) et alimentation plate (DeWalt DCB182). Modèles du programme, pas encore imprimés",
+   "Vue éclatée : version Parkside en haut, version DeWalt en bas. 1 – batterie, 2 – logement de batterie, 3 – cassette de contacts, 4 – profilé, 5 – boîtier arrière, 6 – radiateur, 7 – panneau arrière, 8 – tiroirs à cartes, 9 – façade, 10 – anse. Les cadres et anneaux verts sont des joints TPU. Modèles du programme"
+  ],
+  "podpis_planszy": "Radios toutes prêtes de la liste. Modèles du programme, pas encore imprimés"
  }
 }

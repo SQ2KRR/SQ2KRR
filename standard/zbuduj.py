@@ -18,19 +18,21 @@ PROFIL = STANDARD.parent
 KATALOG = PROFIL.parent
 KONTO = 'https://github.com/SQ2KRR'
 KONSTYTUCJA = f'{KONTO}/SQ2KRR/blob/main/KONSTYTUCJA.md'
-PLIKI = {'pl': 'README.md', 'en': 'README.en.md', 'ru': 'README.ru.md'}
+PLIKI = {'pl': 'README.md', 'en': 'README.en.md', 'de': 'README.de.md', 'fr': 'README.fr.md', 'ru': 'README.ru.md'}
+# Kolejność nazw dokumentu w danych projektu, po ścieżce pliku. Niemiecki i francuski doszły później, więc są na końcu.
+KOLUMNY = ('pl', 'en', 'ru', 'de', 'fr')
 # Adres techniczny GitHub: nie ujawnia prywatnego, ale nie przyjmuje poczty. Zgłoszenia opisuje SECURITY.md.
 KONTAKT = '45143725+SQ2KRR@users.noreply.github.com'
 OPIEKUN = 'Stefan (SQ2KRR)'
-NAZWY_JEZYKOW = {'pl': 'Polski', 'en': 'English', 'ru': 'Русский'}
+NAZWY_JEZYKOW = {'pl': 'Polski', 'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'ru': 'Русский'}
 KOLORY = {'freecad': '#f2953f', 'elektronika': '#4bb8e6', 'radio': '#7fcb6d'}
 NAPISY_BANERA = {'freecad': 'FreeCAD', 'elektronika': 'ESP32', 'radio': 'STM32'}
 
 STANY = {
-    'stabilna': {'pl': 'stabilna', 'en': 'stable', 'ru': 'стабильная'},
-    'do_prob': {'pl': 'do prób', 'en': 'for testing', 'ru': 'для испытаний'},
-    'rozwojowa': {'pl': 'rozwojowa', 'en': 'in development', 'ru': 'в разработке'},
-    'zakonczona': {'pl': 'zakończona', 'en': 'completed', 'ru': 'завершён'},
+    'stabilna': {'pl': 'stabilna', 'en': 'stable', 'de': 'stabil', 'fr': 'stable', 'ru': 'стабильная'},
+    'do_prob': {'pl': 'do prób', 'en': 'for testing', 'de': 'zum Testen', 'fr': 'pour essais', 'ru': 'для испытаний'},
+    'rozwojowa': {'pl': 'rozwojowa', 'en': 'in development', 'de': 'in Entwicklung', 'fr': 'en développement', 'ru': 'в разработке'},
+    'zakonczona': {'pl': 'zakończona', 'en': 'completed', 'de': 'abgeschlossen', 'fr': 'terminé', 'ru': 'завершён'},
 }
 TEKSTY = {
     'pl': {'wersja': 'Wersja', 'stan': 'Stan', 'wymaga': 'Wymagania', 'licencja': 'Licencja', 'pobierz': 'Pobierz wersję',
@@ -43,6 +45,16 @@ TEKSTY = {
            'mozliwosci': 'Features', 'instalacja': 'Installation', 'kroki': 'First steps', 'ograniczenia': 'Before you use it', 'dokumentacja': 'Documentation',
            'szczegoly': 'Detailed description', 'jezyk_szczegolow': ' (Polish)', 'blad': 'Report a problem', 'inne': 'All projects', 'zasady': 'Project standard (Polish)',
            'warunki': 'Project code and documentation: [{0}](LICENSE). Third-party libraries and materials keep their own licences.'},
+    'de': {'wersja': 'Version', 'stan': 'Stand', 'wymaga': 'Voraussetzungen', 'licencja': 'Lizenz', 'pobierz': 'Herunterladen: Version',
+           'z_menedzera': '**Über den Addon-Manager von FreeCAD.** Entferne eine von Hand installierte Kopie aus dem Ordner `Mod`. Trage in den Einstellungen des Managers unter **Custom repositories** die Adresse `{0}` und den Branch `main` ein. Suche dann das Add-on in der Liste und installiere es.', 'z_paczki': '**Von Hand aus dem Paket:**',
+           'mozliwosci': 'Funktionen', 'instalacja': 'Installation', 'kroki': 'Erste Schritte', 'ograniczenia': 'Vor der Verwendung', 'dokumentacja': 'Dokumentation',
+           'szczegoly': 'Ausführliche Beschreibung', 'jezyk_szczegolow': ' (Polnisch)', 'blad': 'Fehler melden', 'inne': 'Alle Projekte', 'zasady': 'Projektstandard (Polnisch)',
+           'warunki': 'Code und Dokumentation des Projekts: [{0}](LICENSE). Bibliotheken und Materialien anderer Urheber behalten ihre eigenen Lizenzen.'},
+    'fr': {'wersja': 'Version', 'stan': 'État', 'wymaga': 'Prérequis', 'licencja': 'Licence', 'pobierz': 'Télécharger la version',
+           'z_menedzera': '**Depuis le gestionnaire d\'extensions de FreeCAD.** Supprimez du dossier `Mod` toute copie installée à la main. Dans les réglages du gestionnaire, sous **Custom repositories**, ajoutez l\'adresse `{0}` et la branche `main`. Trouvez ensuite l\'extension dans la liste et installez-la.', 'z_paczki': '**À la main depuis le paquet :**',
+           'mozliwosci': 'Fonctions', 'instalacja': 'Installation', 'kroki': 'Premiers pas', 'ograniczenia': "Avant l'utilisation", 'dokumentacja': 'Documentation',
+           'szczegoly': 'Description détaillée', 'jezyk_szczegolow': ' (en polonais)', 'blad': 'Signaler un problème', 'inne': 'Tous les projets', 'zasady': 'Norme des projets (en polonais)',
+           'warunki': "Code et documentation du projet : [{0}](LICENSE). Les bibliothèques et éléments d'autres auteurs gardent leurs propres licences."},
     'ru': {'wersja': 'Версия', 'stan': 'Состояние', 'wymaga': 'Требования', 'licencja': 'Лицензия', 'pobierz': 'Скачать версию',
            'z_menedzera': '**Через менеджер дополнений FreeCAD.** Удалите из папки `Mod` копию, установленную вручную. В настройках менеджера, в таблице **Custom repositories**, добавьте адрес `{0}` и ветку `main`. Затем найдите дополнение в списке и установите его.', 'z_paczki': '**Вручную из пакета:**',
            'mozliwosci': 'Возможности', 'instalacja': 'Установка', 'kroki': 'Первые шаги', 'ograniczenia': 'Перед использованием', 'dokumentacja': 'Документация',
@@ -50,9 +62,9 @@ TEKSTY = {
            'warunki': 'Код и документация проекта: [{0}](LICENSE). Библиотеки и материалы других авторов сохраняют свои лицензии.'},
 }
 DZIEDZINY = {
-    'freecad': {'pl': 'Dodatki do FreeCAD', 'en': 'FreeCAD add-ons', 'ru': 'Дополнения для FreeCAD'},
-    'elektronika': {'pl': 'Elektronika i diagnostyka LPG', 'en': 'Electronics and LPG diagnostics', 'ru': 'Электроника и диагностика ГБО'},
-    'radio': {'pl': 'Radiotechnika', 'en': 'Radio', 'ru': 'Радиотехника'},
+    'freecad': {'pl': 'Dodatki do FreeCAD', 'en': 'FreeCAD add-ons', 'de': 'FreeCAD-Add-ons', 'fr': 'Extensions FreeCAD', 'ru': 'Дополнения для FreeCAD'},
+    'elektronika': {'pl': 'Elektronika i diagnostyka LPG', 'en': 'Electronics and LPG diagnostics', 'de': 'Elektronik und LPG-Diagnose', 'fr': 'Électronique et diagnostic GPL', 'ru': 'Электроника и диагностика ГБО'},
+    'radio': {'pl': 'Radiotechnika', 'en': 'Radio', 'de': 'Funktechnik', 'fr': 'Radio', 'ru': 'Радиотехника'},
 }
 
 
@@ -64,6 +76,16 @@ def wczytaj_projekty():
         projekty.append(projekt)
     porzadek = list(DZIEDZINY)
     return sorted(projekty, key=lambda p: (porzadek.index(p['dziedzina']), p['kolejnosc']))
+
+
+def brakujace_jezyki(projekt):
+    """Pół strony po niemiecku, a pół po angielsku byłoby gorsze niż jasny komunikat, czego brakuje w danych."""
+    braki = [f'{j}: brak treści' for j in PLIKI if j not in projekt]
+    for j in PLIKI:
+        braki += [f'{j}: inna liczba pozycji w „{k}”' for k, v in projekt['pl'].items()
+                  if isinstance(v, list) and len(projekt.get(j, {}).get(k, ())) < len(v)]
+    braki += [f'dokumenty: brak nazwy w pięciu językach dla {d[0]}' for d in projekt['dokumenty'] if len(d) != 1 + len(KOLUMNY)]
+    return [f"projekty/{projekt['repo']}.json, {b}" for b in braki]
 
 
 def nazwa_na_stronie(projekt, jezyk):
@@ -99,7 +121,7 @@ def galeria(projekt, tresc):
 
 
 def dokumenty(projekt, jezyk, t):
-    kolumna = 1 + list(PLIKI).index(jezyk)
+    kolumna = 1 + KOLUMNY.index(jezyk)
     pozycje = [f"[{d[kolumna]}]({d[0]})" for d in projekt['dokumenty']]
     pozycje.append(f"[{t['szczegoly']}{t['jezyk_szczegolow']}]({projekt['dokumentacja']}/OPIS_SZCZEGOLOWY.md)")
     pozycje.append(f"[{t['blad']}]({KONTO}/{projekt['repo']}/issues)")
@@ -308,6 +330,10 @@ def main():
     opcje.add_argument('--sprawdz', action='store_true', help='tylko sprawdź, bez zapisywania')
     wybor = opcje.parse_args()
     projekty = wczytaj_projekty()
+    braki = [b for p in projekty for b in brakujace_jezyki(p)]
+    if braki:
+        print('\n'.join(braki))
+        return 1
     if wybor.banery and not wybor.sprawdz:
         # Import tutaj, bo playwright jest potrzebny tylko do banerów.
         from banery import zbuduj_banery
@@ -316,7 +342,7 @@ def main():
         for plik, tresc in strony(projekty).items():
             plik.write_text(tresc, encoding='utf-8')
     bledy = sprawdz(projekty)
-    print('\n'.join(bledy) or f'W porządku: {len(projekty)} projektów, {len(PLIKI)} języki.')
+    print('\n'.join(bledy) or f'W porządku: {len(projekty)} projektów, {len(PLIKI)} języków.')
     return 1 if bledy else 0
 
 

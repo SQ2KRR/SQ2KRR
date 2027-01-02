@@ -25,31 +25,41 @@
    "docs/BUDOWA.md",
    "Budowa: części i połączenia",
    "Build guide: parts and wiring (Polish)",
-   "Сборка: детали и соединения (на польском)"
+   "Сборка: детали и соединения (на польском)",
+   "Bauanleitung: Teile und Anschlüsse (Polnisch)",
+   "Guide de construction : pièces et câblage (en polonais)"
   ],
   [
    "hardware/3d/README.md",
    "Obudowa — 3MF i FreeCAD",
    "Enclosure — 3MF and FreeCAD",
-   "Корпус — 3MF и FreeCAD"
+   "Корпус — 3MF и FreeCAD",
+   "Gehäuse: 3MF und FreeCAD",
+   "Boîtier : 3MF et FreeCAD"
   ],
   [
    "docs/Instrukcja_PL.pdf",
    "Instrukcja PDF",
    "User guide, PDF (Polish)",
-   "Инструкция, PDF (на польском)"
+   "Инструкция, PDF (на польском)",
+   "Benutzerhandbuch, PDF (Polnisch)",
+   "Manuel d'utilisation, PDF (en polonais)"
   ],
   [
    "docs/INSTALACJA.md",
    "Instalacja",
    "Installation",
-   "Установка (на английском)"
+   "Установка (на английском)",
+   "Installation",
+   "Installation"
   ],
   [
    "STAN_PROJEKTU.md",
    "Stan projektu",
    "Project status (Polish)",
-   "Состояние проекта (на польском)"
+   "Состояние проекта (на польском)",
+   "Projektstand (Polnisch)",
+   "État du projet (en polonais)"
   ]
  ],
  "pl": {
@@ -152,6 +162,74 @@
    "Включите устройство без блока управления и проверьте меню. Смените заводские пароль и PIN.",
    "Измерьте напряжение на линии данных блока управления. Если оно выше 3,3 В, используйте преобразователь уровней.",
    "Выберите профиль, подключитесь по Bluetooth или Wi-Fi и начните только с чтения."
+  ]
+ },
+ "de": {
+  "haslo": "Zweikanaliges LPG-Diagnoseinterface mit Display, Bluetooth und WLAN.",
+  "opis": "Ein Gerät für verschiedene Autogasanlagen. Es leitet Daten zwischen Steuergerät und Software auf Computer oder Telefon weiter, und die Einstellungen änderst du am eigenen Display.",
+  "mozliwosci": [
+   "Ein oder zwei unabhängige UART-Kanäle",
+   "Bluetooth Classic SPP und WLAN mit 2,4 GHz (TCP 5001 und 5002)",
+   "34 Werksprofile und 8 eigene Speicherplätze",
+   "Manuelle Wahl von Geschwindigkeit und Format, Tausch von RX und TX",
+   "Zähler für Übertragung, Fehler und Sitzungen"
+  ],
+  "podpisy": [
+   "Zwei Kanäle",
+   "Einstellungsmenü",
+   "Diagnosemessungen"
+  ],
+  "instalacja": [
+   "Lade die fertige Firmware (BIN) oder den PlatformIO-Quellcode aus dem Release herunter.",
+   "Spiele sie über USB auf, bei getrennter Fahrzeugversorgung. Die Schritte stehen in der [Installationsanleitung](docs/INSTALACJA.md).",
+   "Prüfe Pinbelegung und Spannungen, bevor du ein Steuergerät anschließt."
+  ],
+  "ograniczenia": [
+   "**Lege niemals 12 V an die GPIO-Pins des ESP32.** K-Line braucht einen passenden Transceiver.",
+   "Beim Autor funktioniert es mit LPGTECH TECH-324, KING/Vogels und BRC Sequent 32. Die übrigen Profile stammen aus Dokumentation oder sind experimentell.",
+   "Vollständige Hardwaretests der Version 0.17.1 sind nicht bestätigt. Ändere keine Einstellungen während der Fahrt.",
+   "TCP hat kein Passwort, nutze daher nur ein vertrauenswürdiges Netz."
+  ],
+  "niezaleznosc": "Unabhängiges Projekt. Herstellernamen weisen nur auf die Kompatibilität hin.",
+  "kroki": [
+   "Besorge und verbinde die Teile nach der [Bauanleitung (Polnisch)](docs/BUDOWA.md): ESP32, Display, Encoder, zwei Taster und ein Wandler von 12 V auf 5 V.",
+   "Starte das Gerät ohne Steuergerät und prüfe das Menü. Ändere Werkspasswort und PIN.",
+   "Miss die Spannung auf der Datenleitung des Steuergeräts. Über 3,3 V brauchst du einen Pegelwandler.",
+   "Wähle ein Profil, verbinde dich über Bluetooth oder WLAN und beginne nur mit dem Auslesen."
+  ]
+ },
+ "fr": {
+  "haslo": "Interface de diagnostic GPL à deux canaux, avec écran, Bluetooth et Wi-Fi.",
+  "opis": "Un seul appareil pour différents systèmes GPL. Il transmet les données entre le calculateur et un logiciel sur ordinateur ou téléphone, et ses réglages se changent sur son propre écran.",
+  "mozliwosci": [
+   "Un ou deux canaux UART indépendants",
+   "Bluetooth Classic SPP et Wi-Fi 2,4 GHz (TCP 5001 et 5002)",
+   "34 profils d'usine et 8 emplacements personnels",
+   "Choix manuel de la vitesse et du format, inversion RX/TX",
+   "Compteurs de transmission, d'erreurs et de sessions"
+  ],
+  "podpisy": [
+   "Deux canaux",
+   "Menu des réglages",
+   "Mesures de diagnostic"
+  ],
+  "instalacja": [
+   "Téléchargez le micrologiciel prêt (BIN) ou les sources PlatformIO depuis la page de la version.",
+   "Installez-le en USB, alimentation du véhicule débranchée. Les étapes sont dans le [guide d'installation](docs/INSTALACJA.md).",
+   "Vérifiez le brochage et les tensions avant de brancher un calculateur."
+  ],
+  "ograniczenia": [
+   "**N'appliquez jamais 12 V aux broches GPIO de l'ESP32.** K-Line demande un émetteur-récepteur adapté.",
+   "Chez l'auteur, l'appareil fonctionne avec LPGTECH TECH-324, KING/Vogels et BRC Sequent 32. Les autres profils viennent de la documentation ou sont expérimentaux.",
+   "Les essais matériels complets de la version 0.17.1 ne sont pas confirmés. Ne changez pas les réglages en conduisant.",
+   "TCP n'a pas de mot de passe : utilisez uniquement un réseau de confiance."
+  ],
+  "niezaleznosc": "Projet indépendant. Les noms de fabricants indiquent seulement la compatibilité.",
+  "kroki": [
+   "Réunissez et reliez les pièces d'après le [guide de construction (en polonais)](docs/BUDOWA.md) : ESP32, écran, encodeur, deux boutons et un convertisseur 12 V vers 5 V.",
+   "Démarrez l'appareil sans calculateur et parcourez le menu. Changez le mot de passe et le PIN d'usine.",
+   "Mesurez la tension sur la ligne de données du calculateur. Au-dessus de 3,3 V, ajoutez un convertisseur de niveau.",
+   "Choisissez un profil, connectez-vous en Bluetooth ou Wi-Fi et commencez uniquement par la lecture."
   ]
  }
 }
