@@ -2,18 +2,18 @@
  "nazwa": "Rysunek Techniczny",
  "kolejnosc": 7,
  "dziedzina": "freecad",
- "wersja": "3.0",
+ "wersja": "3.1",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "docs",
  "wymaga": "FreeCAD 1.0+, TechDraw",
- "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-3.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/RysunekTechniczny/raw/main/docs/downloads/RysunekTechniczny-3.1.zip",
  "dodatek": {
   "folder": "RysunekTechniczny",
   "klasa": "RysunekTechnicznyWorkbench",
   "ikona": "ikona.svg",
   "freecad": "1.0.0",
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "pakiety": [
    "numpy"
   ],
@@ -125,7 +125,7 @@
   ],
   "ograniczenia": [
    "Przed wykonaniem części sprawdź rzuty, wymiary i tolerancje.",
-   "Wersję 2.3 sprawdzono w FreeCAD 26.3 pod Linuksem, na dwudziestu dziewięciu częściach wzorcowych w obu rzutowaniach. Klasę tolerancji gwintu podajesz sam. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
+   "Wersję 3.1 sprawdzono w FreeCAD 26.3 pod Linuksem, na dwudziestu dziewięciu częściach wzorcowych w obu rzutowaniach. Klasę tolerancji gwintu podajesz sam. Zgłoszony w Windows błąd z kołnierzem i modelowanym gwintem pozostaje otwarty.",
    "Plansze historyczne to współczesne interpretacje, a nie dokumenty patentowe."
   ],
   "kroki": [
@@ -161,7 +161,7 @@
   ],
   "ograniczenia": [
    "Check the views, dimensions and tolerances before making a part.",
-   "Version 2.3 was checked in FreeCAD 26.3 on Linux, on twenty-nine reference parts in both projections. You add the thread tolerance class yourself. A reported Windows issue with a flange and fully modelled thread remains open.",
+   "Version 3.1 was checked in FreeCAD 26.3 on Linux, on twenty-nine reference parts in both projections. You add the thread tolerance class yourself. A reported Windows issue with a flange and fully modelled thread remains open.",
    "The historical plates are modern interpretations, not patent documents."
   ],
   "kroki": [
@@ -197,7 +197,7 @@
   ],
   "ograniczenia": [
    "Перед изготовлением детали проверьте виды, размеры и допуски.",
-   "Версия 2.3 проверена в FreeCAD 26.3 под Linux на двадцати девяти эталонных деталях в обеих проекциях. Класс точности резьбы укажите сами. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
+   "Версия 3.1 проверена в FreeCAD 26.3 под Linux на двадцати девяти эталонных деталях в обеих проекциях. Класс точности резьбы укажите сами. Ошибка в Windows с фланцем и смоделированной резьбой пока не исправлена.",
    "Исторические листы — современная интерпретация, а не патентные документы."
   ],
   "kroki": [
