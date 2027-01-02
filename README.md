@@ -11,7 +11,7 @@ Tworzę dodatki do FreeCAD, urządzenia na ESP32 i oprogramowanie dla radioamato
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Obraz do bryły"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly">Obraz do bryły (Image to Solid)</a></strong> 1.6 · do prób<br>Zamień obraz lub napis w tabliczkę, emblemat albo brelok do druku 3D.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Tabliczki i emblematy 3D"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly">Tabliczki i emblematy 3D (3D Signs and Badges)</a></strong> 1.6 · do prób<br>Zamień obraz lub napis w tabliczkę, emblemat albo brelok do druku 3D.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza">AkuZłącza (Tool battery torches)</a></strong> 0.9 · do prób<br>Sześć modeli latarek na akumulatory DeWalt XR 18 V i Parkside X20V Team.</td>
 </tr>
 <tr>

@@ -2,7 +2,7 @@
  "karty_zewnetrzne": [
   {
    "repo": "ObrazDoBryly",
-   "nazwa": "Obraz do bryły",
+   "nazwa": "Tabliczki i emblematy 3D",
    "dziedzina": "freecad",
    "wersja": "1.6",
    "stan": "do_prob",
@@ -10,11 +10,11 @@
     "haslo": "Zamień obraz lub napis w tabliczkę, emblemat albo brelok do druku 3D."
    },
    "en": {
-    "dopisek": "Image to Solid",
+    "dopisek": "3D Signs and Badges",
     "haslo": "Turn images or text into 3D-printable signs, badges and keyrings."
    },
    "ru": {
-    "dopisek": "Изображение в модель",
+    "dopisek": "3D Signs and Badges",
     "haslo": "Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста."
    }
   },

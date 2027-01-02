@@ -11,7 +11,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Obraz do bryły"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md">Obraz do bryły (Изображение в модель)</a></strong> 1.6 · для испытаний<br>Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Tabliczki i emblematy 3D"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.ru.md">Tabliczki i emblematy 3D (3D Signs and Badges)</a></strong> 1.6 · для испытаний<br>Создавайте таблички, эмблемы и брелоки для 3D-печати из изображений и текста.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.ru.md">AkuZłącza (Фонари на аккумуляторах)</a></strong> 0.9 · для испытаний<br>Шесть моделей фонарей для аккумуляторов DeWalt XR 18 В и Parkside X20V Team.</td>
 </tr>
 <tr>

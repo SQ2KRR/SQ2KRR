@@ -11,7 +11,7 @@ I build FreeCAD add-ons, ESP32 devices and software for radio amateurs. The proj
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.en.md"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Obraz do bryły"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.en.md">Obraz do bryły (Image to Solid)</a></strong> 1.6 · for testing<br>Turn images or text into 3D-printable signs, badges and keyrings.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.en.md"><img src="grafiki/karty/ObrazDoBryly.webp" alt="Tabliczki i emblematy 3D"></a><br><strong><a href="https://github.com/SQ2KRR/ObrazDoBryly/blob/main/README.en.md">Tabliczki i emblematy 3D (3D Signs and Badges)</a></strong> 1.6 · for testing<br>Turn images or text into 3D-printable signs, badges and keyrings.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.en.md"><img src="grafiki/karty/AkuZlacza.webp" alt="AkuZłącza"></a><br><strong><a href="https://github.com/SQ2KRR/AkuZlacza/blob/main/README.en.md">AkuZłącza (Tool battery torches)</a></strong> 0.9 · for testing<br>Six torch designs for DeWalt XR 18 V and Parkside X20V Team batteries.</td>
 </tr>
 <tr>
