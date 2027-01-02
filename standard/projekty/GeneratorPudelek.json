@@ -2,18 +2,18 @@
  "nazwa": "Generator Pudełek",
  "kolejnosc": 1,
  "dziedzina": "freecad",
- "wersja": "10.0",
+ "wersja": "11.5",
  "stan": "do_prob",
  "licencja": "MIT",
  "dokumentacja": "dokumentacja",
  "wymaga": "FreeCAD 1.1+",
- "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-10.0.zip",
+ "pobierz": "https://github.com/SQ2KRR/GeneratorPudelek/raw/main/wydania/GeneratorPudelek-11.5.zip",
  "dodatek": {
   "folder": "GeneratorPudelek",
   "klasa": "EnclosureStudioWorkbench",
   "ikona": "zasoby/ikony/obudowa.svg",
   "freecad": "1.1.0",
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "pakiety": [
    "numpy"
   ],
@@ -55,6 +55,7 @@
   "grafiki/prototyp/montaz/04_obudowa_pokrywa_uszczelka.webp"
  ],
  "nowe_plansze": [
+  "grafiki/joker_sdr.webp",
   "grafiki/zrzut_plaska_zlozona.webp",
   "grafiki/zrzut_plaska_rozlozona.webp",
   "grafiki/plaskie_z_akumulatorem.webp",
@@ -85,6 +86,12 @@
    "Radiostacja i gałki",
    "Radio enclosure and knobs (Polish)",
    "Радиостанция и ручки (на польском)"
+  ],
+  [
+   "GeneratorPudelek/dokumentacja/JOKER_SDR.md",
+   "Obudowa do Joker SDR",
+   "Joker SDR enclosure (Polish)",
+   "Корпус для Joker SDR (на польском)"
   ],
   [
    "GeneratorPudelek/dokumentacja/AKUMULATOR.md",
@@ -129,10 +136,12 @@
   "mozliwosci": [
    "Pudełka, rury z dekielkami i obudowy z szufladami w środku: do 10 pięter płytek za jedną pokrywą",
    "Obudowa radiostacji do własnego TRX-a. Na liście czeka 18 gotowych: szczelne ze wzorem na ściankach, z żebrami albo z głośnikiem z przodu i wentylatorami",
+   "Płaskie obudowy do transceivera Joker SDR: dziesięć zestawów pod ekrany od 1,14 do 7 cali, także Mini i Mikro",
+   "Wybór drukarki: szeroka obudowa idzie w całości albo dzieli się na kawałki, które mieszczą się na jej stole",
    "Płaska radiostacja z akumulatorem Parkside albo DeWalt w tylnym narożu, równo ze ściankami, a obok skrzynka na złącza i radiator; trzy gotowe zestawy",
    "Akumulator DeWalt XR albo Parkside X20V na plecach pudełka, zlicowany ze ściankami, i trzy gotowe obudowy: sterownik, zasilacz i terenowa",
    "Generator gałek do enkoderów i potencjometrów: 22 wzory, guma TPU z 14 bieżnikami, skale i podświetlenie. Gałkę przeciągasz myszą na oś, na planszy albo na modelu",
-   "Biblioteka 220 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
+   "Biblioteka 233 podzespołów: Arduino, ESP32, STM32, Raspberry Pi, wyświetlacze, czujniki, przekaźniki, przyciski i diody; do tego własne płytki",
    "Obudowa sama rośnie i maleje z zawartością albo trzyma wymiar wpisany w milimetrach",
    "Widok wnętrza, widok rozłożony i rysunek złożeniowy do PDF",
    "Mocowania, złącza, uszczelki TPU, napisy, wzory powierzchni i żebra jak w radiatorze",
@@ -151,9 +160,9 @@
    "Uruchom FreeCAD i wybierz środowisko **Generator Pudełek**."
   ],
   "ograniczenia": [
-   "Komory na akumulator ani płaskiej radiostacji nikt jeszcze nie wydrukował. Daj bezpiecznik tuż za stykami i odcięcie przy ok. 15 V, bo akumulator może nie mieć własnego zabezpieczenia.",
+   "Komory na akumulator ani płaskiej radiostacji nikt jeszcze nie wydrukował. Daj bezpiecznik tuż za stykami i odcięcie przy ok. 15 V, bo akumulator może nie mieć własnego zabezpieczenia. Obudów do Joker SDR też nikt nie wydrukował, a wymiary płytek Mini i Mikro są założone.",
    "Prototyp odbiornika RTK działa, ale jego szczelności nie sprawdzono i nie ma potwierdzonej klasy IP.",
-   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 10.0 nie drukowano. Pałąk radiostacji obciąż na próbę, zanim zaczniesz ją za niego nosić."
+   "Większość wymiarów z biblioteki pochodzi z kart, zdjęć albo jest typowa. Przed drukiem zmierz swoją płytkę. Wersji 11.5 nie drukowano. Pałąk radiostacji obciąż na próbę, zanim zaczniesz ją za niego nosić."
   ],
   "kroki": [
    "Wybierz **Menu → Obudowa krok po kroku…** albo przeciągnij podzespoły z biblioteki na planszę. Własną płytkę dodasz przyciskiem **Nowy ze zdjęcia…**.",
@@ -164,6 +173,7 @@
    "Robisz radiostację? Naciśnij w panelu **Gotowe radiostacje** i kliknij obrazek. Resztę zmienisz na planszy."
   ],
   "podpisy_nowych_plansz": [
+   "Dziesięć obudów do Joker SDR, render z programu",
    "Zrzut z programu: obudowa Płaska z akumulatorem DeWalt DCB182 w tylnym narożu. W tym samym miejscu zmienisz go na Parkside X20V",
    "Zrzut z programu: ta sama obudowa w widoku rozłożonym, z akumulatorem DeWalt DCB182, komorą, skrzynką na złącza i szufladami na płytki",
    "Płaska obudowa z akumulatorem DeWalt albo Parkside w tylnym narożu, równo ze ściankami. Od lewej: Płaska (Parkside PAP 20 B3), Płaska terenowa (Parkside PAP 204 A1) i Płaski zasilacz (DeWalt DCB182). To modele z programu, jeszcze niewydrukowane",
@@ -178,10 +188,12 @@
   "mozliwosci": [
    "Boxes, tubes with end caps, and enclosures with drawers inside: up to 10 floors of boards behind one lid",
    "A radio enclosure for your own TRX. The list has 18 ready-made ones: sealed with patterned walls, finned, or with a front speaker and fans",
+   "Flat enclosures for the Joker SDR transceiver: ten sets for screens from 1.14 to 7 inches, including Mini and Mikro",
+   "Printer selection: a wide enclosure is printed whole or split into pieces that fit its bed",
    "A flat radio with a Parkside or DeWalt battery in the rear corner, flush with the walls, next to a housing for connectors and a heatsink; three ready-made sets",
    "A DeWalt XR or Parkside X20V battery on the back of the box, flush with the walls, with three ready-made enclosures: a controller, a power supply and a field one",
    "A knob generator for encoders and potentiometers: 22 designs, TPU rubber with 14 treads, scales and lighting. Drag a knob onto a shaft with the mouse, on the layout or on the model",
-   "A library of 220 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
+   "A library of 233 components: Arduino, ESP32, STM32, Raspberry Pi, displays, sensors, relays, buttons and LEDs, plus your own boards",
    "The enclosure grows and shrinks with its contents, or keeps a size you type in millimetres",
    "Inside view, exploded view and an assembly drawing in PDF",
    "Mounts, connectors, TPU seals, lettering, surface patterns and heat-sink style fins",
@@ -200,9 +212,9 @@
    "Start FreeCAD and select the **Generator Pudełek (Enclosure Generator)** workbench."
   ],
   "ograniczenia": [
-   "Nobody has printed the battery bay or the flat radio yet. Fit a fuse right after the contacts and a cut-off at about 15 V, because the battery may have no protection of its own.",
+   "Nobody has printed the battery bay or the flat radio yet. Fit a fuse right after the contacts and a cut-off at about 15 V, because the battery may have no protection of its own. Nobody has printed the Joker SDR enclosures either, and the Mini and Mikro board sizes are assumed.",
    "The RTK receiver prototype works, but its sealing has not been tested and it has no confirmed IP rating.",
-   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 10.0 has not been test-printed. Load-test the carrying bail of the radio before you carry the radio by it."
+   "Most library dimensions come from datasheets or photos, or are typical values. Measure your board before printing. Version 11.5 has not been test-printed. Load-test the carrying bail of the radio before you carry the radio by it."
   ],
   "kroki": [
    "Choose **Menu → Enclosure step by step…** or drag components from the library onto the board. Add your own PCB with **New from a photo…**.",
@@ -213,6 +225,7 @@
    "Building a radio? Press **Ready-made radios** in the panel and click a picture. You can change the rest on the layout."
   ],
   "podpisy_nowych_plansz": [
+   "Ten Joker SDR enclosures, rendered from the program",
    "Screenshot: the flat enclosure with a DeWalt DCB182 battery in the rear corner. You can switch it to Parkside X20V in the same place",
    "Screenshot: the same enclosure in the exploded view, with the DeWalt DCB182 battery, its bay, the connector housing and the board drawers",
    "Flat enclosure with a DeWalt or Parkside battery in the rear corner, flush with the walls. From the left: flat radio (Parkside PAP 20 B3), flat field radio (Parkside PAP 204 A1) and flat power supply (DeWalt DCB182). These are models from the program, not printed yet",
@@ -227,10 +240,12 @@
   "mozliwosci": [
    "Коробки, трубы с крышками и корпуса с ящиками внутри: до 10 этажей плат за одной крышкой",
    "Корпус радиостанции для собственного трансивера. В списке 18 готовых: герметичные с узором на стенках, с рёбрами или с динамиком спереди и вентиляторами",
+   "Плоские корпуса для трансивера Joker SDR: десять наборов под экраны от 1,14 до 7 дюймов, включая Mini и Mikro",
+   "Выбор принтера: широкий корпус печатается целиком или делится на части, которые помещаются на его стол",
    "Плоская радиостанция с аккумулятором Parkside или DeWalt в заднем углу вровень со стенками, рядом короб для разъёмов и радиатора; три готовых набора",
    "Аккумулятор DeWalt XR или Parkside X20V сзади коробки вровень со стенками и три готовых корпуса: контроллер, блок питания и полевой",
    "Генератор ручек для энкодеров и потенциометров: 22 образца, резина TPU с 14 протекторами, шкалы и подсветка. Ручку перетаскивают мышью на ось, на схеме или на модели",
-   "Библиотека из 220 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
+   "Библиотека из 233 компонентов: Arduino, ESP32, STM32, Raspberry Pi, дисплеи, датчики, реле, кнопки и светодиоды, а также собственные платы",
    "Корпус сам растёт и уменьшается вместе с содержимым или держит размер, введённый в миллиметрах",
    "Вид внутри, разнесённый вид и сборочный чертёж в PDF",
    "Крепления, разъёмы, уплотнения из TPU, надписи, рельефы и рёбра как у радиатора",
@@ -249,9 +264,9 @@
    "Запустите FreeCAD и выберите верстак **Generator Pudełek (Генератор корпусов)**."
   ],
   "ograniczenia": [
-   "Отсек для аккумулятора и плоскую радиостанцию ещё никто не печатал. Поставьте предохранитель сразу за контактами и отключение примерно при 15 В: у аккумулятора может не быть собственной защиты.",
+   "Отсек для аккумулятора и плоскую радиостанцию ещё никто не печатал. Поставьте предохранитель сразу за контактами и отключение примерно при 15 В: у аккумулятора может не быть собственной защиты. Корпуса для Joker SDR тоже ещё никто не печатал, а размеры плат Mini и Mikro приняты условно.",
    "Прототип приёмника RTK работает, но его герметичность не проверена, а класс IP не подтверждён.",
-   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 10.0 ещё не печатали. Испытайте дугу радиостанции нагрузкой, прежде чем носить её за дугу."
+   "Большинство размеров в библиотеке взято из документации, с фотографий или являются типовыми. Перед печатью измерьте свою плату. Версию 11.5 ещё не печатали. Испытайте дугу радиостанции нагрузкой, прежде чем носить её за дугу."
   ],
   "kroki": [
    "Выберите **Меню → Корпус шаг за шагом…** или перетащите компоненты из библиотеки на поле. Свою плату добавьте кнопкой **Новый по фото…**.",
@@ -262,6 +277,7 @@
    "Делаете радиостанцию? Нажмите на панели **Готовые радиостанции** и щёлкните картинку. Остальное измените на схеме."
   ],
   "podpisy_nowych_plansz": [
+   "Десять корпусов для Joker SDR, рендер из программы",
    "Снимок из программы: плоский корпус с аккумулятором DeWalt DCB182 в заднем углу. Там же его можно заменить на Parkside X20V",
    "Снимок из программы: тот же корпус в разнесённом виде, с аккумулятором DeWalt DCB182, его отсеком, коробом для разъёмов и ящиками для плат",
    "Плоский корпус с аккумулятором DeWalt или Parkside в заднем углу, вровень со стенками. Слева направо: плоская радиостанция (Parkside PAP 20 B3), плоская полевая (Parkside PAP 204 A1) и плоский блок питания (DeWalt DCB182). Это модели из программы, ещё не напечатанные",

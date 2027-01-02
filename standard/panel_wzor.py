@@ -505,13 +505,23 @@ class OpisOpcji(QtWidgets.QFrame):
         self.tresc.setText((f"<b>{nazwa}</b><br>" if nazwa else "") + tresc)
         self.przewijanie.verticalScrollBar().setValue(0)
 
+    _w_filtrze = False
+
     def eventFilter(self, obiekt, zdarzenie):
-        if zdarzenie.type() not in self.ZDARZENIA or not self.rozwiniety or not isinstance(obiekt, QtWidgets.QWidget):
+        # Samo odczytanie rodzaju potrafi posprzątać stare obiekty Qt, a ich znikanie wysyła następne zdarzenia do tego filtra.
+        if self._w_filtrze:
+            return False
+        self._w_filtrze = True
+        try:
+            rodzaj = zdarzenie.type()
+        finally:
+            self._w_filtrze = False
+        if rodzaj not in self.ZDARZENIA or not self.rozwiniety or not isinstance(obiekt, QtWidgets.QWidget):
             return False
         if obiekt is self.panel or not self.panel.isAncestorOf(obiekt) or self.isAncestorOf(obiekt):
             return False
         miejsce = None
-        if zdarzenie.type() == QtCore.QEvent.MouseMove:
+        if rodzaj == QtCore.QEvent.MouseMove:
             # Ruch myszy interesuje nas tylko nad listami, gdzie każda pozycja ma własny opis.
             if obiekt.objectName() != "qt_scrollarea_viewport":
                 return False
