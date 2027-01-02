@@ -1,4 +1,4 @@
-"""Teksty T("…") bez wpisu w katalogach en.json i ru.json. Użycie: brakujace_tlumaczenia.py <folder dodatku>
+"""Teksty T("…") bez wpisu w katalogach en.json, de.json, fr.json i ru.json. Użycie: brakujace_tlumaczenia.py <folder dodatku>
 
 Uruchom przed każdym wydaniem. Pusty wynik oznacza komplet tłumaczeń.
 """
@@ -17,9 +17,14 @@ def teksty(plik):
             yield wezel.lineno, argument.value
 
 
+KODY = ("en", "de", "fr", "ru")
+
+
 def katalogi(folder):
+    """Brak całego pliku liczy się jak brak każdego zdania."""
     miejsce = next(folder.rglob("jezyki/en.json")).parent
-    return {kod: json.loads((miejsce / f"{kod}.json").read_text(encoding="utf-8")) for kod in ("en", "ru")}
+    pliki = {kod: miejsce / f"{kod}.json" for kod in KODY}
+    return {kod: json.loads(p.read_text(encoding="utf-8")) if p.exists() else {} for kod, p in pliki.items()}
 
 
 def braki(folder):
