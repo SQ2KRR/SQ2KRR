@@ -49,6 +49,8 @@ AKCENTY = {
     "GeneratorAnten": ("#B39AF5", "#5B3DB0", "#D3C4FF"),
     "RysunekTechniczny": ("#79A6F2", "#2456AE", "#9CC2FF"),
     "WzoryPowierzchni": ("#F0915A", "#B04A14", "#FFB27F"),
+    "ObrazDoBryly": ("#F08FB8", "#A12F66", "#FFBFDA"),
+    "SzablonyMalarskie": ("#E8C547", "#755800", "#FFE58A"),
 }
 
 TEKSTY = {
