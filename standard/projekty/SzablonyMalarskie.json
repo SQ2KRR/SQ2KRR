@@ -1,0 +1,121 @@
+{
+ "nazwa": "Szablony malarskie",
+ "kolejnosc": 10,
+ "dziedzina": "freecad",
+ "wersja": "1.0",
+ "stan": "do_prob",
+ "licencja": "MIT",
+ "dokumentacja": "dokumentacja",
+ "wymaga": "FreeCAD 1.1+",
+ "pobierz": "https://github.com/SQ2KRR/SzablonyMalarskie/raw/main/wydania/SzablonyMalarskie-1.0.zip",
+ "dodatek": {
+  "folder": "",
+  "klasa": "SzablonyMalarskieWorkbench",
+  "ikona": "ikona.svg",
+  "freecad": "1.1.0",
+  "data": "2027-01-02",
+  "jezyk": "Interface in English, French, German, Polish and Russian.",
+  "licencje": [["MIT", "LICENSE"], ["Bitstream-Vera", "czcionki/LICENCJA-DejaVu.txt"]],
+  "tagi": ["stencil", "painting", "lettering", "SVG", "bridges", "3D printing", "szablon"]
+ },
+ "baner": {"zdjecia": ["SQ2KRR/standard/zrodla/szablony_malarskie.webp"], "dopasowanie": "contain"},
+ "obrazy": ["grafiki/panel.webp", "grafiki/podzial.webp", "grafiki/drugi_szablon.webp"],
+ "dokumenty": [
+  ["dokumentacja/INSTRUKCJA.md", "Instrukcja", "User guide (Polish)", "Инструкция (на польском)"],
+  ["dokumentacja/RAPORT_TESTOW.md", "Raport testów", "Test report (Polish)", "Отчёт об испытаниях (на польском)"],
+  ["STAN_PROJEKTU.md", "Co sprawdzono", "Test status (Polish)", "Что проверено (на польском)"],
+  ["CHANGELOG.md", "Historia zmian", "Changelog (Polish)", "История изменений (на польском)"]
+ ],
+ "pl": {
+  "haslo": "Drukowane szablony do malowania napisów i wzorów, także większych od stołu drukarki.",
+  "opis": "Obraz, rysunek SVG albo napis zamienia się w cienką maskę z ramką. Dodatek sam podpiera środki liter mostkami i dzieli duży wzór na panele.",
+  "mozliwosci": [
+   "Gładkie wycięcia z krzywych zamiast schodków pikseli",
+   "Mostki proponowane przez program i poprawiane myszą: dodaj, przesuń, usuń, zmień szerokość",
+   "Drugi szablon do zamalowania śladów mostków, z otworami bazowymi do ustawienia obu masek",
+   "Podział dużego wzoru na panele łączone na pióra albo malowane kolejno z zakładką; linie podziału przestawisz myszą",
+   "Napis na jednej masce, także po łuku, albo wąskie listwy z literami składane w dłuższy tekst",
+   "Gniazda na magnesy, znaczniki osi, numery paneli i plan w skali 1:1 z linijką kontrolną",
+   "Próbnik mostków i próbnik złączy, widok miejsc za wąskich dla dyszy, eksport STL, 3MF, STEP i SVG"
+  ],
+  "podpisy": ["Panel z edytorem mostków w FreeCAD 26.3", "Wzór 500 mm podzielony na panele łączone, model CAD", "Maska i drugi szablon do zamalowania mostków"],
+  "instalacja": [
+   "W konsoli Pythona FreeCAD wpisz `App.getUserAppDataDir()`, żeby poznać folder danych.",
+   "Usuń stary folder `Mod/SzablonyMalarskie`, jeśli istnieje, i rozpakuj paczkę do `Mod`.",
+   "Uruchom FreeCAD ponownie i wybierz środowisko **Szablony malarskie**."
+  ],
+  "ograniczenia": [
+   "**Żadnego szablonu z wersji 1.0 jeszcze nie wydrukowano ani nie użyto do malowania.** Modele i pliki sprawdzono tylko w programie.",
+   "Szerokość mostka, luz złączy i siłę magnesów dobierz na próbnikach. Zależą od drukarki, filamentu i farby.",
+   "Farba podcieka pod maskę, gdy jest jej za dużo. Najpierw pomaluj próbkę na podobnym podłożu."
+  ],
+  "kroki": [
+   "Otwórz środowisko **Szablony malarskie**. Wczytaj obraz, wpisz napis albo wybierz wzór z **Biblioteki**.",
+   "W widoku **Mostki** sprawdź podpory. Czerwone pole oznacza, że element wypadnie z maski.",
+   "Ustaw szerokość wzoru i swoją drukarkę, a potem kliknij **Utwórz szablon**.",
+   "Zapisz pliki przez **Eksport → Panele STL z mapą…**. Zacznij od **Próbnika mostków**."
+  ]
+ },
+ "en": {
+  "dopisek": "Painting Stencils",
+  "haslo": "Printed stencils for painting text and designs, even larger than the printer bed.",
+  "opis": "An image, SVG drawing or text becomes a thin mask with a frame. The add-on supports letter centres with bridges and splits a large design into panels.",
+  "mozliwosci": [
+   "Smooth cut-outs made of curves instead of pixel steps",
+   "Bridges suggested by the program and adjusted with the mouse: add, move, delete, change the width",
+   "A second stencil to paint over the bridge marks, with registration holes to align both masks",
+   "Large designs split into panels joined with tongues, or painted one by one with an overlap; move the split lines with the mouse",
+   "Text on one mask, also along an arc, or narrow letter strips that join into longer text",
+   "Magnet pockets, centre marks, panel numbers and a 1:1 plan with a control ruler",
+   "Bridge and joint test prints, a view of places too narrow for the nozzle, STL, 3MF, STEP and SVG export"
+  ],
+  "podpisy": ["The panel with the bridge editor in FreeCAD 26.3 (Polish interface)", "A 500 mm design split into joined panels, CAD model", "The mask and the second stencil that covers the bridge marks"],
+  "instalacja": [
+   "Run `App.getUserAppDataDir()` in the FreeCAD Python console to find the data folder.",
+   "Remove the old `Mod/SzablonyMalarskie` folder if there is one, then extract the package into `Mod`.",
+   "Restart FreeCAD and select the **Szablony malarskie (Painting Stencils)** workbench."
+  ],
+  "ograniczenia": [
+   "**No stencil from version 1.0 has been printed or used for painting yet.** Models and files were checked in software only.",
+   "Find the bridge width, joint clearance and magnet strength with the test prints. They depend on the printer, filament and paint.",
+   "Too much paint creeps under the mask. Paint a sample on a similar surface first."
+  ],
+  "kroki": [
+   "Open the **Szablony malarskie** workbench. Load an image, type text or pick a design from the **Library**.",
+   "Check the supports in the **Bridges** view. A red area means that part will fall out of the mask.",
+   "Set the design width and your printer, then click **Create stencil**.",
+   "Save the files with **Export → STL panels with a map…**. Start with the **Bridge test**."
+  ]
+ },
+ "ru": {
+  "dopisek": "Малярные трафареты",
+  "haslo": "Печатные трафареты для окраски надписей и рисунков, в том числе больше стола принтера.",
+  "opis": "Изображение, рисунок SVG или надпись превращается в тонкую маску с рамкой. Дополнение подпирает середины букв перемычками и делит большой рисунок на панели.",
+  "mozliwosci": [
+   "Гладкие вырезы из кривых вместо ступенек пикселей",
+   "Перемычки предлагает программа, а исправить их можно мышью: добавить, сдвинуть, удалить, изменить ширину",
+   "Второй трафарет для закраски следов перемычек, с базовыми отверстиями для совмещения обеих масок",
+   "Большой рисунок делится на панели, соединяемые шипами или окрашиваемые по очереди внахлёст; линии разделения двигаются мышью",
+   "Надпись на одной маске, в том числе по дуге, или узкие планки с буквами, складываемые в длинный текст",
+   "Гнёзда для магнитов, метки осей, номера панелей и план 1:1 с контрольной линейкой",
+   "Образцы перемычек и соединений, просмотр мест, слишком узких для сопла, экспорт STL, 3MF, STEP и SVG"
+  ],
+  "podpisy": ["Панель с редактором перемычек в FreeCAD 26.3 (интерфейс на польском)", "Рисунок 500 мм, разделённый на соединяемые панели, модель CAD", "Маска и второй трафарет для закраски перемычек"],
+  "instalacja": [
+   "Выполните `App.getUserAppDataDir()` в консоли Python FreeCAD, чтобы узнать папку данных.",
+   "Удалите старую папку `Mod/SzablonyMalarskie`, если она есть, и распакуйте архив в `Mod`.",
+   "Перезапустите FreeCAD и выберите верстак **Szablony malarskie (Малярные трафареты)**."
+  ],
+  "ograniczenia": [
+   "**Ни один трафарет из версии 1.0 ещё не напечатан и не использован для окраски.** Модели и файлы проверены только в программе.",
+   "Ширину перемычки, зазор соединений и силу магнитов подберите на образцах. Они зависят от принтера, филамента и краски.",
+   "Лишняя краска затекает под маску. Сначала покрасьте образец на похожей поверхности."
+  ],
+  "kroki": [
+   "Откройте верстак **Szablony malarskie**. Загрузите изображение, введите надпись или выберите рисунок из **Библиотеки**.",
+   "Проверьте опоры в виде **Перемычки**. Красное поле означает, что эта часть выпадет из маски.",
+   "Задайте ширину рисунка и свой принтер, затем нажмите **Создать трафарет**.",
+   "Сохраните файлы через **Экспорт → Панели STL с картой…**. Начните с **Образца перемычек**."
+  ]
+ }
+}

@@ -25,6 +25,7 @@ DODATKI = {
     # Rysunek Techniczny sam jest narzędziem do dokumentacji, więc modułu dokumentacji modelu nie dostaje.
     "RysunekTechniczny": ("RysunekTechniczny/RysunekTechniczny", "rt_jezyk_wspolny", "rt_wyglad_okna", "rt_panel_wspolny", None),
     "WzoryPowierzchni": ("WzoryPowierzchni/freecad/SurfaceStudio", "jezyk_wspolny", "wyglad_okna", "panel_wspolny", "dokumentacja_wspolna"),
+    "SzablonyMalarskie": ("SzablonyMalarskie", "sm_jezyk", "sm_wyglad", "sm_panel_wspolny", "sm_dokumentacja_wspolna"),
 }
 # Co każdy wspólny moduł bierze z modułu wyglądu dodatku.
 Z_WYGLADU = {"panel": "WLASNE, _ustawienia, barwy, zmiana", "dokumentacja": "glowny, ubierz"}

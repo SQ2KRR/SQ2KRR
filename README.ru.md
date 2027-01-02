@@ -26,6 +26,10 @@
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.ru.md">Rysunek Techniczny (Технический чертёж)</a></strong> 3.1 · для испытаний<br>От 3D-модели к редактируемому чертежу.</td>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.ru.md">Wzory Powierzchni (Узоры поверхности)</a></strong> 2.0 · для испытаний<br>Накатка, текстуры и 3D-рельефы на гранях моделей.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.ru.md"><img src="grafiki/karty/SzablonyMalarskie.webp" alt="Szablony malarskie"></a><br><strong><a href="https://github.com/SQ2KRR/SzablonyMalarskie/blob/main/README.ru.md">Szablony malarskie (Малярные трафареты)</a></strong> 1.0 · для испытаний<br>Печатные трафареты для окраски надписей и рисунков, в том числе больше стола принтера.</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ## Электроника и диагностика ГБО
