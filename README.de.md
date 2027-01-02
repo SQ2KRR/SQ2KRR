@@ -24,7 +24,7 @@ Ich entwickle FreeCAD-Add-ons, Geräte mit ESP32 und Software für Funkamateure.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.de.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.de.md">Gwintownik (Gewinde)</a></strong> 2.1 · in Entwicklung<br>Parametrische Gewinde in FreeCAD, auch für den 3D-Druck.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.de.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.de.md">Rysunek Techniczny (Technische Zeichnung)</a></strong> 3.1 · zum Testen<br>Vom 3D-Modell zur bearbeitbaren technischen Zeichnung.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.de.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.de.md">Rysunek Techniczny (Technische Zeichnung)</a></strong> 3.2 · zum Testen<br>Vom 3D-Modell zur bearbeitbaren technischen Zeichnung.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.de.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.de.md">Wzory Powierzchni (Oberflächenmuster)</a></strong> 2.1 · zum Testen<br>Rändelungen, Texturen und 3D-Reliefs auf Modellflächen.</td>

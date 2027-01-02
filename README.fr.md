@@ -24,7 +24,7 @@ Je crée des extensions FreeCAD, des appareils à base d'ESP32 et des logiciels 
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.fr.md"><img src="grafiki/karty/Gwintownik.webp" alt="Gwintownik"></a><br><strong><a href="https://github.com/SQ2KRR/Gwintownik/blob/main/README.fr.md">Gwintownik (Filetages)</a></strong> 2.1 · en développement<br>Filetages paramétriques dans FreeCAD, y compris pour l'impression 3D.</td>
-<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.fr.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.fr.md">Rysunek Techniczny (Dessin technique)</a></strong> 3.1 · pour essais<br>Du modèle 3D au dessin technique modifiable.</td>
+<td width="50%" valign="top"><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.fr.md"><img src="grafiki/karty/RysunekTechniczny.webp" alt="Rysunek Techniczny"></a><br><strong><a href="https://github.com/SQ2KRR/RysunekTechniczny/blob/main/README.fr.md">Rysunek Techniczny (Dessin technique)</a></strong> 3.2 · pour essais<br>Du modèle 3D au dessin technique modifiable.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.fr.md"><img src="grafiki/karty/WzoryPowierzchni.webp" alt="Wzory Powierzchni"></a><br><strong><a href="https://github.com/SQ2KRR/WzoryPowierzchni/blob/main/README.fr.md">Wzory Powierzchni (Motifs de surface)</a></strong> 2.1 · pour essais<br>Moletages, textures et reliefs 3D sur les faces d'un modèle.</td>
